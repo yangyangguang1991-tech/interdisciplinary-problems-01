@@ -1,7 +1,6 @@
 # Decision tests for families of crossing matchings
 
-**PC-IDP-01-162**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-162 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,31 +13,31 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 Incidence pruning forces a finite list of slope ratios in the surviving cases. A quotient of the two-color pencil controls exceptional curves. The ordered complementary-axis family is excluded for all $2^{18}$ matching choices. For complementary directions with every edge changing cells, the only arrays before binary restrictions have $\rho=\sigma=3$ in the two reciprocal conventions of the classification and are translates and common dilates of one template. A constant binary valuation of the short gaps in either matching, or the binary conditions on pairs and triples alone, rules out this template. The row arguments treat two matchings along a common axis. A separate finite obstruction excludes a row matching together with a difference-diagonal matching when every edge changes cells and the stated binary conditions hold. Matchings that include edges within cells remain outside these tests.
 
-[Incidence tests and a complementary pair of directions in the nine-cell array](Incidence.md) / [PDF](Incidence.pdf) / [TeX](Incidence.tex)
+[Incidence tests and a complementary pair of directions in the nine-cell array](Incidence.md) · [PDF](Incidence.pdf) · [TeX](Incidence.tex)
 
-[contrasts.py](contrasts.py) / [Output](contrasts.txt)  
+[contrasts.py](contrasts.py) · [Output](contrasts.txt)
 
-[Two ternary digits of complementary crossing directions](Profiles.md) / [PDF](Profiles.pdf) / [TeX](Profiles.tex)
+[Two ternary digits of complementary crossing directions](Profiles.md) · [PDF](Profiles.pdf) · [TeX](Profiles.tex)
 
-[profiles.py](profiles.py) / [Output](profiles.txt)  
+[profiles.py](profiles.py) · [Output](profiles.txt)
 
-[Exclusion of complementary full crossings in the nine-cell array](Full-crossings.md) / [PDF](Full-crossings.pdf) / [TeX](Full-crossings.tex)
+[Exclusion of complementary full crossings in the nine-cell array](Full-crossings.md) · [PDF](Full-crossings.pdf) · [TeX](Full-crossings.tex)
 
-[lifting.py](lifting.py) / [Output](lifting.txt)  
+[lifting.py](lifting.py) · [Output](lifting.txt)
 
-[Exact classification of the complementary full crossings](Rigidity.md) / [PDF](Rigidity.pdf) / [TeX](Rigidity.tex)
+[Exact classification of the complementary full crossings](Rigidity.md) · [PDF](Rigidity.pdf) · [TeX](Rigidity.tex)
 
-[rigidity.py](rigidity.py) / [Output](rigidity.txt)  
+[rigidity.py](rigidity.py) · [Output](rigidity.txt)
 
-[A direct obstruction to two full crossing matchings along one axis](Along-rows.md) / [PDF](Along-rows.pdf) / [TeX](Along-rows.tex)
-
-
-[When the two row matchings have the same direction](Shared-edges.md) / [PDF](Shared-edges.pdf) / [TeX](Shared-edges.tex)
+[A direct obstruction to two full crossing matchings along one axis](Along-rows.md) · [PDF](Along-rows.pdf) · [TeX](Along-rows.tex)
 
 
-[A row crossing and a difference-diagonal crossing cannot coexist](Diagonal.md) / [PDF](Diagonal.pdf) / [TeX](Diagonal.tex)
+[When the two row matchings have the same direction](Shared-edges.md) · [PDF](Shared-edges.pdf) · [TeX](Shared-edges.tex)
 
-[Node.js program](diagonal.cjs) / [Output](diagonal.txt)
+
+[A row crossing and a difference-diagonal crossing cannot coexist](Diagonal.md) · [PDF](Diagonal.pdf) · [TeX](Diagonal.tex)
+
+[Node.js program](diagonal.cjs) · [Output](diagonal.txt)
 
 ## Mathematical supplements
 
@@ -54,7 +53,7 @@ A common-mean obstruction now rules out two jointly closed groups. Smith form gi
 
 The question or extension remains open in this treatment.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -76,7 +75,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Decision tests for families of crossing matchings*, [PC-IDP-01-162](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-162), v1.0.0. Associated study [ PC-IDP-01-A008 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A008).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the result
 
@@ -110,7 +109,7 @@ The [exceptional-slope argument](proof.md) gives a decision procedure for low-de
 
 ## Six crossings of one color
 
-[Paper](Coordinate-lines.pdf) / [TeX](Coordinate-lines.tex) / [Text and formulas](Coordinate-lines.md)
+[Paper](Coordinate-lines.pdf) · [TeX](Coordinate-lines.tex) · [Text and formulas](Coordinate-lines.md)
 
 If red fixes a real coordinate in the arithmetic array specified in the paper, blue alone needs at least six crossings. The statement includes the repeated projection lists, congruences, and odd-step condition. It does not classify the remaining configurations. Run `python -B coordinate_lines.py` and compare the [output](coordinate_lines.txt). The [checker](coordinate_lines.py) uses exact arithmetic.
 
@@ -128,7 +127,7 @@ The program also compares the identifier, statement, title, claim type and evide
 
 In the stated nine-cell model a perfect matching fixing the first coordinate is incompatible with a second matching whose displacements are odd multiples of a common vector with nonzero first coordinate and nonzero coordinate sum. Both possible reductions of its direction at three are excluded. Two matchings fixing the same coordinate are also excluded at distinct binary levels. The general question still includes two noncoordinate directions.
 
-[Paper](Directions.pdf) / [TeX](Directions.tex) / [Full argument](Additional-results.md)
+[Paper](Directions.pdf) · [TeX](Directions.tex) · [Full argument](Additional-results.md)
 
 Run both commands in this folder with Python 3.12 and assertions enabled. Neither calculation reads a data file.
 
@@ -143,13 +142,13 @@ The [horizontal calculation](horizontal.py) determines the 18 normalized candida
 
 Under the stated integral array hypotheses, two parallel matchings at distinct binary levels cannot both preserve rows, columns or groups. Only the diagonal residue direction with both coordinates equal and nonzero modulo three remains possible for parallel steps. The proof includes a construction showing why equal levels require different hypotheses.
 
-[Proof](Parallel.md) / [PDF](Parallel.pdf) / [TeX](Parallel.tex)
+[Proof](Parallel.md) · [PDF](Parallel.pdf) · [TeX](Parallel.tex)
 
 ## The diagonal direction at three
 
 With a common binary valuation for the designated pair gaps and the corresponding congruence on each triangle, the diagonal case is excluded as well. Together with the companion proof this rules out two parallel directions of distinct binary levels with nonzero coordinate sum in the stated model. For two freely varying nonparallel directions the general classification is still open here.
 
-[Paper](Fibers.pdf) / [TeX](Fibers.tex) / [Proof](Fibers.md)
+[Paper](Fibers.pdf) · [TeX](Fibers.tex) · [Proof](Fibers.md)
 
 Run **python -B fibers.py** with Python 3.11 or newer. The [calculation](fibers.py) and [counts](fibers.txt) cover the modulus-nine step. An independent [implementation](second.js) uses the inverse assignment and solves the two congruences for the majority values by search. Run **node second.js** with Node.js 20 or later and compare the [result](second.txt). Both computations are offline. The proof explains why these tests suffice for one branch and treats the other branches directly.
 
@@ -157,7 +156,7 @@ Run **python -B fibers.py** with Python 3.11 or newer. The [calculation](fibers.
 
 After normalization at three, suppose both matchings preserve rows and their steps have nonzero coordinates and nonzero coordinate sums. For nonparallel steps, their first-coordinate binary levels must then agree. Exchanging coordinates gives the column version. This uses the equal-sum pair and triangle structure without assuming the binary conditions on these pieces. The next two arguments treat equal levels. Configurations without a common preserved coordinate class are outside this result.
 
-[Proof](Rows.md) / [Paper](Rows.pdf) / [TeX](Rows.tex) / [Examples](rows.py) / [Output](rows.txt)
+[Proof](Rows.md) · [Paper](Rows.pdf) · [TeX](Rows.tex) · [Examples](rows.py) · [Output](rows.txt)
 
 Run **python -B rows.py** with Python 3.11 or later and assertions enabled. The program illustrates the two shapes of a row, the moment identities, the progression ambiguity without the valuation inequality, and the reflection obstruction. The proof does not use finite bounds on the displacements.
 
@@ -165,7 +164,7 @@ Run **python -B rows.py** with Python 3.11 or later and assertions enabled. The 
 
 Suppose both nonparallel matchings preserve the rows under the stated nine-cell hypotheses, the step coordinates and their sums are nonzero and the first-coordinate binary levels agree. The slopes have equal valuation at three and their quotient reduces to one modulo three. In at least two rows the four first coordinates are distinct and the alternating components are three quadrilaterals. The proof separates a possible twelve-cycle by using common column means and a finite test with exact rational arithmetic. The [common-axis argument](Common-axis.md) resolves the remaining mixed rows under these hypotheses. The unrestricted classification remains separate.
 
-[Proof](Levels.md) / [Paper](Levels.pdf) / [TeX](Levels.tex) / [Rational calculation](levels.py) / [Output](levels.txt)
+[Proof](Levels.md) · [Paper](Levels.pdf) · [TeX](Levels.tex) · [Rational calculation](levels.py) · [Output](levels.txt)
 
 Run **python -B levels.py** in this directory with Python 3.11 or later and assertions enabled. The calculation in the reflected case does not impose any size cutoffs.
 
@@ -175,7 +174,7 @@ The [modulus-nine condition](Levels.md) shows that every sum residue modulo nine
 
 Under the nine-cell hypotheses, two nonparallel matching steps with nonzero coordinates and nonzero coordinate sums cannot both preserve the rows or both preserve the columns. At unequal binary levels use the [row obstruction](Rows.md). At equal levels the [slope and residue reduction](Levels.md) produces two mixed rows. The [permutation proof](Common-axis.md) excludes all such pairs by interpolation of minors of degree at most four and exact tests of their rational roots. The result concerns a common preserved axis. It does not settle the unrestricted classification at arity thirty-six.
 
-[Paper](Common-axis.pdf) / [TeX](Common-axis.tex) / [Permutation test](mixed_rows.py) / [Output](mixed_rows.txt)
+[Paper](Common-axis.pdf) · [TeX](Common-axis.tex) · [Permutation test](mixed_rows.py) · [Output](mixed_rows.txt)
 
 Run **python -B levels.py**, **python -B lift.py** and **python -B mixed_rows.py** with assertions enabled under Python 3.11 or later. The last calculation checks 60,543 distinct pairs of an exceptional index and a permutation, and 35,824 additional instances at roots of the selected minors. These counts include the lower-rank cases.
 
@@ -183,13 +182,13 @@ Run **python -B levels.py**, **python -B lift.py** and **python -B mixed_rows.py
 
 The deletion argument excludes further arity-36 configurations under the triple independence and coset hypotheses. It does not follow from the common-axis argument.
 
-[Proof](Quotients.md) / [Combined manuscript](article.tex)
+[Proof](Quotients.md) · [Combined manuscript](article.tex)
 
 ## A four-term relation in rank three
 
 With every triple of directions independent, two binary matchings and two ternary line bounds force four translates of one rectangle. This removes the coset hypothesis in [the deletion test](Quotients.md) for this branch. The height test in the projected array gives necessary linear conditions only.
 
-[Layer proof and height test](Layers.md) / [Combined manuscript](article.tex)
+[Layer proof and height test](Layers.md) · [Combined manuscript](article.tex)
 
 ## Three dependent directions
 
@@ -199,4 +198,4 @@ The last sections of the main proof give a separation test on saturated cosets. 
 
 For four distinct directions of rank three with a dependent triple, the planar factor has mass twelve or eighteen. The mixed deletion theorem, the twelve-point classification and the eighteen-point matching reduction below narrow this branch. They do not settle every exchange or the general planar approximation question. The connected six-by-six branch admits an exact step criterion. The equal-valuation case reduces to eight maximal linear families. For rank three with no dependent triple any nontrivial decomposition gives the rectangular obstruction under the stated orientation hypotheses.
 
-[Detailed proof](Mixed-masks.md) / [PDF](Mixed-masks.pdf) / [TeX](Mixed-masks.tex)
+[Detailed proof](Mixed-masks.md) · [PDF](Mixed-masks.pdf) · [TeX](Mixed-masks.tex)

@@ -1,7 +1,6 @@
 # Essential operations and a quantitative margin
 
-**PC-IDP-01-280**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-280 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,7 +13,7 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The local example includes the full cactus argument. Run `python -B cactus_check.py` with assertions enabled.
 
-[Entry-specific derivation](Derivation.md) / [Tree and cycle cases](cactus_check.py) / [Output](cactus_check.txt)
+[Entry-specific derivation](Derivation.md) · [Tree and cycle cases](cactus_check.py) · [Output](cactus_check.txt)
 
 ## Statement and scope
 
@@ -26,7 +25,7 @@ For positive crossing probability this gives $1-\lvert R\rvert\ge h\max(x,u)$. A
 
 The conclusion requires the indicated inputs. The calculation cannot certify its own premises.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -48,7 +47,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Essential operations and a quantitative margin*, [PC-IDP-01-280](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-280), v1.0.0. Associated study [ PC-IDP-01-A012 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -72,4 +71,4 @@ The [supporting proofs](support/proof.md), [three-cover calculation](support/Cov
 
 At fixed cluster weight strictly between zero and one, a path after deleting every strong edge characterizes a uniform strict margin as exterior activities vary. The core assumptions are stated in the proof.
 
-[Derivation](Marginal.md) / [Combined manuscript](article.tex)
+[Derivation](Marginal.md) · [Combined manuscript](article.tex)

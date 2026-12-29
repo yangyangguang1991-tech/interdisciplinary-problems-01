@@ -1,6 +1,8 @@
 # Sparse weighted random-cluster graphs
 
-PC-IDP-01-O015 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O015 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
 
@@ -93,7 +95,7 @@ If $\theta=0$ the size result suffices. Otherwise take a uniform vertex $i$ of a
 
 To restore vertex $i$, write $v_i(C)=\prod_{j\in C}(1+w_{ij})-1$. Reweight the deleted-vertex law by $\prod_C(1+v_i(C)/q)$ and normalize for that vertex. Each contacted component accounts for one merger. The factor lies between one and $e^{2c/q}$ since $0<q<1$ and expansion gives $1+v_i(C)/q\le\prod_{j\in C}(1+w_{ij}/q)$. Under this bounded tilt, contact occurs independently across components with probabilities $v_i(C)/(q+v_i(C))$. Vanishing maximum activity gives $v_i(C_1)\to e^{c\theta}-1$, so the giant contact probability tends to $\theta$ by its defining equation. The number of added open edges is tight by independent domination with bounded mean. Without contact only a tight number of sublinear components can be joined. Thus contact and membership in the final giant disagree with probability tending to zero. Taking conditional expectations, the triangle inequality and bounded convergence give vanishing class average of the absolute membership-probability error. This result permits exceptional prescribed vertices.
 
-[Research article](../../articles/PC-IDP-01-A015/README.md) / [Problem family](../../families/PC-IDP-01-F015/README.md)
+[Research article](../../articles/PC-IDP-01-A015/README.md) · [Problem family](../../families/PC-IDP-01-F015/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

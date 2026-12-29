@@ -1,7 +1,6 @@
 # Degree and leading term for higher lifts
 
-**PC-IDP-01-067**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-067 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ The leading term should separate the binary labels from the odd prime factors. A
 
 Read the argument as a proposed derivation. Any step marked as necessary or pending remains a proof obligation.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -45,7 +44,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Degree and leading term for higher lifts*, [PC-IDP-01-067](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-067), v1.0.0. Associated study [ PC-IDP-01-A002 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A002).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 
@@ -69,4 +68,4 @@ Maximal paths in the translation recurrence factor at their loop vertices. For f
 
 Run **python -B top_terms.py** in this directory with Python 3.11 or later. The [program](top_terms.py) uses [the local transitions](flags.py). Compare the [expected output](top_terms.txt). Both calculations share transition rules.
 
-[Derivation](Factors.md) / [Combined manuscript](article.tex)
+[Derivation](Factors.md) · [Combined manuscript](article.tex)

@@ -1,10 +1,12 @@
 # How do terminal partitions constrain edge and connectivity correlations?
 
-PC-IDP-01-F011 / Probabilistic combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F011 · First edition · v1.0.0
+
+**Subject** · Probabilistic combinatorics
 
 This family groups the following investigations of weighted spanning forests. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O011/README.md) / [Study](../../articles/PC-IDP-01-A011/README.md)
+[Object](../../objects/PC-IDP-01-O011/README.md) · [Study](../../articles/PC-IDP-01-A011/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

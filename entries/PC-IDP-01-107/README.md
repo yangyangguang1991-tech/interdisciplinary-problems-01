@@ -1,7 +1,6 @@
 # Frequency above 0.4011
 
-**PC-IDP-01-107**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-107 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ The resampling inequality uses the small-entropy argument and all 39 certified b
 
 The quoted threshold is retained for comparison. Stronger results are identified in the study.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -42,7 +41,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Frequency above 0.4011*, [PC-IDP-01-107](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-107), v1.0.0. Associated study [ PC-IDP-01-A006 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A006).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 
@@ -56,4 +55,4 @@ The program also compares the identifier, statement, title, claim type and evide
 
 ## Further results
 
-[Exact two-point optimum with all mixed constraints](Additional-results.md) / [Rational bounds](two_point_bounds.py) / [Test results](two_point_bounds.txt)
+[Exact two-point optimum with all mixed constraints](Additional-results.md) · [Rational bounds](two_point_bounds.py) · [Test results](two_point_bounds.txt)

@@ -1,7 +1,6 @@
 # Four heights at arity twenty-four
 
-**PC-IDP-01-143**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-143 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ The four projected levels must come from the same point set. Treating the two ma
 
 The conclusion requires the indicated inputs. The calculation cannot certify its own premises.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -42,7 +41,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Four heights at arity twenty-four*, [PC-IDP-01-143](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-143), v1.0.0. Associated study [ PC-IDP-01-A008 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A008).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -62,8 +61,8 @@ The program also compares the identifier, statement, title, claim type and evide
 
 An invariant set of six labels cannot carry both odd-step matchings in the indicated directions. Finding a common invariant set after the required translations is a separate problem.
 
-[Derivation](Six-labels.md) / [Combined manuscript](article.tex)
+[Derivation](Six-labels.md) · [Combined manuscript](article.tex)
 
 ## Companion argument
 
-[From progression approximation to valuation factors](Transfer.md) / [PDF](Transfer.pdf) / [TeX](Transfer.tex)
+[From progression approximation to valuation factors](Transfer.md) · [PDF](Transfer.pdf) · [TeX](Transfer.tex)

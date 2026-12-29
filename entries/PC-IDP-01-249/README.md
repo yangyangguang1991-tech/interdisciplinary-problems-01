@@ -1,7 +1,6 @@
 # The coefficient-four question
 
-**PC-IDP-01-249**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-249 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,29 +13,29 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The stronger constant $4-q$ holds for every placement of the three terminals on partial 2-trees, with two-terminal substitutions allowed. A further calculation covers split queries on four arms meeting at the same boundary edge or at adjacent triangles, in the configurations specified in the crossing argument.
 
-[Three-terminal inequalities and two connectivity tests on partial 2-trees](Width-two.md) / [PDF](Width-two.pdf) / [TeX](Width-two.tex)
+[Three-terminal inequalities and two connectivity tests on partial 2-trees](Width-two.md) · [PDF](Width-two.pdf) · [TeX](Width-two.tex)
 
-[width_two.py](width_two.py) / [Output](width_two.txt)  
-[unpacked.py](unpacked.py) / [Output](unpacked.txt)  
+[width_two.py](width_two.py) · [Output](width_two.txt)<br>
+[unpacked.py](unpacked.py) · [Output](unpacked.txt)
 
-[A smaller cone when two terminals lie on a completion edge](Arms.md) / [PDF](Arms.pdf) / [TeX](Arms.tex)
+[A smaller cone when two terminals lie on a completion edge](Arms.md) · [PDF](Arms.pdf) · [TeX](Arms.tex)
 
 
-[Connectivity comparisons when a separator splits both queries](Crossing.md) / [PDF](Crossing.pdf) / [TeX](Crossing.tex)
+[Connectivity comparisons when a separator splits both queries](Crossing.md) · [PDF](Crossing.pdf) · [TeX](Crossing.tex)
 
-[crossing.py](crossing.py) / [Output](crossing.txt)  
+[crossing.py](crossing.py) · [Output](crossing.txt)
 
-[Eliminating a marked vertex with two neighbors](Ear.md) / [PDF](Ear.pdf) / [TeX](Ear.tex)
+[Eliminating a marked vertex with two neighbors](Ear.md) · [PDF](Ear.pdf) · [TeX](Ear.tex)
 
-[ear_check.py](ear_check.py) / [Output](ear_check.txt)  
+[ear_check.py](ear_check.py) · [Output](ear_check.txt)
 
 The primary verification uses the Python standard library. The second implementation uses NumPy for explicit integer coefficient arrays.
 
 ## Mathematical supplements
 
-[Mixed edge scalings in the three-terminal comparison](Mixed-scalings.md) / [PDF](Mixed-scalings.pdf) / [TeX](Mixed-scalings.tex)
+[Mixed edge scalings in the three-terminal comparison](Mixed-scalings.md) · [PDF](Mixed-scalings.pdf) · [TeX](Mixed-scalings.tex)
 
-[Rank and product tests](mixed_product.py) / [Output](mixed_product.txt)
+[Rank and product tests](mixed_product.py) · [Output](mixed_product.txt)
 
 Run from this directory with Python 3.11 or newer. Keep assertions enabled.
 
@@ -52,7 +51,7 @@ Sections 2 to 4 derive the two pressure inputs used by the mixed scaling argumen
 
 Run `python -B tree_check.py` with Python 3.11 or newer and assertions enabled.
 
-[Tree bounds and pressure proof](Tree-bounds.md) / [Rational tests](tree_check.py) / [Output](tree_check.txt)
+[Tree bounds and pressure proof](Tree-bounds.md) · [Rational tests](tree_check.py) · [Output](tree_check.txt)
 
 ## Statement and scope
 
@@ -64,7 +63,7 @@ A negative self-pair score requires $z>0$, $g+k<qz/2$ and $(1+2g/(hz))(1+2k/(hz)
 
 The question or extension remains open in this treatment.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -86,7 +85,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *The coefficient-four question*, [PC-IDP-01-249](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-249), v1.0.0. Associated study [ PC-IDP-01-A012 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the result
 
@@ -114,7 +113,7 @@ Run each of [crossing.py](crossing.py), [quadratic.py](quadratic.py) and [partit
 
 ## A sufficient condition from rank concentration
 
-[Paper](entropy.pdf) / [TeX source](entropy.tex). The refined bound uses only the sum of the two unconditional attachment probabilities. The proof includes the entropy estimate and states the incident-edge input separately.
+[Paper](entropy.pdf) · [TeX source](entropy.tex). The refined bound uses only the sum of the two unconditional attachment probabilities. The proof includes the entropy estimate and states the incident-edge input separately.
 
 ## Additional exact checks
 
@@ -130,7 +129,7 @@ The program also compares the identifier, statement, title, claim type and evide
 
 ## A sufficient interval from the independent endpoint
 
-[Article](Three-terminals.pdf) / [Source](Three-terminals.tex) / [Argument](Three-terminals.md)
+[Article](Three-terminals.pdf) · [Source](Three-terminals.tex) · [Argument](Three-terminals.md)
 
 With $d=2j+1\ge5$, choose $j$ equal to the number of vertices minus one or the cycle rank of a connected graph. For $K=2,4$ the condition $(1-q)/q\le K/(2(d+11)^2)$ suffices for the coefficient-$K$ test, using the stated incident-edge and target-wiring inputs. Use the better bound when several are available. The condition still depends on the degree.
 
@@ -144,7 +143,7 @@ pdflatex -no-shell-escape -halt-on-error Three-terminals.tex
 
 The [integer check](three_terminals.js) treats the four-vertex complete graph with activities zero, one half or two on each edge. The first two vertices are the roots and the third is the mark. It tests both choices of degree, compares three parameter values with the independent endpoint and applies the quadratic test when its premise holds. The [expected counts](three_terminals.txt) describe those finite tests.
 
-[Degree and cactus bounds](Tree-degree.md) / [Degree and cactus bounds source](Tree-degree.tex) / [Degree and cactus bounds PDF](Tree-degree.pdf)
+[Degree and cactus bounds](Tree-degree.md) · [Degree and cactus bounds source](Tree-degree.tex) · [Degree and cactus bounds PDF](Tree-degree.pdf)
 
 ## Further results
 
@@ -154,19 +153,19 @@ The [integer check](three_terminals.js) treats the four-vertex complete graph wi
 
 For every cluster weight strictly between zero and one, the coefficient-four inequality holds on every graph of cycle rank at most four and after arbitrary two-terminal edge substitutions. The proof separates a finite polynomial calculation from the operations used to recover all graphs in this class. The unrestricted question remains open.
 
-[Proof](Rank-four.md) / [Paper](Rank-four.pdf) / [Source](Rank-four.tex) / [Programs and counts](Cone-calculation.md)
+[Proof](Rank-four.md) · [Paper](Rank-four.pdf) · [Source](Rank-four.tex) · [Programs and counts](Cone-calculation.md)
 
 ## Three-terminal coefficients and composition
 
 The coefficient-four criterion holds for every three-terminal host of cycle rank at most six or with at most sixteen ordinary edges, including arbitrary two-terminal replacements. A stronger allocation result gives the two upper margins after gluing. The unrestricted criterion remains open here.
 
-[Theorem and proof](Coefficient-cone.md) / [PDF](Coefficient-cone.pdf) / [TeX](Coefficient-cone.tex) / [Programs and output](cone/README.md)
+[Theorem and proof](Coefficient-cone.md) · [PDF](Coefficient-cone.pdf) · [TeX](Coefficient-cone.tex) · [Programs and output](cone/README.md)
 
 ## Repeated changes at the three sites
 
 Attaching an arbitrary two-terminal network to any pair of the three sites or moving a site along a new two-terminal network preserves the coefficient inequalities with the stated allocation. The sites after the operation specify the next step. One consequence covers the last three vertices of the third power of a path of any length and the associated gluing at two roots. No global size bound applies to the resulting networks.
 
-[Theorem and proof](Extensions.md) / [PDF](Extensions.pdf) / [TeX](Extensions.tex) / [Arithmetic](extensions.py) / [Output](extensions.txt)
+[Theorem and proof](Extensions.md) · [PDF](Extensions.pdf) · [TeX](Extensions.tex) · [Arithmetic](extensions.py) · [Output](extensions.txt)
 
 Run **python -B extensions.py** with Python 3.11 or later. The 3600 equalities use polynomial interpolation. The coefficient signs and induction are proved separately.
 
@@ -174,7 +173,7 @@ Run **python -B extensions.py** with Python 3.11 or later. The 3600 equalities u
 
 When two networks share all three sites and no other vertices, the coefficient inequalities with a movable deduction are preserved. A linear test for the deduction reduces the sign calculation to 21 pairs of rays. This permits any number of stars on the same hubs. After making two such networks, identify just their two roots to obtain the stated four margins for the roots and marks.
 
-[Proof](Three-site-unions.md) / [Paper](Three-site-unions.pdf) / [TeX](Three-site-unions.tex) / [Finite starting classes and four margins](Coefficient-cone.md)
+[Proof](Three-site-unions.md) · [Paper](Three-site-unions.pdf) · [TeX](Three-site-unions.tex) · [Finite starting classes and four margins](Coefficient-cone.md)
 
 Use Python 3.11 or later with assertions enabled. Run **python -B unions.py** for the [direct expansion](unions.py) and compare the [table](unions.txt). Run **python -B interpolate.py** for the [interpolation and partition calculations](interpolate.py) and compare the [output](interpolate.txt). Both programs use only the standard library.
 
@@ -184,7 +183,7 @@ Theorem 2 gives the quadratic test with constant four for arbitrary choices of t
 
 Here a cover is a set of at most three vertices meeting every edge. There is no bound on the number of vertices outside it. The transfer and its separate reconstruction address the four margins and the three-site allocation.
 
-[Proof](Cover.md) / [Paper](Cover.pdf) / [TeX](Cover.tex) / [Transfer](hubs.py) / [Counts](hubs.txt) / [Partition inversion](lattice.py) / [Output](lattice.txt)
+[Proof](Cover.md) · [Paper](Cover.pdf) · [TeX](Cover.tex) · [Transfer](hubs.py) · [Counts](hubs.txt) · [Partition inversion](lattice.py) · [Output](lattice.txt)
 
 Run **python -B hubs.py** and **python -B lattice.py** in this directory with Python 3.11 or later and assertions enabled. Both calculations use only the standard library. Compare their coefficient digests and the two output files. The general question beyond this class is separate.
 
@@ -192,7 +191,7 @@ Run **python -B hubs.py** and **python -B lattice.py** in this directory with Py
 
 When a vertex cover of at most four vertices contains all query sites, the four activity coefficient inequalities and the three-site allocation hold for every cluster weight strictly between zero and one. Direct edges, arbitrarily many exterior stars on any of the four triples or on the full cover, and two-terminal replacements are included. For three covering vertices the companion result allows arbitrary query positions. The general problem remains separate.
 
-[Proof](Marked.md) / [Paper](Marked.pdf) / [TeX](Marked.tex) / [Signs](marked.py) / [Output](marked.txt) / [Refinement sums](spectra.py) / [Output](spectra.txt)
+[Proof](Marked.md) · [Paper](Marked.pdf) · [TeX](Marked.tex) · [Signs](marked.py) · [Output](marked.txt) · [Refinement sums](spectra.py) · [Output](spectra.txt)
 
 Run **python -B marked.py** and **python -B spectra.py** in this directory with Python 3.11 or later and assertions enabled. The first calculation tests 8,709,120 polynomials on 1,134 product columns. The second compares every column with a product formula for its 225 cumulative sums and checks the single-edge maps and query weights. The paper explains the two distinct roles of these programs.
 
@@ -202,24 +201,24 @@ A vertex cover of size at most four may miss one distinct query site. At cluster
 
 Read [Theorem 3 and its proof](Marked.md#a-single-marked-vertex-outside-the-cover) or the [paper](Marked.pdf) with its [source](Marked.tex). Run **python -B linear.py**, **python -B exterior.py** and **python -B scorecheck.py** with Python 3.11 or later in this directory. Leave assertions enabled. The calculation uses the local transfer modules and tests 115,240,320 signs for the exterior site. A separate implementation compares 345,600 score vectors.
 
-[Linear tests](linear.py) / [Output](linear.txt) / [Exterior site](exterior.py) / [Output](exterior.txt) / [Score check](scorecheck.py) / [Output](scorecheck.txt)
+[Linear tests](linear.py) · [Output](linear.txt) · [Exterior site](exterior.py) · [Output](exterior.txt) · [Score check](scorecheck.py) · [Output](scorecheck.txt)
 
 ## A simultaneous restriction on all edges
 
 In any least-edge failure, the wired responses of ordinary root connection and mark attachment have the same strict sign at every edge. Summing over an incident star bounds the gap in the coefficient-four test. The argument gives necessary conditions only.
 
-[Derivation](Response.md) / [Exact examples](response.py) / [Expected output](response.txt)
+[Derivation](Response.md) · [Exact examples](response.py) · [Expected output](response.txt)
 
 ## Component sizes and three-terminal connectivity bounds
 
 A connected-component estimate proves the coefficient-four test when $1-q\le4/(n^2-4)$. Connected cuts give sufficient conditions at all cluster weights for dense graphs. The unrestricted case remains separate. A sharper expansion keeps only cuts separating the two specified vertices. This gives sufficient conditions in terms of bridges and a direct link even when the rest of the graph has unrestricted size.
 
-[Detailed proof](Components.md) / [PDF](Components.pdf) / [TeX](Components.tex)
+[Detailed proof](Components.md) · [PDF](Components.pdf) · [TeX](Components.tex)
 
 The resistance estimate gives a sufficient test using induced paths. With $h=1-q$, a link from the mark to either root of activity at least $q/[2(1+h)]$ suffices for coefficient four without an ordering hypothesis. Links to both roots with activity product at least $h/[2(1+h)]$ suffice for coefficient two. The exact regions concern a relaxation of the possible terminal probabilities. The parallel composition criterion treats all real coefficients at least two and all partners in the specified relaxation. A three-edge star of equal activities at least one half suffices for coefficient four.
 
-[Program](resistance.py) / [Output](resistance.txt)  
-[Program](links.py) / [Output](links.txt)  
-[Program](partners.py) / [Output](partners.txt)
+[Program](resistance.py) · [Output](resistance.txt)<br>
+[Program](links.py) · [Output](links.txt)<br>
+[Program](partners.py) · [Output](partners.txt)
 
 Section 6 of [Tree bounds](Tree-bounds.md) characterizes equality in the lower covariance comparison and bounds the strict difference by a product of incident differences in two smaller graphs. The [exact calculation](tree_check.py) includes both lower and upper comparisons.

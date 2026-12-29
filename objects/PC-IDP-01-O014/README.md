@@ -1,6 +1,8 @@
 # Bipartite regular approximations
 
-PC-IDP-01-O014 / Extremal graph theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O014 · First edition · v1.0.0
+
+**Subject** · Extremal graph theory
 
 Can a finite edge law be realized with large girth, degree and vertex connectivity? We separate exact network identities from large-degree realization requirements.
 
@@ -343,7 +345,7 @@ Hence one sufficiently large finite $k$ makes the scaled determinant $\widehat P
 **Positive margins and dual independent sets.** 
 Use the multigraph just constructed as the fixed input in the regular realization theorem. Choose the spanning tree to contain the probes and a shortest path between them. The uniform positive minimum loses at most three times the uniform approximation error. For all sufficiently large degrees this leaves at least half the original margin on the same interval. In the connected law set $v=1/x$ and complement the edge set as in the opening argument. The resulting independent sets of the dual matroid have weight proportional to $x^{\#I}$ and retain the two inclusion covariances under complementation of both indicators. The girth of the cographic matroid is the size of a smallest bond, which is $d$ by vertex connectivity and regularity. This last use of girth is distinct from the length of a shortest cycle in the host graph.
 
-[Research article](../../articles/PC-IDP-01-A014/README.md) / [Problem family](../../families/PC-IDP-01-F014/README.md)
+[Research article](../../articles/PC-IDP-01-A014/README.md) · [Problem family](../../families/PC-IDP-01-F014/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

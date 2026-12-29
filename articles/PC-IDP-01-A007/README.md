@@ -1,10 +1,10 @@
 # Correlations and zeros in the Ising model
 
-PC-IDP-01-A007 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A007 · First edition · v1.0.0
 
 Which finite and asymptotic estimates follow from the specified current and field comparisons? The scale-dependent conclusions have analytic inputs beyond the finite identities.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

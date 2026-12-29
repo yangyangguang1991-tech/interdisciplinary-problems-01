@@ -1,6 +1,8 @@
 # Two probe edges on the Guo graph
 
-PC-IDP-01-O013 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O013 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 Which weights and subdivisions preserve a strict positive sign? Probe insertion allows the sign to be computed on a graph with the two probes removed.
 
@@ -287,7 +289,7 @@ $$
 
 Thus the minimizer has norm at most $10^{-34}$ and lies in the interior. The drop from $P(0,y)$ is at most $10^{-76}$ by minimizing the quadratic. The minimum is continuous by uniform continuity and increases by at least $3\cdot10^{-7}$ times the increment in $y$, by taking minima in the uniform pointwise comparison. At $y=-10^{-46}$ the center is negative. At $y=10^{-46}$ the center exceeds $3\cdot10^{-53}-10^{-60}$, so the minimum is positive. There is exactly one zero of $m$. At this zero all activity vectors except the unique minimizer have strictly positive determinant difference. The single-transition property therefore places their transitions strictly below the one at the minimizer. Rounding the two rational endpoints outwards proves the displayed bracket. Since permutations of the symmetric vertices preserve the box and the objective, uniqueness forces equal values within every edge orbit, without assuming that symmetry in the optimization.
 
-[Research article](../../articles/PC-IDP-01-A013/README.md) / [Problem family](../../families/PC-IDP-01-F013/README.md)
+[Research article](../../articles/PC-IDP-01-A013/README.md) · [Problem family](../../families/PC-IDP-01-F013/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,10 +1,10 @@
 # Positive edge covariance in small cluster weight
 
-PC-IDP-01-A013 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A013 · First edition · v1.0.0
 
 Which weights and subdivisions preserve a strict positive sign? Probe insertion allows the sign to be computed on a graph with the two probes removed.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

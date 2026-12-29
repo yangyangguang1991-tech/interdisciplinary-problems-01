@@ -1,7 +1,6 @@
 # The high-rank case at arity 36
 
-**PC-IDP-01-153**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-153 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ The dependent rank-three case has four active directions with masses $2,2,3,3$. 
 
 The stated special case leaves the wider question unsettled.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -42,7 +41,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *The high-rank case at arity 36*, [PC-IDP-01-153](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-153), v1.0.0. Associated study [ PC-IDP-01-A008 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A008).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the result
 
@@ -60,13 +59,13 @@ The program also compares the identifier, statement, title, claim type and evide
 
 For four directions of rank three with every triple independent, a full deletion quotient or the stated two-coset projection hypotheses give a rectangular obstruction.
 
-[Proof](Quotients.md) / [Combined manuscript](article.tex)
+[Proof](Quotients.md) · [Combined manuscript](article.tex)
 
 ## A four-term relation in rank three
 
 With every triple of directions independent, two binary matchings and two ternary line bounds force four translates of one rectangle. This removes the coset hypothesis in [the deletion test](Quotients.md) for this branch. The height test in the projected array gives necessary linear conditions only.
 
-[Layer proof and height test](Layers.md) / [Combined manuscript](article.tex)
+[Layer proof and height test](Layers.md) · [Combined manuscript](article.tex)
 
 ## Three dependent directions
 
@@ -76,4 +75,4 @@ The last sections of the main proof give a separation test on saturated cosets. 
 
 For four distinct directions of rank three with a dependent triple, the planar factor has mass twelve or eighteen. The mixed deletion theorem, the twelve-point classification and the eighteen-point matching reduction below narrow this branch. They do not settle every exchange or the general planar approximation question. The connected six-by-six branch admits an exact step criterion. The equal-valuation case reduces to eight maximal linear families. For rank three with no dependent triple any nontrivial decomposition gives the rectangular obstruction under the stated orientation hypotheses.
 
-[Detailed proof](Mixed-masks.md) / [PDF](Mixed-masks.pdf) / [TeX](Mixed-masks.tex)
+[Detailed proof](Mixed-masks.md) · [PDF](Mixed-masks.pdf) · [TeX](Mixed-masks.tex)

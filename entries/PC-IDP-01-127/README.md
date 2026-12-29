@@ -1,7 +1,6 @@
 # Comparing correlation lengths
 
-**PC-IDP-01-127**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-127 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,7 +13,7 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The following papers give the direct argument. Other approaches in the entry use the hypotheses stated with them.
 
-[Comparing correlation lengths by prediction from a plane](Lengths.md) / [PDF](Lengths.pdf) / [TeX](Lengths.tex)
+[Comparing correlation lengths by prediction from a plane](Lengths.md) · [PDF](Lengths.pdf) · [TeX](Lengths.tex)
 
 ## Statement and scope
 
@@ -24,7 +23,7 @@ For the isotropic nearest-neighbor zero-field Ising model on $\mathbb Z^d$, $d\g
 
 Prediction from a plane gives a doubling bound on layer sums. Reflection gives the reverse exponential comparison. The constants may depend on the quantile and the dimension.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Comparing correlation lengths*, [PC-IDP-01-127](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-127), v1.0.0. Associated study [ PC-IDP-01-A007 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A007).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -66,4 +65,4 @@ The program also compares the identifier, statement, title, claim type and evide
 
 For each fixed quantile strictly between zero and one, prediction from a plane compares its radius to both the exponential and second-moment lengths in dimensions $d\ge2$. The argument derives the required uniform tail estimate.
 
-[Derivation](Lengths.md) / [Paper](Lengths.pdf) / [TeX](Lengths.tex)
+[Derivation](Lengths.md) · [Paper](Lengths.pdf) · [TeX](Lengths.tex)

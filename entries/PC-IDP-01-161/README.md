@@ -1,7 +1,6 @@
 # A common mean excludes two closed matching groups
 
-**PC-IDP-01-161**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-161 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ The two-polygon equation gives the common mean $(A+B)/2$. With four polygons it 
 
 The stated special case leaves the wider question unsettled.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -42,7 +41,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *A common mean excludes two closed matching groups*, [PC-IDP-01-161](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-161), v1.0.0. Associated study [ PC-IDP-01-A008 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A008).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the result
 
@@ -60,4 +59,4 @@ The program also compares the identifier, statement, title, claim type and evide
 
 Under the stated integral array hypotheses, two parallel matchings at distinct binary levels cannot both preserve rows, columns or groups. Only the diagonal residue direction with both coordinates equal and nonzero modulo three remains possible for parallel steps. The proof includes a construction showing why equal levels require different hypotheses.
 
-[Proof](Parallel.md) / [PDF](Parallel.pdf) / [TeX](Parallel.tex)
+[Proof](Parallel.md) · [PDF](Parallel.pdf) · [TeX](Parallel.tex)

@@ -1,7 +1,6 @@
 # No cancellation in the first crossing term
 
-**PC-IDP-01-276**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-276 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -24,7 +23,7 @@ A separate reachability argument excludes saturation of the normalized ratio. Th
 
 The conclusion requires the indicated inputs. The calculation cannot certify its own premises.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *No cancellation in the first crossing term*, [PC-IDP-01-276](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-276), v1.0.0. Associated study [ PC-IDP-01-A012 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -66,4 +65,4 @@ The [supporting proofs](support/proof.md), [three-cover calculation](support/Cov
 
 Under the specified core assumptions, the constant term for the crossing product is positive. Positivity for the reduced covariance additionally requires reachability. Two ordinary edges joining opposite pairs show why this matters.
 
-[Derivation](Marginal.md) / [Combined manuscript](article.tex)
+[Derivation](Marginal.md) · [Combined manuscript](article.tex)

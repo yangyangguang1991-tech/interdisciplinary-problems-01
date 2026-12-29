@@ -1,7 +1,6 @@
 # Two coefficient bounds for exact crossings
 
-**PC-IDP-01-191**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-191 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -16,7 +15,7 @@ For the two comparisons, the following argument supplies an explicit graph class
 
 [Entry-specific derivation](Derivation.md)
 
-[Cactus calculations](cactus_check.py) / [Output](cactus_check.txt)
+[Cactus calculations](cactus_check.py) · [Output](cactus_check.txt)
 
 Run `python -B cactus_check.py` with Python 3.11 or newer and assertions enabled.
 
@@ -30,7 +29,7 @@ Clear the normalizer and powers of $q$ separately for both choices of marginal. 
 
 The stated totals are tied to the specified finite search. The local example checks only the quantities listed below.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -52,7 +51,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Two coefficient bounds for exact crossings*, [PC-IDP-01-191](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-191), v1.0.0. Associated study [ PC-IDP-01-A012 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 

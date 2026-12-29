@@ -1,6 +1,8 @@
 # Union-closed set systems
 
-PC-IDP-01-O006 / Extremal set theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O006 · First edition · v1.0.0
+
+**Subject** · Extremal set theory
 
 What can conditional resampling certify about the most frequent element? The numerical targets are benchmarks in an existing method. Stronger public estimates are cited.
 
@@ -205,7 +207,7 @@ Keep the same reference splits and take $v_C=\gamma$, $g_C=-\gamma^2$, $v_i=-\al
 
 At $m=0.5988888,z=0.68792$ we have $a>0.39$, $c<0.017$, $A_0>1.12$ and $B_0<0.84$, so the first branch applies. The certified value is between $-109\cdot10^{-9}$ and $-108\cdot10^{-9}$. This excludes uniform positivity by the specified deterministic record argument only.
 
-[Research article](../../articles/PC-IDP-01-A006/README.md) / [Problem family](../../families/PC-IDP-01-F006/README.md)
+[Research article](../../articles/PC-IDP-01-A006/README.md) · [Problem family](../../families/PC-IDP-01-F006/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

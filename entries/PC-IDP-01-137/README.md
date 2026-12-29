@@ -1,7 +1,6 @@
 # A parity test for four powers
 
-**PC-IDP-01-137**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-137 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -24,7 +23,7 @@ The exponent set has mask $(1+x^a)(1+x^b)$. The tiling test gives the parity con
 
 The conclusion requires the indicated inputs. The calculation cannot certify its own premises.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *A parity test for four powers*, [PC-IDP-01-137](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-137), v1.0.0. Associated study [ PC-IDP-01-A008 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A008).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -66,8 +65,8 @@ The program also compares the identifier, statement, title, claim type and evide
 
 For exponents $0,a,b,a+b$ with distinct positive $a,b$, approximation with a bounded number of progressions is equivalent to $v_2(a)\ne v_2(b)$. No coprimality assumption on these two integers is needed.
 
-[Derivation](Four-powers.md) / [Combined manuscript](article.tex)
+[Derivation](Four-powers.md) · [Combined manuscript](article.tex)
 
 ## Companion argument
 
-[From progression approximation to valuation factors](Transfer.md) / [PDF](Transfer.pdf) / [TeX](Transfer.tex)
+[From progression approximation to valuation factors](Transfer.md) · [PDF](Transfer.pdf) · [TeX](Transfer.tex)

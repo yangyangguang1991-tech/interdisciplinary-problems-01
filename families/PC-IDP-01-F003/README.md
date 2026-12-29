@@ -1,10 +1,12 @@
 # Which local constraints on addition or subtraction control a global extremum?
 
-PC-IDP-01-F003 / Additive combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F003 · First edition · v1.0.0
+
+**Subject** · Additive combinatorics
 
 This family groups the following investigations of finite sum and difference sets. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O003/README.md) / [Study](../../articles/PC-IDP-01-A003/README.md)
+[Object](../../objects/PC-IDP-01-O003/README.md) · [Study](../../articles/PC-IDP-01-A003/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

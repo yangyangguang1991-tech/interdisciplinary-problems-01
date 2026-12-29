@@ -1,10 +1,10 @@
 # Frequency certificates for union-closed families
 
-PC-IDP-01-A006 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A006 · First edition · v1.0.0
 
 What can conditional resampling certify about the most frequent element? The numerical targets are benchmarks in an existing method. Stronger public estimates are cited.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,10 +1,12 @@
 # When do hazard and boundary restrictions imply log-concavity for distances and flow values?
 
-PC-IDP-01-F017 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F017 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 This family groups the following investigations of random integer lengths and planar capacity networks. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O017/README.md) / [Study](../../articles/PC-IDP-01-A017/README.md)
+[Object](../../objects/PC-IDP-01-O017/README.md) · [Study](../../articles/PC-IDP-01-A017/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

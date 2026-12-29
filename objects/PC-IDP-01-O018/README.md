@@ -1,6 +1,8 @@
 # Threshold laws of binary network distances
 
-PC-IDP-01-O018 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O018 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 How sharply can consecutive distance tails be compared with binomial and Poisson laws? The sharp trial budget for distance and the additional two-column representation for flow have distinct proofs.
 
@@ -589,7 +591,7 @@ $$
 
 For a minimum, multiply the two survival sequences. This establishes survival log-concavity under both independent operations. The argument for survival probabilities alone does not give the Poisson comparisons. A separate optimization below treats every index.
 
-[Research article](../../articles/PC-IDP-01-A018/README.md) / [Problem family](../../families/PC-IDP-01-F018/README.md)
+[Research article](../../articles/PC-IDP-01-A018/README.md) · [Problem family](../../families/PC-IDP-01-F018/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

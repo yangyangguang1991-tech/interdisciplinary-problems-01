@@ -1,10 +1,10 @@
 # Weighted sums, masks and translational tilings
 
-PC-IDP-01-A008 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A008 · First edition · v1.0.0
 
 When can near-maximal sums be approximated by a bounded number of progressions? The construction is elementary. The converse involves an analytic reduction and arithmetic of masks.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 # Noise on the sign cube
 
-PC-IDP-01-O010 / Analysis of Boolean functions
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O010 · First edition · v1.0.0
+
+**Subject** · Analysis of Boolean functions
 
 When does a two-coordinate function overtake a dictator as the entropy order varies? The comparison of two functions can be established locally without a classification of all maximizers.
 
@@ -193,7 +195,7 @@ If no common $r_0,\eta$ existed, take $r\downarrow0$ and $49/100\le q\le Q(r)+o(
 **Related work and parameter conventions.** 
 The arbitrary-mean half-order case for all correlations is treated by Le. See also the asymmetric half-order result by Ky and the symmetric results of Javanmard, Mirrokni and Woodruff. The balanced higher-order problem studied by Ky fixes the mean. That restriction would exclude the two-bit competitor with mean one quarter here. The proof above varies the mean, takes a small positive absolute correlation and does not claim an all-noise comparison. The exact finite checks in \texttt{high-noise} concern specific dimensions and parameters only.
 
-[Research article](../../articles/PC-IDP-01-A010/README.md) / [Problem family](../../families/PC-IDP-01-F010/README.md)
+[Research article](../../articles/PC-IDP-01-A010/README.md) · [Problem family](../../families/PC-IDP-01-F010/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

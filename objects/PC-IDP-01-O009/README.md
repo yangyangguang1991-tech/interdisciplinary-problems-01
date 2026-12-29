@@ -1,6 +1,8 @@
 # A pair of eighteen-loop periods
 
-PC-IDP-01-O009 / Mathematical physics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O009 · First edition · v1.0.0
+
+**Subject** · Mathematical physics
 
 What separation follows from the given angular integral and strip estimates? We separate an explicit exponent calculation from the underlying analytic continuation.
 
@@ -192,7 +194,7 @@ $$
 
 This proves the stated numerical separation within the derivation. The quantitative estimate uses the specified graph only. No implication in the reverse direction between periods and Hepp bounds is asserted.
 
-[Research article](../../articles/PC-IDP-01-A009/README.md) / [Problem family](../../families/PC-IDP-01-F009/README.md)
+[Research article](../../articles/PC-IDP-01-A009/README.md) · [Problem family](../../families/PC-IDP-01-F009/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

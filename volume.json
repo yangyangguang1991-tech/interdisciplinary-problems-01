@@ -6,7 +6,7 @@
   "identifier": "IDP-01",
   "language": "English",
   "entry_index": "catalog.json",
-  "description": "A collection of 466 entries in discrete mathematics, probability and mathematical physics, organized in eighteen studies.",
+  "description": "The 18 studies cover subset sums, translational tilings, quantum information, the Ising and random-cluster models, matroid theory and network flows. The 466 entries include proposed proofs, conditional arguments, counterexamples and reproducible computations.",
   "disciplines": [
     "Mathematics",
     "Physics",

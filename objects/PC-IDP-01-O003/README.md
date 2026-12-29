@@ -1,6 +1,8 @@
 # Finite sum and difference sets
 
-PC-IDP-01-O003 / Additive combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O003 · First edition · v1.0.0
+
+**Subject** · Additive combinatorics
 
 Which local constraints on addition or subtraction control a global extremum? We treat borrow states, convolution profiles and forbidden graph differences separately.
 
@@ -108,7 +110,7 @@ For $\ell$ missing sums the difference
 $\mathbf1_{\ell\ge2}-\binom\ell2+2\binom\ell3$
 lies between zero and $3\binom\ell4$ by expansion. Four distinct bases contain a noncollinear triple. For these triples there are $(t/9-1)/2$ noncentral blocks, and $15306<6^6$. For the other discarded terms use $18<36$ and $\sqrt3<6^{1/3}$. Allowing at most $O(t^4)$ choices bounds the whole remainder by the displayed error. The leading triple correction has multiplier twice the line count times nine and the central count, giving $b$ as asserted.
 
-[Research article](../../articles/PC-IDP-01-A003/README.md) / [Problem family](../../families/PC-IDP-01-F003/README.md)
+[Research article](../../articles/PC-IDP-01-A003/README.md) · [Problem family](../../families/PC-IDP-01-F003/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

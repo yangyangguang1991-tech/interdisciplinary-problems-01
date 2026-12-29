@@ -1,7 +1,6 @@
 # From odd counts to a leading coefficient
 
-**PC-IDP-01-058**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-058 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,9 +13,9 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The following papers give the direct argument. Other approaches in the entry use the hypotheses stated with them.
 
-[Distinct modular subset sums for growing even shifts](Uniform.md) / [PDF](Uniform.pdf) / [TeX](Uniform.tex)
+[Distinct modular subset sums for growing even shifts](Uniform.md) · [PDF](Uniform.pdf) · [TeX](Uniform.tex)
 
-[uniform_odd.py](uniform_odd.py) / [Output](uniform_odd.txt)
+[uniform_odd.py](uniform_odd.py) · [Output](uniform_odd.txt)
 
 ## Local derivation
 
@@ -30,7 +29,7 @@ For odd $p\ge1$, $M=2^k+p$ and $(2^sp)^{12}(\log_2 k)^{16}\le k$, the count afte
 
 The relative error is $2^{-k+O(p\log k)}$ uniformly as $k$ grows. Interpolation forces a run with zero binary labels. A subgroup count controls the residuals in the exact recurrence. No unrestricted growth in the shift is asserted.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -55,7 +54,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *From odd counts to a leading coefficient*, [PC-IDP-01-058](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-058), v1.0.0. Associated study [ PC-IDP-01-A002 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A002).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -81,8 +80,8 @@ The [weighted error test](Derivation.md) gives absolute constants for all number
 
 For fixed odd $p$, write $w=\Omega(p)$ with multiplicities. The directional factorization bounds the odd count by a constant times $2^k\varphi(2^k+p)k^{w-1}$. Ordered blocks attain the same order. The uniform estimate on a growing range of levels is existential and supplies no prescribed growth rate. The upper bound uses the extraction argument and its stated inputs.
 
-[Derivation](Growth.md) / [Combined manuscript](article.tex)
+[Derivation](Growth.md) · [Combined manuscript](article.tex)
 
 ## Companion argument
 
-[Two reduction depths for distinct subset sums](Depths.md) / [PDF](Depths.pdf) / [TeX](Depths.tex) / [Program](depths.py) / [Output](depths.txt)
+[Two reduction depths for distinct subset sums](Depths.md) · [PDF](Depths.pdf) · [TeX](Depths.tex) · [Program](depths.py) · [Output](depths.txt)

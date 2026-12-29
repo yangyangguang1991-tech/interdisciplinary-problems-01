@@ -1,7 +1,6 @@
 # A dual-rank interval
 
-**PC-IDP-01-384**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-384 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -24,7 +23,7 @@ The joint determinant retains its sign. The ordinary exponents in the quadratic 
 
 Read the argument as a proposed derivation. Any step marked as necessary or pending remains a proof obligation.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *A dual-rank interval*, [PC-IDP-01-384](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-384), v1.0.0. Associated study [ PC-IDP-01-A016 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A016).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 
@@ -64,6 +63,6 @@ A flag representative that was recorded as a blocker cannot use the same class a
 
 Run **python -B flags_bound.py** with Python 3.11 or later and assertions enabled. The [test](flags_bound.py) covers 6,692 configurations and 121,128 ordered sample pairs. See [expected output](flags_bound.txt).
 
-[Derivation](Flag.md) / [Combined manuscript](article.tex)
+[Derivation](Flag.md) · [Combined manuscript](article.tex)
 
 The [dual comparison](Flag.md#a-stronger-comparison-on-both-sides-of-duality) strengthens the coefficient bound to $D\succeq3P/5$ in the same rank or dual-rank interval. See the [exact tests](flags_dual.py).

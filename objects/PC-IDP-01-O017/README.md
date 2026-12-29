@@ -1,6 +1,8 @@
 # Random integer lengths and planar capacity networks
 
-PC-IDP-01-O017 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O017 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 When do hazard and boundary restrictions imply log-concavity for distances and flow values? Discrete passage times, flow capacities and boundary placement are treated separately.
 
@@ -194,7 +196,7 @@ $$
 
 by successive tail ratios, or directly if a factor on the right vanishes. This covers every placement on $K_{3,n}$ for $n\ge3$. Disjoint edge subdivisions with the original terminals preserve the conclusions. No statement about new terminals internal to those subdivisions is needed.
 
-[Research article](../../articles/PC-IDP-01-A017/README.md) / [Problem family](../../families/PC-IDP-01-F017/README.md)
+[Research article](../../articles/PC-IDP-01-A017/README.md) · [Problem family](../../families/PC-IDP-01-F017/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

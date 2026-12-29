@@ -1,6 +1,8 @@
 # Reproducing calculations
 
-Use Python 3.12 with assertions enabled, NumPy for array programs and Node.js 24 for JavaScript. The short entry programs use the Python standard library. Some supplementary computations use 64-bit PowerShell 7 and .NET 8 or newer. Consult the study's program guide before starting a large search.
+[Volume](README.md) · [Reading guide](GUIDE.md) · [Programs by entry](Derivations.md) · [Numbered jobs](indexes/Replay.csv)
+
+For the full set of computations, use Python 3.12 with assertions enabled, NumPy for array programs and Node.js 24 for JavaScript. Python 3.11 or later suffices for exporting individual entries and running their short local checks. The short entry programs use the Python standard library. Some supplementary computations use 64-bit PowerShell 7 and .NET 8 or newer. Consult the study's program guide before starting a large search.
 
 ## Repository checks
 
@@ -114,19 +116,19 @@ The [three-terminal calculation](entries/PC-IDP-01-249/cone/README.md) generates
 
 ## Additional calculations by entry
 
-Run the following programs with Python 3.11 or later in the named entry directory. Use **python -B** followed by the script name. Leave assertions enabled. Compare the output with the text file of the same stem. Keep the other Python files in that directory. The [file index](Derivations.md) lists the programs and transcripts for every entry.
+Run the following programs with Python 3.11 or later in the named entry directory. Use `python -B` followed by the script name. Leave assertions enabled. Compare the output with the text file of the same stem. Keep the other Python files in that directory. The [file index](Derivations.md) lists the programs and transcripts for every entry.
 
 | Entry | Programs | Scope |
 | --- | --- | --- |
-| [111](entries/PC-IDP-01-111/Midpoint.md) | midpoint.py, deletion.py | Integer spin sums and the path estimate on graphs of order five |
-| [162](entries/PC-IDP-01-162/Common-axis.md) | rows.py, levels.py, lift.py, mixed_rows.py | Shapes, rational obstructions, modular lifts and exact permutation tests |
-| [249](entries/PC-IDP-01-249/Marked.md) | marked.py, spectra.py, linear.py | Product columns, refinement sums and the three-site bound |
-| [261](entries/PC-IDP-01-261/Marked.md) | exterior.py, scorecheck.py | All exterior signs and an independent check of the local scores |
-| [383](entries/PC-IDP-01-383/Flag.md) | flags_bound.py | Complementary samples and the centred determinant estimate |
-| [466](entries/PC-IDP-01-466/Hubs.md) | bundles.py, core_trials.py | Terminal bounds, minimum capacities and residual supports |
+| [111](entries/PC-IDP-01-111/Midpoint.md) | [`midpoint.py`](entries/PC-IDP-01-111/midpoint.py) · [`deletion.py`](entries/PC-IDP-01-111/deletion.py) | Integer spin sums and the path estimate on graphs of order five |
+| [162](entries/PC-IDP-01-162/Common-axis.md) | [`rows.py`](entries/PC-IDP-01-162/rows.py) · [`levels.py`](entries/PC-IDP-01-162/levels.py) · [`lift.py`](entries/PC-IDP-01-162/lift.py) · [`mixed_rows.py`](entries/PC-IDP-01-162/mixed_rows.py) | Shapes, rational obstructions, modular lifts and exact permutation tests |
+| [249](entries/PC-IDP-01-249/Marked.md) | [`marked.py`](entries/PC-IDP-01-249/marked.py) · [`spectra.py`](entries/PC-IDP-01-249/spectra.py) · [`linear.py`](entries/PC-IDP-01-249/linear.py) | Product columns, refinement sums and the three-site bound |
+| [261](entries/PC-IDP-01-261/Marked.md) | [`exterior.py`](entries/PC-IDP-01-261/exterior.py) · [`scorecheck.py`](entries/PC-IDP-01-261/scorecheck.py) | All exterior signs and an independent check of the local scores |
+| [383](entries/PC-IDP-01-383/Flag.md) | [`flags_bound.py`](entries/PC-IDP-01-383/flags_bound.py) | Complementary samples and the centered determinant estimate |
+| [466](entries/PC-IDP-01-466/Hubs.md) | [`bundles.py`](entries/PC-IDP-01-466/bundles.py) · [`core_trials.py`](entries/PC-IDP-01-466/core_trials.py) | Terminal bounds, minimum capacities and residual supports |
 
-The [rank and endpoint traversal](articles/PC-IDP-01-A012/code/rank-checks/README.md) and the transfer on [four covering vertices](entries/PC-IDP-01-261/Marked.md) have different inputs. The first counts complementary colourings on bounded cores. The second uses a finite expansion to treat unbounded numbers of unmarked stars. A replay of the numbered jobs alone does not run these extensions.
+The [rank and endpoint traversal](articles/PC-IDP-01-A012/code/rank-checks/README.md) and the transfer on [four covering vertices](entries/PC-IDP-01-261/Marked.md) have different inputs. The first counts complementary colorings on bounded cores. The second uses a finite expansion to treat unbounded numbers of unmarked stars. A replay of the numbered jobs alone does not run these extensions.
 
-## Additional computations by entry
+## Diagonal matchings and four-arm expansions
 
-The line matching calculation in [162](entries/PC-IDP-01-162/Diagonal.md) uses Node.js 24 and no external modules. Run `node diagonal.cjs` in its entry directory. The partial 2-tree calculations in [249](entries/PC-IDP-01-249/Width-two.md) include an independent implementation using NumPy. The [four-arm expansion](entries/PC-IDP-01-249/Crossing.md) uses only the Python standard library. Run the commands in each paper with assertions enabled and compare with the adjacent text outputs. The same files accompany each entry in which the argument is used.
+The row and difference-diagonal matching calculation in [162](entries/PC-IDP-01-162/Diagonal.md) uses Node.js 24 and no external modules. Run `node diagonal.cjs` in its entry directory. The partial 2-tree calculations in [249](entries/PC-IDP-01-249/Width-two.md) include an independent implementation using NumPy. The [four-arm expansion](entries/PC-IDP-01-249/Crossing.md) uses only the Python standard library. Run the commands in each paper with assertions enabled and compare with the adjacent text outputs. The same files accompany each entry in which the argument is used.

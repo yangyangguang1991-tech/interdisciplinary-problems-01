@@ -1,7 +1,6 @@
 # Strictly subquadratic growth
 
-**PC-IDP-01-120**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-120 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,10 +13,10 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The following papers give the direct argument. Other approaches in the entry use the hypotheses stated with them.
 
-[Interior fourth cumulants and strict growth bounds in the cubic Ising model](Interior.md) / [PDF](Interior.pdf) / [TeX](Interior.tex)
+[Interior fourth cumulants and strict growth bounds in the cubic Ising model](Interior.md) · [PDF](Interior.pdf) · [TeX](Interior.tex)
 
-[current_check.py](current_check.py) / [Output](current_check.txt)  
-[bubble_check.py](bubble_check.py) / [Output](bubble_check.txt)  
+[current_check.py](current_check.py) · [Output](current_check.txt)<br>
+[bubble_check.py](bubble_check.py) · [Output](bubble_check.txt)
 
 Run `python -B bubble_check.py` to check the current identities and finite deletion comparisons on all 64 labeled simple graphs with four vertices. Use Python 3.11 or later with assertions enabled.
 
@@ -29,7 +28,7 @@ For the cubic free Ising model $X_R/X_t\le C(R/t)^{2-\epsilon}$ for $R\ge t\ge1$
 
 An arbitrarily long interval of nearly quadratic growth would violate the interior fourth-cumulant estimate. The direct proof does not assume a thermal scaling theorem.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -51,7 +50,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Strictly subquadratic growth*, [PC-IDP-01-120](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-120), v1.0.0. Associated study [ PC-IDP-01-A007 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A007).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -63,7 +62,7 @@ To reproduce the full study offline, use the computational appendix bundled with
 
 ## Comparison at the first unstable radius
 
-[Conditional estimate](thermal.pdf) / [TeX source](thermal.tex). The uniform conclusion uses the susceptibility comparison of [Goel, Theorem 7.1](https://hexagonmath.org/2612.07009v1).
+[Conditional estimate](thermal.pdf) · [TeX source](thermal.tex). The uniform conclusion uses the susceptibility comparison of [Goel, Theorem 7.1](https://hexagonmath.org/2612.07009v1).
 
 ## Scope of the local check
 

@@ -1,6 +1,8 @@
 # Graph matrices and colored bipartite edges
 
-PC-IDP-01-O005 / Extremal graph theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O005 · First edition · v1.0.0
+
+**Subject** · Extremal graph theory
 
 Which spectral or coloring constraints survive products and extensions? The spectral study and the local coloring problem use different graph operations.
 
@@ -127,7 +129,7 @@ $$
 
 Finally $U(F)\ge(\operatorname{Tr}|F|^{1/2})^2/N$ by averaging, with equality at $T$ by constant diagonal. Here $\operatorname{Tr}|T|^{1/2}=(\sqrt{55}+22\sqrt{15})^d$. Shrinking the neighborhood proves the claim. No uniform constants or global optimality are asserted.
 
-[Research article](../../articles/PC-IDP-01-A005/README.md) / [Problem family](../../families/PC-IDP-01-F005/README.md)
+[Research article](../../articles/PC-IDP-01-A005/README.md) · [Problem family](../../families/PC-IDP-01-F005/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,10 +1,10 @@
 # Terminal partitions of random forests
 
-PC-IDP-01-A011 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A011 · First edition · v1.0.0
 
 How do terminal partitions constrain edge and connectivity correlations? Edge inclusion and connectivity test different determinants.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

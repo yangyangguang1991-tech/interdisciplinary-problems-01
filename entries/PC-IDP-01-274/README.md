@@ -1,7 +1,6 @@
 # Essential operations at the boundary
 
-**PC-IDP-01-274**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-274 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -20,7 +19,7 @@ Along a saturating sequence one must additionally prove loss of access to both t
 
 The conclusion requires the indicated inputs. The calculation cannot certify its own premises.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -42,7 +41,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Essential operations at the boundary*, [PC-IDP-01-274](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-274), v1.0.0. Associated study [ PC-IDP-01-A012 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -68,8 +67,8 @@ The [supporting proofs](support/proof.md), [three-cover calculation](support/Cov
 
 The four margins hold coefficient by coefficient for essential operations if the free graph has at most sixteen edges, cycle rank at most six or a cover of size at most three. The separate nine-endpoint condition in the principal statement remains conditional.
 
-[Derivation](Marginal.md) / [Combined manuscript](article.tex)
+[Derivation](Marginal.md) · [Combined manuscript](article.tex)
 
 ## Companion argument
 
-[Seven connectivity deductions and their hypotheses](Connectivity.md) / [PDF](Connectivity.pdf) / [TeX](Connectivity.tex)
+[Seven connectivity deductions and their hypotheses](Connectivity.md) · [PDF](Connectivity.pdf) · [TeX](Connectivity.tex)

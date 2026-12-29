@@ -1,7 +1,6 @@
 # All terminal positions on complete bipartite graphs with three hubs
 
-**PC-IDP-01-466**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-466 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -15,24 +14,24 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 All fitted binomial and Poisson comparisons hold for a simple middle layer with at most one cycle, which if present must have length four. Parallel terminal bundles may have arbitrary sizes. The highest-tail comparison extends to larger layers with balanced supply degrees.
 
-[Fitted flow tails for a four-arc middle layer and a highest-tail comparison for larger layers](Layer.md) / [PDF](Layer.pdf) / [TeX](Layer.tex)
+[Fitted flow tails for a four-arc middle layer and a highest-tail comparison for larger layers](Layer.md) · [PDF](Layer.pdf) · [TeX](Layer.tex)
 
-[layer.py](layer.py) / [Output](layer.txt)  
-[stationarity.py](stationarity.py) / [Output](stationarity.txt)
+[layer.py](layer.py) · [Output](layer.txt)<br>
+[stationarity.py](stationarity.py) · [Output](stationarity.txt)
 
 ## Terminal trials and the matching condition
 
 For independent unit edges, the first binomial and Poisson comparisons hold when no component of the simple graph left after removing both terminals contains a matching of size three. The number of interior vertices is unrestricted. In particular this covers $K_{4,n}$ with the two terminals in its part of size four. A terminal trial uses conditional association in the reversed graph. The proof includes the resampling argument and explains why the same probability accounting fails at an internal vertex.
 
-[Mathematical argument](Terminal.md) / [PDF](Terminal.pdf) / [TeX](Terminal.tex) / [Exact tests](terminal.py) / [Output](terminal.txt)
+[Mathematical argument](Terminal.md) · [PDF](Terminal.pdf) · [TeX](Terminal.tex) · [Exact tests](terminal.py) · [Output](terminal.txt)
 
 Run **python -B terminal.py** in this directory with Python 3.11 or later. Keep assertions enabled. The tests use only the standard library and cover the conditional inequality, the transfer identity, the matching argument and an internal counterexample. Higher tail indices on unrestricted graphs remain outside the theorem.
 
 ## Mathematical supplements
 
-[Binomial and Poisson comparisons for flows with six random edges](Flow-comparisons.md) / [PDF](Flow-comparisons.pdf) / [TeX](Flow-comparisons.tex)
+[Binomial and Poisson comparisons for flows with six random edges](Flow-comparisons.md) · [PDF](Flow-comparisons.pdf) · [TeX](Flow-comparisons.tex)
 
-[Coefficient expansion](cycle_check.py) / [Table](cycle-table.txt) / [Vertex-state calculation](cycle_states.py) / [Output](cycle_states.txt)
+[Coefficient expansion](cycle_check.py) · [Table](cycle-table.txt) · [Vertex-state calculation](cycle_states.py) · [Output](cycle_states.txt)
 
 Run from this directory with Python 3.11 or newer. Keep assertions enabled.
 
@@ -53,7 +52,7 @@ Two columns suffice for the small part. A weighted bound on simultaneous residua
 
 The question or extension remains open in this treatment.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -75,7 +74,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *All terminal positions on complete bipartite graphs with three hubs*, [PC-IDP-01-466](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-466), v1.0.0. Associated study [ PC-IDP-01-A018 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the result
 
@@ -87,7 +86,7 @@ To reproduce the full study offline, use the computational appendix bundled with
 
 Run `python -B example.py` and compare the output with [expected.txt](expected.txt). This [program](example.py) checks the four-block polynomial certificate and the three-block expansion in the matching paper. Its scope is limited to the indicated step.
 
-[Independent sums](trial-closure/paper.pdf) / [Directed networks and sampled matchings](terminal-arcs/paper.pdf). The latter includes the proof through matching number six. The unrestricted question remains open.
+[Independent sums](trial-closure/paper.pdf) · [Directed networks and sampled matchings](terminal-arcs/paper.pdf). The latter includes the proof through matching number six. The unrestricted question remains open.
 
 ## Matching number seven
 
@@ -127,7 +126,7 @@ The program also compares the identifier, statement, title, claim type and evide
 
 ## Six random edges
 
-[Paper](Six-edges.pdf) / [LaTeX source](Six-edges.tex) / [Mathematical text](Six-edges.md)
+[Paper](Six-edges.pdf) · [LaTeX source](Six-edges.tex) · [Mathematical text](Six-edges.md)
 
 For arbitrary fixed integral capacities, every coefficient of $H_k^2-H_{k-1}H_{k+1}$ with at most six singly occurring variables is nonnegative. This establishes survival log-concavity with at most six random unit edges. The accompanying [flow comparison paper](Flow-comparisons.md) treats the Poisson question for the same six-edge class. More than six random edges are outside this conclusion in a general network.
 
@@ -144,7 +143,7 @@ Compare [section counts](six_edges.txt) and [orbit counts](six_orbits.txt). The 
 
 ## Further results
 
-[The first binomial tail comparison for acyclic networks](First-tail.md) / [TeX](First-tail.tex) / [PDF](First-tail.pdf) / [Integer tests](check_tails.py) / [Expected totals](check_tails.txt) / [Flow comparisons with seven random edges](Seven-arcs.md) / [Seven-edge TeX](Seven-arcs.tex) / [Seven-edge PDF](Seven-arcs.pdf) / [Exact coefficient expansion](exit_allocation.py) / [Coefficient totals](exit_allocation.txt)
+[The first binomial tail comparison for acyclic networks](First-tail.md) · [TeX](First-tail.tex) · [PDF](First-tail.pdf) · [Integer tests](check_tails.py) · [Expected totals](check_tails.txt) · [Flow comparisons with seven random edges](Seven-arcs.md) · [Seven-edge TeX](Seven-arcs.tex) · [Seven-edge PDF](Seven-arcs.pdf) · [Exact coefficient expansion](exit_allocation.py) · [Coefficient totals](exit_allocation.txt)
 
 The acyclic-network result compares the first two tails and characterizes equality. The second theorem allows dependent choices within each vertex of a bipartite graph. Run `python -B check_tails.py` and `python -B exit_allocation.py` in this directory with Python 3.11 or later. The seven-edge result concerns successive binomial and Poisson comparisons. The proof of survival log-concavity with six random edges has a separate scope.
 
@@ -152,7 +151,7 @@ The acyclic-network result compares the first two tails and characterizes equali
 
 The first two flow tails admit the original edge budget when each strongly connected component of the directed representation has a tree as its underlying simple graph. In particular this includes undirected networks that become forests on removal of the two terminals. The statement concerns the first comparison only.
 
-[Proof](Forest-flow.md) / [PDF](Forest-flow.pdf) / [TeX](Forest-flow.tex) / [Exact test](forest_flow.py) / [Output](forest_flow.txt)
+[Proof](Forest-flow.md) · [PDF](Forest-flow.pdf) · [TeX](Forest-flow.tex) · [Exact test](forest_flow.py) · [Output](forest_flow.txt)
 
 Run `python -B forest_flow.py` from this directory with Python 3.12 and assertions enabled.
 
@@ -160,7 +159,7 @@ Run `python -B forest_flow.py` from this directory with Python 3.12 and assertio
 
 The first binomial and Poisson comparisons also hold for the directed representation in which a component may have a single simple cycle in its underlying graph, subject to the entrance and multiplicity conditions in the paper. This includes an undirected interior made of disjoint simple cycles with arbitrary terminal spokes. The argument for transferring probability uses a single starting vertex for the active label when other labels can reach its tail. A four-arc example explains the limitation.
 
-[Proof](Feedback.md) / [PDF](Feedback.pdf) / [TeX](Feedback.tex) / [Exact calculation](feedback.py) / [Output](feedback.txt)
+[Proof](Feedback.md) · [PDF](Feedback.pdf) · [TeX](Feedback.tex) · [Exact calculation](feedback.py) · [Output](feedback.txt)
 
 Run **python -B feedback.py** in this directory with Python 3.11 or later. The calculator uses rational probabilities and tests every cut.
 
@@ -168,7 +167,7 @@ Run **python -B feedback.py** in this directory with Python 3.11 or later. The c
 
 For the first two tails, the binomial comparison holds with at most five interior vertices and any number of parallel unit edges. More generally, each interior strongly connected component may be a tree in the underlying simple graph or have at most five vertices and no incoming arc from another interior component. The proof uses the number of vertices without a start. It does not decide higher thresholds.
 
-[Proof](Five-vertices.md) / [Paper](Five-vertices.pdf) / [TeX](Five-vertices.tex) / [Cut calculation](vertices.py) / [Results](vertices.txt)
+[Proof](Five-vertices.md) · [Paper](Five-vertices.pdf) · [TeX](Five-vertices.tex) · [Cut calculation](vertices.py) · [Results](vertices.txt)
 
 Run **python -B vertices.py** with Python 3.11 or later and assertions enabled. The examples include unequal retention probabilities, mixed orientations, parallel edges and a downstream tree.
 
@@ -176,7 +175,7 @@ Run **python -B vertices.py** with Python 3.11 or later and assertions enabled. 
 
 Delete the terminals. If each component of the remaining graph has a vertex cover of size at most three, the first binomial and Poisson comparisons hold with arbitrary edge multiplicities and orientations. The two labels with several exit tails must be treated as soon as they arise. A path that uses a particular exit under a different label then meets both tails of the newly grown label. Exchanging paths at a common vertex works even when parallel arcs remain.
 
-[Proof](Hubs.md) / [Paper](Hubs.pdf) / [TeX](Hubs.tex) / [Cut and path calculations](bundles.py) / [Output](bundles.txt) / [Terminal calculation](terminal.py) / [Output](terminal.txt)
+[Proof](Hubs.md) · [Paper](Hubs.pdf) · [TeX](Hubs.tex) · [Cut and path calculations](bundles.py) · [Output](bundles.txt) · [Terminal calculation](terminal.py) · [Output](terminal.txt)
 
 Run **python -B bundles.py** and **python -B terminal.py** with Python 3.11 or later and assertions enabled. The first seven networks have up to 48 edges, with a separate path enumeration on the three smallest. The program also checks the branch criterion on all six-vertex graphs and compares cuts with paths for two networks of triangles. The theorem concerns the comparison at threshold two. It places no restriction on the multiplicities.
 
@@ -188,7 +187,7 @@ A component may instead have no two vertex-disjoint paths each joining two disti
 
 Form the simple interior by deleting the two terminals, forgetting orientations and suppressing loops and repeated edges. Iteratively remove vertices of degree at most one. The comparison at threshold two holds if each component of the remaining 2-core has a vertex cover of size at most three, has no two vertex-disjoint paths each joining two branch vertices, or satisfies the size and terminal-capacity test in the [2-core theorem](Hubs.md#reducing-the-simple-interior-graph-to-its-2-core). The network may have arbitrary terminal edges at the removed vertices. In particular the comparison holds on every simple undirected network with at most eight vertices. Higher thresholds are a separate question.
 
-[Proof](Hubs.pdf) / [TeX](Hubs.tex) / [Checks](core_trials.py) / [Output](core_trials.txt)
+[Proof](Hubs.pdf) · [TeX](Hubs.tex) · [Checks](core_trials.py) · [Output](core_trials.txt)
 
 Run **python -B core_trials.py** from this directory with Python 3.11 or later and assertions enabled. The program checks finite examples of the capacity inequalities and enumerates 186,624 residual patterns on six vertices.
 
@@ -196,19 +195,19 @@ Run **python -B core_trials.py** from this directory with Python 3.11 or later a
 
 The first binomial and Poisson inequalities extend to cactus interiors and to successive cycle and tree attachments at single interior vertices. The conclusion concerns threshold two.
 
-[Cactus reduction](Cycles.md) / [Interior trials](Hubs.md) / [Combined manuscript](article.tex)
+[Cactus reduction](Cycles.md) · [Interior trials](Hubs.md) · [Combined manuscript](article.tex)
 
 ## Strict log-concavity of flow tails in Bernoulli networks
 
 The weak log-concavity theorem is due to Cao and Xiao. We give the equality cases for finite and countable Bernoulli networks and a finite quantitative estimate. A supply inequality permits simultaneous thinning of terminal links. With no additional fixed network we obtain all fitted comparisons through twelve physical edges and the first comparison through sixteen edges. The general fitted Poisson comparison remains unresolved here.
 
-[Detailed proof](Strict-flow.md) / [PDF](Strict-flow.pdf) / [TeX](Strict-flow.tex)
+[Detailed proof](Strict-flow.md) · [PDF](Strict-flow.pdf) · [TeX](Strict-flow.tex)
 
 For the same finite model the twelve-edge argument covers all fitted comparisons with at most twelve physical edges, with no extra fixed background. It includes an exact integer calculation for the remaining bipartite networks. Run the program with Python and NumPy. A separate path enumeration and direct convolution check all coefficients.
 
-[Program](twelve.py) / [Output](twelve.txt)  
-[Program](reconstruct.py) / [Output](reconstruct.txt)
+[Program](twelve.py) · [Output](twelve.txt)<br>
+[Program](reconstruct.py) · [Output](reconstruct.txt)
 
 The second proof of the twelve-edge comparison uses the Hessian at a hypothetical positive maximum. It replaces the large coefficient test for the four distinct interior arcs by two univariate identities. The original reconstruction remains available for comparison.
 
-[Proof](Strict-flow.md) / [PDF](Strict-flow.pdf) / [Program](analytic.py) / [Output](analytic.txt)
+[Proof](Strict-flow.md) · [PDF](Strict-flow.pdf) · [Program](analytic.py) · [Output](analytic.txt)

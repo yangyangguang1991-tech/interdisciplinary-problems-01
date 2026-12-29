@@ -1,6 +1,8 @@
 # Complete mutually unbiased bases
 
-PC-IDP-01-O004 / Quantum information
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O004 · First edition · v1.0.0
+
+**Subject** · Quantum information
 
 Which states attain the measurement bounds, and what information determines their rays? All measurements refer to a specified complete family. Support rigidity is stronger than existence.
 
@@ -436,7 +438,7 @@ The program builds the field by a monic modulus, checks every nonzero inverse an
 
 For an arbitrary direction use a quadratic phase and the finite Fourier transform to move it to the coordinate direction. The phase gives the shear already described, and direct multiplication with kernel $q^{-1/2}\chi(jk)$ sends $A(u,v)$ to $A(-v,u)$. These maps preserve the family and permute the measurement projectors. Returning to the original direction proves the support rigidity claim.
 
-[Research article](../../articles/PC-IDP-01-A004/README.md) / [Problem family](../../families/PC-IDP-01-F004/README.md)
+[Research article](../../articles/PC-IDP-01-A004/README.md) · [Problem family](../../families/PC-IDP-01-F004/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

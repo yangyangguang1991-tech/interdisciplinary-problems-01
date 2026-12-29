@@ -1,10 +1,10 @@
 # Edge-disjoint paths and binomial comparison
 
-PC-IDP-01-A018 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A018 · First edition · v1.0.0
 
 How sharply can consecutive distance tails be compared with binomial and Poisson laws? The sharp trial budget for distance and the additional two-column representation for flow have distinct proofs.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

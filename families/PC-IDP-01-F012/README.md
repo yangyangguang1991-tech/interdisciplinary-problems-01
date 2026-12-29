@@ -1,10 +1,12 @@
 # Which interface, graph size and activity restrictions imply nonnegative connectivity covariance?
 
-PC-IDP-01-F012 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F012 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 This family groups the following investigations of two terminal pairs in a finite random-cluster law. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O012/README.md) / [Study](../../articles/PC-IDP-01-A012/README.md)
+[Object](../../objects/PC-IDP-01-O012/README.md) · [Study](../../articles/PC-IDP-01-A012/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -10,6 +10,6 @@ authors:
 license:
   - CC-BY-4.0
   - MIT
-abstract: "Discrete structures, random systems and mathematical physics. Each entry gives a statement, limitations, sources and a local check shared with the corresponding study."
+abstract: "Interdisciplinary Problems, Volume I contains 466 entries in 18 studies. Each entry states the scope of its claims and links to arguments, sources and reproducible checks. The catalog distinguishes proposed proofs, conditional arguments, partial results and open questions."
 repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
 url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"

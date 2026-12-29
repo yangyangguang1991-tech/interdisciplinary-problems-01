@@ -1,10 +1,10 @@
 # Regular graphs with prescribed edge observables
 
-PC-IDP-01-A014 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A014 · First edition · v1.0.0
 
 Can a finite edge law be realized with large girth, degree and vertex connectivity? We separate exact network identities from large-degree realization requirements.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

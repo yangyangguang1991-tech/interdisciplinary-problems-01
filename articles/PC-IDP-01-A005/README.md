@@ -1,10 +1,10 @@
 # Graphs, fitting matrices and rectangle-free arrays
 
-PC-IDP-01-A005 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A005 · First edition · v1.0.0
 
 Which spectral or coloring constraints survive products and extensions? The spectral study and the local coloring problem use different graph operations.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,7 +1,6 @@
 # A positive entropy gap outside characteristic three
 
-**PC-IDP-01-096**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-096 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -24,7 +23,7 @@ Use the basis of least rounding cost. Group the off-diagonal entries by affine l
 
 Read the argument as a proposed derivation. Any step marked as necessary or pending remains a proof obligation.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *A positive entropy gap outside characteristic three*, [PC-IDP-01-096](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-096), v1.0.0. Associated study [ PC-IDP-01-A004 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A004).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 
@@ -62,8 +61,8 @@ The program also compares the identifier, statement, title, claim type and evide
 
 The [discrete estimate](Discrete-gap.md) uses the even multiplicity of internal ordered pairs. For $q=p^n$ and $p\ge11$ the resulting lower bound for the entropy excess is at least $1/(1200 q^{7/4})$. The paper gives the sharper exponent for each characteristic, as well as the cases $p=5,7$.
 
-[Paper](Discrete-gap.pdf) / [TeX](Discrete-gap.tex) / [Program](verify_gap.py) / [Output](verify_gap.txt)
+[Paper](Discrete-gap.pdf) · [TeX](Discrete-gap.tex) · [Program](verify_gap.py) · [Output](verify_gap.txt)
 
 For primes $p\ge11$ the affine-plane argument gives the additional bound $\Delta\ge1/(1200 q^{5/3}(2\log q)^{3/4})$. At $p=23$ the exponent can be reduced to $13/9$ in extension degrees at least two, with a different constant. Take the maximum of the applicable lower bounds.
 
-[Proof](Discrete-gap.md) / [PDF](Discrete-gap.pdf) / [Program](plane_gap.py) / [Output](plane_gap.txt)
+[Proof](Discrete-gap.md) · [PDF](Discrete-gap.pdf) · [Program](plane_gap.py) · [Output](plane_gap.txt)

@@ -1,6 +1,8 @@
 # Two terminal pairs in a finite random-cluster law
 
-PC-IDP-01-O012 / Probability theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O012 · First edition · v1.0.0
+
+**Subject** · Probability theory
 
 Which interface, graph size and activity restrictions imply nonnegative connectivity covariance? The sign question is distinct from bounds on its ratio to an exact crossing probability.
 
@@ -613,7 +615,7 @@ No division by $a$ or $b$ is needed. The mixed inequality in the preceding three
 **Scope of sources.** 
 The fixed OpenAI source cited in this study contains the incident-edge comparison under the label \texttt{lem:adjacent-rayleigh} and the lemma on wiring an unwired target. They are inputs to the last argument. The four-terminal coefficient proof above instead uses only the independent-bit inequality and the graph decomposition. For comparison, the notes by Liuning Peng discuss two-copy coefficients at independent percolation and attachment rules. The work by Steve and Remy Altes concerns specified trees of blocks. The restrictions in the two displayed intervals are part of the conclusions. No priority claim for these intervals is made.
 
-[Research article](../../articles/PC-IDP-01-A012/README.md) / [Problem family](../../families/PC-IDP-01-F012/README.md)
+[Research article](../../articles/PC-IDP-01-A012/README.md) · [Problem family](../../families/PC-IDP-01-F012/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

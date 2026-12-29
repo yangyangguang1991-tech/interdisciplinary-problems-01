@@ -1,7 +1,6 @@
 # A critical pointwise lower bound
 
-**PC-IDP-01-116**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-116 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,12 +13,12 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The following papers give the direct argument. Other approaches in the entry use the hypotheses stated with them.
 
-[Interior fourth cumulants and strict growth bounds in the cubic Ising model](Interior.md) / [PDF](Interior.pdf) / [TeX](Interior.tex)
+[Interior fourth cumulants and strict growth bounds in the cubic Ising model](Interior.md) · [PDF](Interior.pdf) · [TeX](Interior.tex)
 
-[current_check.py](current_check.py) / [Output](current_check.txt)  
-[bubble_check.py](bubble_check.py) / [Output](bubble_check.txt)  
+[current_check.py](current_check.py) · [Output](current_check.txt)<br>
+[bubble_check.py](bubble_check.py) · [Output](bubble_check.txt)
 
-[Macroscopic clusters and normalized spin sums in the cubic Ising model](Observables.md) / [PDF](Observables.pdf) / [TeX](Observables.tex)
+[Macroscopic clusters and normalized spin sums in the cubic Ising model](Observables.md) · [PDF](Observables.pdf) · [TeX](Observables.tex)
 
 
 Run `python -B bubble_check.py` to check the current identities and finite deletion comparisons on all 64 labeled simple graphs with four vertices. Use Python 3.11 or later with assertions enabled.
@@ -32,7 +31,7 @@ At criticality the cubic two-point function satisfies $G(x)\ge c(1+|x|)^{-3/2+\x
 
 The shell comparison and strict lower growth give the pointwise estimate. The temperature proof separately gives the endpoint power $3/2$.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -54,7 +53,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *A critical pointwise lower bound*, [PC-IDP-01-116](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-116), v1.0.0. Associated study [ PC-IDP-01-A007 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A007).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -78,10 +77,10 @@ The program also compares the identifier, statement, title, claim type and evide
 
 Write $C_j=B_j/(j^3g(j)^2)$ in terms of the box bubble and axial correlation. A bound $C_j\le C$ at every scale gives lower powers $3/2+2/C$ for the box sum, $-3/2+2/C$ for the correlation and $-3/4+1/C$ for the free one-arm probability. More generally the finite-scale estimates use an explicit weighted sum over selected indices. They give no uniform bubble bound on their own.
 
-[Derivation](Scales.md) / [Combined manuscript](article.tex)
+[Derivation](Scales.md) · [Combined manuscript](article.tex)
 
 ## Critical powers from a subcritical plane average
 
 The pointwise lower bound follows by interpolating the temperature using a ratio of susceptibilities. This route avoids the relative growth assumption of the first derivation.
 
-[Derivation](Endpoints.md) / [Paper](Endpoints.pdf) / [TeX](Endpoints.tex)
+[Derivation](Endpoints.md) · [Paper](Endpoints.pdf) · [TeX](Endpoints.tex)

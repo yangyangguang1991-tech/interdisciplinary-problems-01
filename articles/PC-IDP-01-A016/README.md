@@ -1,10 +1,10 @@
 # Closure and inclusion in weighted matroids
 
-PC-IDP-01-A016 / Yang-Guang Yang / [Author identifier](https://orcid.org/0000-0001-9236-7544)
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-A016 · First edition · v1.0.0
 
 How do rank, dual rank and extreme activities control closure and inclusion covariance? We give a direct determinant expansion and examine the hypotheses of rank-dependent estimates.
 
-[Article PDF](article.pdf) / [TeX source](article.tex) / [Bibliography](references.bib) / [Extended checks](code/README.md)
+[Article PDF](article.pdf) · [TeX source](article.tex) · [Bibliography](references.bib) · [Extended checks](code/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

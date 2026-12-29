@@ -1,6 +1,8 @@
 # Distinct subset sums with bounded excess
 
-PC-IDP-01-O001 / Additive combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O001 · First edition · v1.0.0
+
+**Subject** · Additive combinatorics
 
 How does fixing total excess constrain positive integer weights and the number of admissible sets? We distinguish a finite stopping rule from sharper counts and proposed growth exponents.
 
@@ -196,7 +198,7 @@ $$
 
 by the odd harmonic sum. The share therefore tends to zero.
 
-[Research article](../../articles/PC-IDP-01-A001/README.md) / [Problem family](../../families/PC-IDP-01-F001/README.md)
+[Research article](../../articles/PC-IDP-01-A001/README.md) · [Problem family](../../families/PC-IDP-01-F001/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

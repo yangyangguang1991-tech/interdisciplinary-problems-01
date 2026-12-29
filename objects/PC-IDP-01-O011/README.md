@@ -1,6 +1,8 @@
 # Weighted spanning forests
 
-PC-IDP-01-O011 / Probabilistic combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O011 · First edition · v1.0.0
+
+**Subject** · Probabilistic combinatorics
 
 How do terminal partitions constrain edge and connectivity correlations? Edge inclusion and connectivity test different determinants.
 
@@ -318,7 +320,7 @@ For distinct vertices, first suppose $s$ cannot reach $u$. Then $\omega_s=0$ and
 
 Let $S$ be a simple path from $s$ to $u$ with $u$ removed. It has positive reduced mass since its last vertex has positive $c$. On $A=S$ one has $\omega_s>0$ and $r_A=b_u$, so the last term forces $b_u=0$. Take a shortest path from $u$ to a nonzero source and omit $u$, obtaining $P$. It misses $S$ or the source would be reachable from $s$ within $J$, contradicting the first sum. On $A=S\cup P$ both paths end at positive roots and $\omega_s>0$. The only nonzero source reachable from any active neighbor inside $A$ is the endpoint of $P$, and it is reached from the first vertex of $P$. Hence $r_A=\sum_i a_iH_i^*\ne0$, a contradiction. This proves strictness. Together with the second-minor identity, it shows that the symmetric source covariance matrix on the allowed columns has rank equal to the number of jointly reachable positive red roots. The result concerns this determinant-weighted law only.
 
-[Research article](../../articles/PC-IDP-01-A011/README.md) / [Problem family](../../families/PC-IDP-01-F011/README.md)
+[Research article](../../articles/PC-IDP-01-A011/README.md) · [Problem family](../../families/PC-IDP-01-F011/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

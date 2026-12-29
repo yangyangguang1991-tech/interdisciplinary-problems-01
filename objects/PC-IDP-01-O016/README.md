@@ -1,6 +1,8 @@
 # Nullity-weighted independent and dependent sets
 
-PC-IDP-01-O016 / Matroid theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O016 · First edition · v1.0.0
+
+**Subject** · Matroid theory
 
 How do rank, dual rank and extreme activities control closure and inclusion covariance? We give a direct determinant expansion and examine the hypotheses of rank-dependent estimates.
 
@@ -178,7 +180,7 @@ Here is the conditioning step used in the approach of Steve and Remy Altes. Appl
 
 For any future span probe $g$, write $x$ for its span probability. Inserting it gives opening odds $w_g(1-hx)$. Nonpositive inclusion covariance with the element being conditioned implies its opening probability cannot increase under conditioning that element present instead of absent. By the odds formula the span probability before inserting $g$ cannot decrease. For several span probes apply this argument separately with other probes absent. Thus the two conditional marginal vectors $p_0,p_1$ are ordered. By induction on the number of ordinary variables the conditional expectations of every supermodular test dominate its independent-coordinate extensions at $p_0,p_1$. The independent extension is the multilinear expectation at product Bernoulli marginals. Each mixed second derivative is the expectation of a nonnegative mixed difference, and all pure second derivatives vanish. It is convex on the segment from $p_0$ to $p_1$, so averaging the two conditional inequalities proves the result at the unconditional marginals. This proof gives a closure comparison. The binary rank-four example tests the sign of actual inclusion.
 
-[Research article](../../articles/PC-IDP-01-A016/README.md) / [Problem family](../../families/PC-IDP-01-F016/README.md)
+[Research article](../../articles/PC-IDP-01-A016/README.md) · [Problem family](../../families/PC-IDP-01-F016/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

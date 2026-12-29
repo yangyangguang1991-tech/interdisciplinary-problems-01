@@ -1,6 +1,8 @@
 # Ferromagnetic spin and cluster observables
 
-PC-IDP-01-O007 / Mathematical physics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O007 · First edition · v1.0.0
+
+**Subject** · Mathematical physics
 
 Which finite and asymptotic estimates follow from the specified current and field comparisons? The scale-dependent conclusions have analytic inputs beyond the finite identities.
 
@@ -293,7 +295,7 @@ $$
 
 Take $R=\lceil h^{-1/(2+s)}\rceil$ for $0<h<1$. The resulting exponent $s/(2+s)$ approaches $1/5$ from below, giving $M(h)\le C_a h^a$ for each $0<a<1/5$. This implication of the cited arm estimate includes powers below $1/13$. It does not give an endpoint estimate or identify a critical exponent. See also the separate field results claimed by Goel. These deductions use preprint results as stated and carry no claim of priority.
 
-[Research article](../../articles/PC-IDP-01-A007/README.md) / [Problem family](../../families/PC-IDP-01-F007/README.md)
+[Research article](../../articles/PC-IDP-01-A007/README.md) · [Problem family](../../families/PC-IDP-01-F007/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

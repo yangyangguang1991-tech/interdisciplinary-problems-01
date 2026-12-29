@@ -1,7 +1,6 @@
 # Combining the three pairings
 
-**PC-IDP-01-112**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-112 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -14,14 +13,14 @@ Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition
 
 The following papers give the direct argument. Other approaches in the entry use the hypotheses stated with them.
 
-[A finite check of the four-colour estimate for the Ising model](Common-visits.md) / [PDF](Common-visits.pdf) / [TeX](Common-visits.tex)
+[A finite check of the four-colour estimate for the Ising model](Common-visits.md) · [PDF](Common-visits.pdf) · [TeX](Common-visits.tex)
 
-[moments.py](moments.py) / [Output](moments.txt)  
-[visits.py](visits.py) / [Output](visits.txt)  
+[moments.py](moments.py) · [Output](moments.txt)<br>
+[visits.py](visits.py) · [Output](visits.txt)
 
-[Sharp two-site bounds for Ising current visits](Two-sites.md) / [PDF](Two-sites.pdf) / [TeX](Two-sites.tex)
+[Sharp two-site bounds for Ising current visits](Two-sites.md) · [PDF](Two-sites.pdf) · [TeX](Two-sites.tex)
 
-[sharp.py](sharp.py) / [Output](sharp.txt)
+[sharp.py](sharp.py) · [Output](sharp.txt)
 
 ## Statement and scope
 
@@ -31,7 +30,7 @@ At two observations with correlation $0<g<1$ in a finite zero-field ferromagneti
 
 The test functions are nonnegative. The visit matrix is maximized simultaneously for fixed rows. Taking the three pairings together and optimizing over the rows gives the balanced endpoints. The optimizing functions may depend on the two observations.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -53,7 +52,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Combining the three pairings*, [PC-IDP-01-112](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-112), v1.0.0. Associated study [ PC-IDP-01-A007 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A007).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Conditional step
 
@@ -73,6 +72,6 @@ The program also compares the identifier, statement, title, claim type and evide
 
 At two fixed observations, the optimal visit masses for all pairs of nonnegative functions are attained simultaneously by functions supported on the two observations. For four functions there is equality in the optimized pairing ratio exactly at the balanced endpoint rows when the two-site correlation lies strictly between zero and one and no row vanishes. This also permits four distinct sources on a graph. The maximizing functions may depend on the observations.
 
-[Proof](Two-sites.md) / [Paper](Two-sites.pdf) / [TeX](Two-sites.tex) / [Computation](sharp.py) / [Output](sharp.txt)
+[Proof](Two-sites.md) · [Paper](Two-sites.pdf) · [TeX](Two-sites.tex) · [Computation](sharp.py) · [Output](sharp.txt)
 
 Run **python -B sharp.py** with Python 3.11 or later and assertions enabled. The finite four-colour input has its own [proof](Common-visits.md), [paper](Common-visits.pdf) and [source](Common-visits.tex). Run **python -B visits.py** and **python -B moments.py** for the [current test](visits.txt) and [sign counts](moments.txt). All three programs use the standard library.

@@ -1,7 +1,6 @@
 # Peeling the largest integers
 
-**PC-IDP-01-003**  
-Yang-Guang Yang / [ORCID](https://orcid.org/0000-0001-9236-7544) / First edition / v1.0.0
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-003 · First edition · v1.0.0
 
 | Field | Assessment |
 | --- | --- |
@@ -24,7 +23,7 @@ If the last weight were too small, packing pairs a distance equal to that weight
 
 Read the argument as a proposed derivation. Any step marked as necessary or pending remains a proof obligation.
 
-[Mathematical details](proof.md) / [Standalone TeX](article.tex) / [Source notes](references.md) / [Citation](CITATION.cff)
+[Mathematical details](proof.md) · [Standalone TeX](article.tex) · [Source notes](references.md) · [Citation](CITATION.cff)
 
 ## Study calculation
 
@@ -46,7 +45,7 @@ Only this finite calculation is attested by the output. Other claims and cited r
 
 Yang-Guang Yang, *Peeling the largest integers*, [PC-IDP-01-003](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-003), v1.0.0. Associated study [ PC-IDP-01-A001 ](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A001).
 
-[Text and code licenses](LICENSE) / [Third-party material](THIRD_PARTY.md) / [Provenance](PROVENANCE.json)
+[Text and code licenses](LICENSE) · [Third-party material](THIRD_PARTY.md) · [Provenance](PROVENANCE.json)
 
 ## Scope of the conclusion
 
@@ -76,4 +75,4 @@ See [the source comparison](references.md#earlier-dyadic-classification) for Joh
 
 The weighted coordinate estimate $0\le2^{n-i}(a_i-2^{i-1})\le h$ holds for real, unit-separated subset sums at $2^i\ge8h$. The residue-pairing step adapts the integer argument of Johnson.
 
-[Proof](Weighted.md) / [Combined manuscript](article.tex)
+[Proof](Weighted.md) · [Combined manuscript](article.tex)

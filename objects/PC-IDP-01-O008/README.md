@@ -1,6 +1,8 @@
 # Weighted integer sumsets
 
-PC-IDP-01-O008 / Additive combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O008 · First edition · v1.0.0
+
+**Subject** · Additive combinatorics
 
 When can near-maximal sums be approximated by a bounded number of progressions? The construction is elementary. The converse involves an analytic reduction and arithmetic of masks.
 
@@ -342,7 +344,7 @@ $$
 
 Since $L$ is proportional to $\log(1/\delta)$ up to rounding, each site gives mass $O(\delta^{\theta+\epsilon_2})$ to intervals of length $\delta$ for some $\epsilon_2>0$. Fixed scaling and projection preserve this upper bound. Near the left endpoint of the weighted sum every site must be within $\delta$ of its own left endpoint since the weights are positive. Independence gives $o(\delta)$ mass, whereas the first positive step gives a positive multiple of $\delta$. This contradiction proves the obstruction.
 
-[Research article](../../articles/PC-IDP-01-A008/README.md) / [Problem family](../../families/PC-IDP-01-F008/README.md)
+[Research article](../../articles/PC-IDP-01-A008/README.md) · [Problem family](../../families/PC-IDP-01-F008/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

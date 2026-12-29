@@ -1,10 +1,12 @@
 # Can a finite edge law be realized with large girth, degree and vertex connectivity?
 
-PC-IDP-01-F014 / Extremal graph theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F014 · First edition · v1.0.0
+
+**Subject** · Extremal graph theory
 
 This family groups the following investigations of bipartite regular approximations. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O014/README.md) / [Study](../../articles/PC-IDP-01-A014/README.md)
+[Object](../../objects/PC-IDP-01-O014/README.md) · [Study](../../articles/PC-IDP-01-A014/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

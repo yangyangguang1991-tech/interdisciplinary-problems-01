@@ -1,6 +1,8 @@
 # Subset-sum multiplicities on a cycle
 
-PC-IDP-01-O002 / Additive number theory
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-O002 · First edition · v1.0.0
+
+**Subject** · Additive number theory
 
 How many subsets can a list of residues distinguish and how large must its largest representative be? The character argument and the inverse counting problem require different hypotheses.
 
@@ -62,7 +64,7 @@ Divide by $2^{\binom j2}M^jF_0$. The coefficient of the preceding normalized cou
 **A second implementation of the finite search.** 
 If $S$ is the current set of subset sums, a new summand $x$ is admissible precisely when $x\notin D=S-S$, since the new half is $S+x$. The new forbidden set is $D\cup(D+x)\cup(D-x)$ modulo $N$. This permits two cyclic shifts of a bit mask at each extension. The excess budget is tested by the integer bit length of $t^N$. For the bound $x\le c=\lfloor(N-1)/3\rfloor$, any $r$ distinct remaining choices cost at least $r(N-3c)+3r(r-1)/2$ in the sum of $N-3x$. This explains the lower cutoff on the next choice. In projection mode there is no budget pruning. The complement of the final sum mask is projected by parity in each residue class modulo $N/8$. These checks concern just the listed moduli.
 
-[Research article](../../articles/PC-IDP-01-A002/README.md) / [Problem family](../../families/PC-IDP-01-F002/README.md)
+[Research article](../../articles/PC-IDP-01-A002/README.md) · [Problem family](../../families/PC-IDP-01-F002/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |

@@ -1,10 +1,12 @@
 # How does fixing total excess constrain positive integer weights and the number of admissible sets?
 
-PC-IDP-01-F001 / Additive combinatorics
+**Yang-Guang Yang** · [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) · PC-IDP-01-F001 · First edition · v1.0.0
+
+**Subject** · Additive combinatorics
 
 This family groups the following investigations of distinct subset sums with bounded excess. Each member specifies its own parameters, evidence and scope. The hypotheses in one member do not transfer automatically to the others.
 
-[Object](../../objects/PC-IDP-01-O001/README.md) / [Study](../../articles/PC-IDP-01-A001/README.md)
+[Object](../../objects/PC-IDP-01-O001/README.md) · [Study](../../articles/PC-IDP-01-A001/README.md)
 
 | Entry | Subject of the record | Assessment |
 | --- | --- | --- |
