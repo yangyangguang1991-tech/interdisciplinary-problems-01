@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-023 / A positive density of genuine failures"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A proposed branch with about $0.07356\\log h$ genuine failures has growth exponent at least $\\gamma_++G_4$ with $G_4\\gt 1/20000$. The full previous sumset determines each failure. The branch uses a saving on a three-step event. A recursion for the moments of a random subset representative gives the limiting density to a certified interval. The proof chooses an integer count in a shrinking relative window."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-023"

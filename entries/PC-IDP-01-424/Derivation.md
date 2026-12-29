@@ -1,0 +1,87 @@
+# Enlarging opposite sides of a reachability test
+
+**Yang-Guang Yang** / [ORCID 0000-0001-9236-7544](https://orcid.org/0000-0001-9236-7544) / [PC-IDP-01-424](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-424)
+
+Adding sources and adding targets give a mixed product inequality in the opposite direction.
+
+## Opposite directions
+
+For a fixed reached set $B$ avoiding $T$, an additional source inside $B$ cannot reach $T$. An additional source outside $B$ can reach $T$ only along a path remaining outside $B$, since all outgoing arcs of $B$ are closed. The event specifying $B$ depends only on arcs within $B$ and leaving it. The outside law is therefore unchanged. Under inclusion of reached sets avoiding $T$, the set of allowed outside paths can only shrink. This makes the additional source avoidance probability increasing, whereas avoidance of extra targets by $B$ decreases. The conditional covariance has the opposite sign. Joint avoidance also forbids paths from the extra sources to the extra targets, so dropping that extra restriction is an upper bound.
+
+## Arrival times with increasing hazards
+
+Let $G$ be finite, with directed or undirected edges of independent nonnegative integer lengths. Allow loops and parallel edges. Write $d(u,v)=\infty$ when no directed path exists. Let $s_e(j)=\Pr(L_e\ge j)$ and
+
+$$
+h_e(j)=1-s_e(j+1)/s_e(j),\qquad h_e(-1)=0.
+$$
+
+Take the hazard to be one once the survival probability vanishes. Assume every $h_e$ is nondecreasing. For source and target lists $(a_i),(b_j)$, allowing repetitions, and integer vectors $x=(r,t)$ define
+
+$$
+Z(x)=\Pr\{r_i+d(a_i,b_j)\ge t_j\ \text{for every }i,j\}.
+$$
+
+We prove both comparisons
+
+$$
+\begin{aligned}
+ Z(x)Z(y)&\le Z(x\wedge y)Z(x\vee y),\\
+ Z(x)Z(y)&\le Z(\lfloor(x+y)/2\rfloor)Z(\lceil(x+y)/2\rceil).
+\end{aligned}
+$$
+
+All operations are coordinatewise. Putting all releases at zero and all deadlines at one common level gives log-concavity of the survival sequence of the shortest distance between two sets. The single-edge example shows the exact scope of this preservation rule.
+
+### Two comparisons on a fixed graph
+
+On a finite directed graph with independent arc states write $C(S)$ for the vertices reachable along open arcs from $S$, including $S$, and $H(S,T)=\Pr(C(S)\cap T=\varnothing)$. Conditional on avoidance of $T$, the indicators of membership in $C(S)$ are positively associated. This is Theorem 3.2 and Remark (i) of van den Berg, Haggstrom and Kahn. Add a supersource to cover several sources. Deterministic arcs follow by continuity after clearing denominators. For two further target sets $U,V$, both avoidance indicators are decreasing functions of the reached set, so
+
+$$
+H(S,T\cup U)H(S,T\cup V)\le H(S,T)H(S,T\cup U\cup V).
+$$
+
+Reversing all arcs yields the source comparison.
+
+For an extra source set $U$ and target set $V$ the needed sign is reversed:
+
+$$
+H(S\cup U,T\cup V)H(S,T)\le H(S\cup U,T)H(S,T\cup V).
+$$
+
+Indeed, given $C(S)=B$ avoiding $T$, all arcs leaving $B$ are closed and the induced graph outside $B$ retains its product law. Thus the conditional probability of $U$ avoiding $T$ is the probability of $U\setminus B$ avoiding $T$ in $G-B$. This increases with $B$ by using the same configuration on the two induced graphs. It can be extended monotonically to all sets by replacing $B$ by $B\setminus T$. The indicator of $B$ avoiding $V$ decreases. Association bounds the conditional mean of their product from above by the product of their means. Requiring in addition that $U$ avoid $V$ can only decrease the left side. This proves the inequality if $H(S,T)>0$. If the factor vanishes the product inequality is immediate.
+
+### Independent arcs for a static length
+
+Choose an integer interval $[A,B]$ containing every time under consideration. Use vertices $(v,l)$ with deterministic waiting arcs to the next time. Set the sources to $(a_i,l)$ for $l\ge r_i$ and targets to $(b_j,l)$ for $l<t_j$. At every layer $l$ put mutually independent arcs for $e=uv$,
+
+$$
+(u,l-j)\longrightarrow(v,l),\qquad
+ p_{e,l,j}=\frac{h_e(j)-h_e(j-1)}{1-h_e(j-1)},\quad 0\le j\le l-A.
+$$
+
+Omit terms whose denominator vanishes. If $u$ first appears at $\tau$, the arcs ending at layer $l$ available from $u$ have $0\le j\le l-\tau$. Their joint failure probability telescopes to $1-h_e(l-\tau)$.
+
+To verify the joint law, start each layer with the previous arrivals and new releases. Try every edge from a reached tail to a still unreached head at most once at this layer. Include newly reached tails until closure, with a deterministic tie order. This handles zero-length cycles. In the static model earlier failed tests on an eligible edge amount to the single restriction $L_e\ge l-\tau$. Its chance of success now is $h_e(l-\tau)$. The complete history of a deterministic adaptive exploration imposes separate restrictions on the individual lengths, so the unread information retains the required conditional independence. In the layered model the current group of arcs has not yet been inspected. The transition laws therefore agree at every step. For an undirected edge a useful test can run in only one direction, chosen before its value is read. Two independent directed copies have the same law for this one simultaneous earliest-arrival vector. This assertion does not concern the joint matrix of distances computed in separate experiments.
+
+### Lattice differences and midpoints
+
+We have $Z=H$ on the layered graph. Increasing a release removes sources and increasing a deadline adds targets. Give each candidate in each list a separate private leaf attached by a single auxiliary arc in the requisite direction. Initially let each auxiliary probability be below one, so all avoidance probabilities are positive. The two comparisons imply nonnegative pairwise mixed differences of $\log H$ in all time coordinates. Add them over unit rectangles to compare the increments from $x\wedge y$ to $x$ with those from $y$ to $x\vee y$. Exponentiating and passing to deterministic auxiliary arcs proves the first claim.
+
+Common translation of all times preserves $Z$. Apply the first claim to $x,y+\mathbf1$, then translate the second output back. Replace the pair by
+
+$$
+x'=x\wedge(y+\mathbf1),\qquad y'=(x-\mathbf1)\vee y.
+$$
+
+The product does not decrease, the sum stays fixed, and total absolute discrepancy decreases whenever some $x_i-y_i\ge2$. Exchange the inputs as needed. At discrepancies at most one, a final meet and join give the two rounded midpoints. This is the usual translation argument of discrete midpoint convexity.
+
+### Strictness for zero-one lengths
+
+Let $f(j)=\Pr(D\ge j)$ and suppose a configuration of positive probability has $D=k\ge1$. Start at layer one and test arrival before $k$. Extend the start back to zero or the deadline to $k+1$. The four avoidance probabilities are $f(k-1),f(k),f(k),f(k+1)$. In all layers make the zero-length arcs match that configuration, using the same states in both directions for each undirected edge. This event has positive probability. All necessary one-step transmissions are guaranteed. Neither extension alone reaches the targets but both together do. The last restriction in the opposite-side comparison is therefore strict. Conversely, if $f(k)=f(k+1)$, monotonicity and the established inequality give equality, including when $f(k)=0$.
+
+[Manuscript](proof.md) / [References](references.md)
+
+## General flow theorem
+
+[Xu Cao and Wenxuan Xiao](https://doi.org/10.5281/zenodo.25332540) prove maximum-flow tail log-concavity for independent nonnegative integer capacities with log-concave tails on general networks. Their [further paper](https://doi.org/10.5281/zenodo.25720964) covers edge-disjoint open paths on locally finite graphs. The planar argument here recovers the cofacial case. This log-concavity result alone does not give the fitted Poisson comparison.

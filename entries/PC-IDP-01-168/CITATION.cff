@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-168 / A dimension-independent transition at high noise"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For sufficiently small nonzero absolute correlation and $49/100\\le q\\lt Q(|\\rho|)$, only signed dictators maximize $J_q$. In dimensions at least two the two-bit orbit ties them exactly at the crossing and is the only maximizing orbit on a uniform interval just above it. After the local expansion, uniform bounds exclude means close to the endpoints. A first-level comparison leaves only two types of limiting extremizer. Rigidity and a strict estimate against small changes give the dimension-independent statement. The constants are existential."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-168"

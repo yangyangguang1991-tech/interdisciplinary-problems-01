@@ -1,0 +1,8 @@
+p 3 exceptional lengths below 4p [6, 10] example (points, lines, exceptions) (36, 6, [-6, 6])
+p 5 exceptional lengths below 4p [10, 14, 18] example (points, lines, exceptions) (100, 10, [-10, 10])
+p 7 exceptional lengths below 4p [14, 18, 22, 26] example (points, lines, exceptions) (196, 14, [-14, 14])
+p 11 exceptional lengths below 4p [22, 26, 30, 34, 38, 42] example (points, lines, exceptions) (484, 22, [-22, 22])
+p 13 exceptional lengths below 4p [26, 30, 34, 38, 42, 46, 50] example (points, lines, exceptions) (676, 26, [-26, 26])
+p 17 exceptional lengths below 4p [34, 38, 42, 46, 50, 54, 58, 62, 66] example (points, lines, exceptions) (1156, 34, [-34, 34])
+p 19 exceptional lengths below 4p [38, 42, 46, 50, 54, 58, 62, 66, 70, 74] example (points, lines, exceptions) (1444, 38, [-38, 38])
+PASS finite checks and counterexamples only

@@ -1,0 +1,2 @@
+terminal to interior edges and one internal edge: 640
+PASS forest partitions, Schur complements, PSD, equality; 30 more graphs

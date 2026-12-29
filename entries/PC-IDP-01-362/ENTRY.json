@@ -1,0 +1,52 @@
+{
+  "id": "PC-IDP-01-362",
+  "title": "Uniqueness by a second moment",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "If the total macroscopic mass tends to $\\theta$ and its sum of squared fractions tends to $\\theta^2$, it concentrates in one component for $\\theta\\gt 0$. The sum of squares is at most the largest fraction times their sum. The missing step in applying this criterion is convergence of the two statistics.",
+  "sources": [
+    {
+      "name": "Bollobas, Grimmett and Janson",
+      "identifier": "DOI:10.1007/BF01213683",
+      "url": "https://doi.org/10.1007/BF01213683"
+    },
+    {
+      "name": "Complete-graph benchmark",
+      "identifier": "www.statslab.cam.ac.uk / USmeanf.pdf",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf"
+    },
+    {
+      "name": "Large deviations for the mean-field law",
+      "identifier": "arXiv:2201.05485",
+      "url": "https://arxiv.org/abs/2201.05485"
+    },
+    {
+      "name": "Fixed-degree local convergence",
+      "identifier": "arXiv:2612.19358",
+      "url": "https://arxiv.org/abs/2612.19358"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F015"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

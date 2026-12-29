@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-277 / Uniformity near a boundary face"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At fixed size and on compact $q$ intervals the proposed qualitative threshold follows by reclassifying weights with extreme limits. Compactness applies to finitely many graph types after deleting irrelevant isolated vertices. A quantitative estimate still needs bounds on the remainder."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-277"

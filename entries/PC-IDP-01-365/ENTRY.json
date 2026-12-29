@@ -1,0 +1,52 @@
+{
+  "id": "PC-IDP-01-365",
+  "title": "A prescribed exceptional vertex",
+  "type": "Counterexample or obstruction",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Counterexample proposed"
+  ],
+  "summary": "Cut convergence permits a designated vertex to have limiting giant-membership probability zero in the supercritical regime. Delete its incident weights in the benchmark. This changes ordered cut sums by at most twice its bounded weighted degree and isolates it deterministically.",
+  "sources": [
+    {
+      "name": "Bollobas, Grimmett and Janson",
+      "identifier": "DOI:10.1007/BF01213683",
+      "url": "https://doi.org/10.1007/BF01213683"
+    },
+    {
+      "name": "Complete-graph benchmark",
+      "identifier": "www.statslab.cam.ac.uk / USmeanf.pdf",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf"
+    },
+    {
+      "name": "Large deviations for the mean-field law",
+      "identifier": "arXiv:2201.05485",
+      "url": "https://arxiv.org/abs/2201.05485"
+    },
+    {
+      "name": "Fixed-degree local convergence",
+      "identifier": "arXiv:2612.19358",
+      "url": "https://arxiv.org/abs/2612.19358"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F015"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

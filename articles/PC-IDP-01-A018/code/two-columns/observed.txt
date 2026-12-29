@@ -1,0 +1,4 @@
+Star configurations 4680
+Lattice tests on unordered triples 29260
+Strictly associated random arrays 600 adjacent comparisons 2700
+PASS finite arithmetic

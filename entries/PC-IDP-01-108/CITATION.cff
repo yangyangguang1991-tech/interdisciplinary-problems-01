@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-108 / The two-point certificate optimum"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For two-point predictors on $0,z$ of mean $m$ with $0\\lt m\\lt z$ and $0.675\\le z\\le0.70$, the deterministic certificate optimum has two branches and is attained on both. The four-constraint upper bound is sharp for the larger means. The other branch also requires the mixed test between the second and third records. Both branches admit one-dimensional record vectors."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-108"

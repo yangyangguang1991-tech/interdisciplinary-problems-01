@@ -1,0 +1,75 @@
+{
+  "id": "PC-IDP-01-A005",
+  "title": "Graphs, fitting matrices and rectangle-free arrays",
+  "type": "Research manuscript",
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "summary": "Which spectral or coloring constraints survive products and extensions? The spectral study and the local coloring problem use different graph operations.",
+  "sources": [
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O005"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F005"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-101",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-101",
+      "note": "For walk-regular graphs with at least one edge per graph the minimum of Li's expression on the real multilinear adjacency span with unit diagonal is $\\prod_j n_j c_j^2$, with $c_j=\\min_u\\mathbb E\\sqrt{\\lvert1+uZ_j\\rvert}$ and uniform eigenvalue $Z_j$ counted with multiplicity. The conditional one-variable minimum tensors by homogeneity. This optimizes an upper bound and supplies no lower bound on capacity."
+    },
+    {
+      "entry_id": "PC-IDP-01-102",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-102",
+      "note": "For each fixed positive integer $d$ the diagonal-unitary orbit of $(I-A/2)^{\\otimes d}$ is a strict local minimizing orbit for the functional of Li among Hermitian fitting matrices of the strong power. The excess nearby is at least $a_d\\sqrt{\\rho}$ for Frobenius distance $\\rho$ to the orbit. The value is $((133+4\\sqrt{33})/5)^d$. The neighborhood spectrum and tensor kernel calculation give a linear lower bound on compression transverse to the orbit. A Schur complement then forces small eigenvalues and square-root growth. Global optimality is a separate problem."
+    },
+    {
+      "entry_id": "PC-IDP-01-103",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-103",
+      "note": "Jason Davies supplied a five-color $26$ by $26$ array without a monochromatic rectangle. The original array agrees byte for byte with the included input. Exhaustion of all $105625$ rectangles verifies this witness. Credit for the array belongs to Davies."
+    },
+    {
+      "entry_id": "PC-IDP-01-104",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-104",
+      "note": "Subject only to rectangles containing the added row, the minimum number of old cells to change is 18. The transpose has the same minimum. The bit masks give the upper bounds. For each orientation 35 surviving profiles are exhausted for the lower bound. Feasibility of a full square extension is separate."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

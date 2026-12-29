@@ -1,0 +1,70 @@
+6 10 7 30240 3572 23 12
+6 10 21 41760 5236 98 82
+6 10 37 30240 3204 80 30
+automorphisms 24
+raw matchings 107
+matching orbits 27
+raw spaces Counter({2: 63, 3: 27, 4: 3})
+spaces up to symmetry Counter({2: 10, 3: 8, 4: 2})
+orbits before inclusion 20
+Space 0 dimension 4 images 3 in larger classes []
+  0 1 0 -1 0 -1 0 -1 0 1 -2 -1
+  0 0 1 1 0 0 0 0 0 0 0 0
+  0 0 0 0 1 1 0 0 0 0 1 1
+  0 0 0 0 0 0 0 0 1 1 0 0
+One matching 0011 0312 0451 1540 2130 2233 2435 4253 4455
+Witness 0 3 1 -2 2 -1 0 -3 1 4 -4 -1
+Space 1 dimension 4 images 3 in larger classes []
+  0 1 0 -1 0 0 0 -1 -2 -1 -1 -1
+  0 0 1 1 0 0 0 0 1 1 0 0
+  0 0 0 0 1 0 0 0 0 0 0 1
+  0 0 0 0 0 1 0 0 0 0 1 0
+One matching 0011 0312 0451 1540 2130 2233 2453 3542 4455
+Witness 0 3 2 -1 -2 1 0 -3 -4 -1 -2 -5
+Space 2 dimension 3 images 12 in larger classes [0]
+Space 3 dimension 3 images 12 in larger classes [1]
+Space 4 dimension 3 images 6 in larger classes []
+  0 1 0 -1 -2 1 0 0 -1 -1 1 -2
+  0 0 1 1 2 -1 0 0 1 1 -1 2
+  0 0 0 0 0 0 0 1 1 0 1 1
+One matching 0053 0330 0451 1124 1221 1522 3340 3542 4455
+Witness 0 3 2 -1 -2 1 0 3 2 -1 4 1
+Space 5 dimension 3 images 6 in larger classes []
+  0 1 0 -1 -1 -2 0 1 0 1 2 1
+  0 0 1 1 2 2 0 0 0 0 -1 -1
+  0 0 0 0 0 0 0 0 1 1 0 0
+One matching 0035 0312 0415 1124 2144 2233 3055 4051 4253
+Witness 0 3 2 -1 1 -2 0 3 -1 2 4 1
+Space 6 dimension 3 images 6 in larger classes [0]
+Space 7 dimension 3 images 3 in larger classes [0, 1]
+Space 8 dimension 3 images 6 in larger classes []
+  0 1 0 -1 0 0 0 -2 -1 0 -2 -1
+  0 0 1 1 0 1 0 -1 -1 -1 0 0
+  0 0 0 0 1 -1 0 2 1 1 1 1
+One matching 0053 0312 0451 1142 1540 2144 2233 2435 3055
+Witness 0 3 1 -2 2 -1 0 -3 -2 1 -4 -1
+Space 9 dimension 3 images 6 in larger classes []
+  0 1 0 0 -1 1 0 -1 -1 -1 0 -2
+  0 0 1 0 1 -1 0 0 0 1 -1 1
+  0 0 0 1 1 0 0 0 1 0 0 1
+One matching 0024 0321 0451 1153 1230 1522 3340 3542 4455
+Witness 0 6 1 -5 -10 5 0 -6 -11 -5 -1 -16
+Space 10 dimension 2 images 12 in larger classes []
+  0 1 -2/3 1/3 2/3 -1/3 0 0 1/3 1/3 2/3 -1/3
+  0 0 0 0 0 0 0 1 1 0 1 1
+One matching 0053 0330 0415 1142 1244 2155 2251 2435 3340
+Witness 0 3 -2 1 2 -1 0 3 4 1 5 2
+Space 11 dimension 2 images 24 in larger classes [4]
+Space 12 dimension 2 images 24 in larger classes [0, 2, 6]
+Space 13 dimension 2 images 6 in larger classes [0, 1, 3, 6, 7]
+Space 14 dimension 2 images 6 in larger classes [0, 1, 2, 3, 7]
+Space 15 dimension 2 images 6 in larger classes []
+  0 1 0 -1 -2 -1 0 1 0 -1 2 1
+  0 0 1 1 2 2 0 0 1 1 -1 -1
+One matching 0035 0330 0415 1124 1221 2251 3340 4253 4455
+Witness 0 3 2 -1 -2 1 0 3 2 -1 4 1
+Space 16 dimension 2 images 6 in larger classes [1, 3, 4, 9]
+Space 17 dimension 2 images 24 in larger classes [5]
+Space 18 dimension 2 images 12 in larger classes [5]
+Space 19 dimension 2 images 6 in larger classes [1, 3]
+Maximal representatives [0, 1, 4, 5, 8, 9, 10, 15]

@@ -1,0 +1,230 @@
+{
+  "id": "PC-IDP-01-A013",
+  "title": "Positive edge covariance in small cluster weight",
+  "type": "Research manuscript",
+  "subjects": [
+    "Probability theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "summary": "Which weights and subdivisions preserve a strict positive sign? Probe insertion allows the sign to be computed on a graph with the two probes removed.",
+  "sources": [
+    {
+      "name": "Heng Guo, graph and original counterexample",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Tang and Zhang",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O013"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F013"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-298",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-298",
+      "note": "The Hexagon submission by Heng Guo presents the graph, the edge-correlation counterexample and the subdivision method. Its provenance statement credits GPT-6 Astra with the discovery and Gemini 4 Carbon with drafting the manuscript. The cited first version treats cluster weights through $10^{-8}$ and a uniform example with 50993 vertices. Public board contributions also discuss extension to other cores and grouped activities."
+    },
+    {
+      "entry_id": "PC-IDP-01-299",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-299",
+      "note": "On the specified eight-vertex graph the two probes are proposed to have positive covariance below $q_0$, with $11207554721195722\\lt 10^{21}q_0\\lt 11207554721195723$. The sign is independent of the two positive probe activities. The isolating interval requires exact evaluation and uniqueness of the crossing."
+    },
+    {
+      "entry_id": "PC-IDP-01-300",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-300",
+      "note": "Vary only the activity of $62$. The proposed optimized threshold satisfies $11207554721208725\\lt 10^{21}q_*\\lt 11207554721208726$. The determinant is quadratic in that activity. Below the threshold positive covariance lies between two positive independence roots. The coalescence test must also check positivity of the double root."
+    },
+    {
+      "entry_id": "PC-IDP-01-301",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-301",
+      "note": "For $0<q<1$ and positive probe activities, positive edge covariance is equivalent to $(1-q)c\\gt p$ in the underlying graph without the two probes. Expand the four forced states as below. This condition requires positive connectivity covariance and is compatible with the conjectured connectivity sign."
+    },
+    {
+      "entry_id": "PC-IDP-01-302",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-302",
+      "note": "The 32768 edge sets of the base graph suffice to evaluate the quadratic at three integer inputs and recover every coefficient. Finite differences give the linear and quadratic terms. Separately test the signs at the four stated rational endpoints."
+    },
+    {
+      "entry_id": "PC-IDP-01-303",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-303",
+      "note": "For fixed $0\\lt q\\lt q_*$ the proposed construction permits any common activity $v\\gt 0$ by replacing base edges by parallel families of internally disjoint paths. The effective activity of a long path tends to zero. Integer multiples of its logarithmic bundle weight approximate any prescribed positive activity, preserving a strict sign by continuity."
+    },
+    {
+      "entry_id": "PC-IDP-01-304",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-304",
+      "note": "At an independence root in $(0,1)$ remove both probes. Attach another network meeting the first exactly at vertices $0,1$. The proposed equality for the remaining pairs is $(1-q)c=p$. Under the interface product law a zero residual stays zero. The measured pairs move to the outside of the resulting graph."
+    },
+    {
+      "entry_id": "PC-IDP-01-305",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-305",
+      "note": "The five path lengths $26,10,909,39,265$ give 2831 vertices and 2840 edges. The reported positive count determinant is $13251640757344108385839389535680$. On a subdivided path at most one edge can be absent in a spanning connected configuration. This reduces the count to the small graph."
+    },
+    {
+      "entry_id": "PC-IDP-01-306",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-306",
+      "note": "Taking complements in the connected example gives uniform independent sets of a cographic matroid of rank ten on 2840 elements. A complement is independent in the dual exactly when the original set spans. The rank is $2840-2831+1$. Complementing both indicators preserves covariance."
+    },
+    {
+      "entry_id": "PC-IDP-01-307",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-307",
+      "note": "A second count uses connected induced subgraphs and the induced partition of the four probe endpoints. Fix a vertex and subtract the contributions of every proper possible component containing it. Compare the resulting four probe counts with the edge-subset sum."
+    },
+    {
+      "entry_id": "PC-IDP-01-308",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-308",
+      "note": "The best threshold on the specified one-parameter line has $10^{21}q_c\\lt 11207554721208726$. An explicit five-activity point has $10^{21}q_c\\gt 11207554721383137$. At each fixed cluster weight minimize the quadratic in the variable activity. Its discriminant isolates the line optimum. The separate fifteen-edge interval computation at the new point gives the strict improvement. The global supremum remains unknown. The local optimization certificate treats all fifteen activities independently near a more precise center."
+    },
+    {
+      "entry_id": "PC-IDP-01-309",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-309",
+      "note": "For fixed positive activities constant within each of the five classes, the proposed sign criterion uses the connected limit at $q=0$. If that limit is positive the claim is exactly one interior transition. A nonpositive limit is proposed to imply strict negative correlation throughout the open interval."
+    },
+    {
+      "entry_id": "PC-IDP-01-310",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-310",
+      "note": "Divide out the two probe activities and the factor $1-q$ in the four-state determinant. The normalized quantity must be oriented consistently with the sign convention. Continue to zero by canceling the common powers of $q$ in the connected normalization."
+    },
+    {
+      "entry_id": "PC-IDP-01-311",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-311",
+      "note": "Opening just $06,13,37$ gives an exact crossing for tests $01,67$. Its probability is positive at $q=1$ for finite positive base activities. Thus the residual $p-(1-q)c$ is positive there although edge covariance itself vanishes."
+    },
+    {
+      "entry_id": "PC-IDP-01-312",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-312",
+      "note": "The proposed monotonicity test permits paths with $0\\le2X_i'\\le X_i^2$ for the five reciprocal activities. The total derivative is affine in the five slopes. Its extrema on their box occur among the 32 endpoint vectors."
+    },
+    {
+      "entry_id": "PC-IDP-01-313",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-313",
+      "note": "The reported expansion has 11417 nonzero terms. Of these 22 are negative in degree zero in $q$ and two in degree one, with none higher. The subsequent derivative test uses 64 coefficient polynomials. Counts alone do not prove that negative terms are dominated."
+    },
+    {
+      "entry_id": "PC-IDP-01-314",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-314",
+      "note": "The reported certificate charges 576 negative terms to 4664 pairs of positive monomials across 64 polynomials. A pair can pay by the arithmetic-geometric mean inequality only when its exponents average correctly. Check that no coefficient budget is reused."
+    },
+    {
+      "entry_id": "PC-IDP-01-315",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-315",
+      "note": "For series paths whose segments are fixed parallel bundles the reciprocal effective activity satisfies $0\\le2X'\\le X^2$ as a function of $q$. Differentiate the product formula below. Bundles within a group must give identical effective functions."
+    },
+    {
+      "entry_id": "PC-IDP-01-316",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-316",
+      "note": "For every common activity $v\\gt 0$ one finite connected loopless multigraph has a fixed pair of disjoint edges with strictly positive inclusion covariance for $0\\le q\\le0.0000112075$. First replace each segment by a parallel bundle, then put segments in series. The upper endpoint is reached by rounding the series lengths. The verified derivative cone propagates its strict sign to zero. The probe covariance is continuous on the closed interval."
+    },
+    {
+      "entry_id": "PC-IDP-01-317",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-317",
+      "note": "The subdivision lengths $30,13,1847,65,835$ give the reported root bracket $112040668\\lt 10^{13}q_0\\lt 112040671$. The base lengths contribute 6483 edges and the probes two more. The proposed positive interval includes the connected endpoint."
+    },
+    {
+      "entry_id": "PC-IDP-01-318",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-318",
+      "note": "The alternative computation rebuilds the 11417 terms from the partition of the four retained vertices. Binomial expansion with a remainder estimate for the endpoint values must respect the sign of the determinant. The finite polynomial identity and the endpoint inequality are separate tests."
+    },
+    {
+      "entry_id": "PC-IDP-01-319",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-319",
+      "note": "At the specified five-group center let $b=11207554721383137$. Then $b<10^{21}q_c<b+1$ under independent relative changes of at most $10^{-25}$ in all fifteen activities. The refined center has a unique interior maximizer in the box of relative radius $10^{-12}$ with a value bracket of width $2\\cdot10^{-50}$. Interval bounds extend uniqueness to radius $10^{-10}$. No global optimum is claimed."
+    },
+    {
+      "entry_id": "PC-IDP-01-320",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-320",
+      "note": "When two measured edges would join the same two components, the joint mass needs a correction for the second merge. Subtract the exact crossing term from the scaled connectivity covariance. Omitting it predicts the wrong edge sign."
+    },
+    {
+      "entry_id": "PC-IDP-01-321",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-321",
+      "note": "For fixed $0\\lt q\\lt 1$ and $c\\gt q$ the proposed construction at activity $c/d$ gives a limit for $d^2$ times covariance proportional to $c^2\\theta^4$ times the base determinant. The thinning factor is fourth order for four different endpoints. The prescribed positive edge distance must be maintained in the embedding."
+    },
+    {
+      "entry_id": "PC-IDP-01-322",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-322",
+      "note": "For $0<q<1$ and $0<c\\le q$ the proposed uniform limit of $d^2$ times covariance is zero for disjoint edges. At fixed positive $q,c$ the unscaled covariance is $O(d^{-2})$. Each conditional open probability is at most $c/(qd+c)$. The improved little-oh conclusion uses vanishing connectivity after probe deletion."
+    },
+    {
+      "entry_id": "PC-IDP-01-323",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-323",
+      "note": "For fixed $0\\lt q\\le0.0000112075$ and $c\\gt q$ the proposed examples achieve positive covariance of order $d^{-2}$ at any prescribed positive edge distance. The equal-activity witness on a compact interval supplies the required fixed positive sign at each positive $q$ in that interval. Deleting its probes and using the matched blocks at any prescribed distance gives the positive order $d^{-2}$ by the four-mark transfer."
+    },
+    {
+      "entry_id": "PC-IDP-01-324",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-324",
+      "note": "At $q=0.00001$ and $0.0000112075$ the reported computation sums all 32768 base configurations and checks six edge covariance identities. The crossing mass uses exactly two terminal blocks. Including the all-connected state would invalidate the comparison."
+    },
+    {
+      "entry_id": "PC-IDP-01-325",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-325",
+      "note": "For fixed $0\\lt q\\lt 1$ and fixed positive separation, the extremal absolute covariance of disjoint edges multiplied by $d^2$ is of order $(c-q)^4$ as $d$ tends to infinity first and then $c$ decreases to $q$. The graph class is simple with maximum degree at most $d$ and activity $c/d$. Four simultaneous explorations give the upper bound. Matched clique blocks give the lower bound and the positive-part version when a positive finite witness exists at this $q$. The companion paper on the critical window gives the joint order for absolute covariance at fixed positive separation on simple graphs of maximum degree at most $d$. Its lower examples have negative covariance. The joint rate for the positive part and restrictions on girth or regularity require separate arguments."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

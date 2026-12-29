@@ -1,0 +1,2 @@
+Composite sizes and gap equalities 74 16
+Power comparisons and direct searches 945 15

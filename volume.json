@@ -1,0 +1,53 @@
+{
+  "series": "Interdisciplinary Problems",
+  "volume_type": "general",
+  "volume": 1,
+  "title": "Interdisciplinary Problems, Volume I",
+  "identifier": "IDP-01",
+  "language": "English",
+  "entry_index": "catalog.json",
+  "description": "A collection of 466 entries in discrete mathematics, probability and mathematical physics, organized in eighteen studies.",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Additive combinatorics",
+    "Additive number theory",
+    "Analysis of Boolean functions",
+    "Extremal graph theory",
+    "Extremal set theory",
+    "Mathematical physics",
+    "Matroid theory",
+    "Probabilistic combinatorics",
+    "Probability theory",
+    "Quantum information"
+  ],
+  "entries": 466,
+  "guide": "GUIDE.md",
+  "catalog": "CATALOG.md",
+  "licenses": {
+    "manuscripts": "CC-BY-4.0",
+    "software": "MIT"
+  },
+  "version": "1.0.0",
+  "downloads": [
+    {
+      "file": "IDP-01-Complete.zip",
+      "label": "Complete volume (ZIP)"
+    },
+    {
+      "file": "IDP-01-Complete.tar.xz",
+      "label": "Complete volume (tar.xz)"
+    },
+    {
+      "file": "IDP-01-Independent.tar.xz",
+      "label": "466 independent entry packages (tar.xz)"
+    },
+    {
+      "file": "SHA256SUMS",
+      "label": "Release checksums"
+    }
+  ]
+}

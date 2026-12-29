@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-104 / Local cost of extending the grid"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Subject only to rectangles containing the added row, the minimum number of old cells to change is 18. The transpose has the same minimum. The bit masks give the upper bounds. For each orientation 35 surviving profiles are exhausted for the lower bound. Feasibility of a full square extension is separate."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-104"

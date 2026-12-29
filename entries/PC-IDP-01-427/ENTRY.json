@@ -1,0 +1,68 @@
+{
+  "id": "PC-IDP-01-427",
+  "title": "One undirected length and two directed copies",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "Replacing an undirected edge by independent directed copies preserves the simultaneous earliest arrivals for a fixed release vector. The set of useful trials on an edge runs in one direction only. That direction is determined before the edge value is read. Once both ends have been reached neither direction can improve an arrival. This argument does not identify a joint matrix of separately sampled source distances.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Gladkov, Theorem 9.1",
+      "identifier": "arXiv:2408.08457v2#page=18",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=18"
+    },
+    {
+      "name": "van den Berg, Haggstrom and Kahn",
+      "identifier": "arXiv:math/0408176#page=16",
+      "url": "https://arxiv.org/pdf/math/0408176#page=16"
+    },
+    {
+      "name": "Discrete midpoint convexity",
+      "identifier": "arXiv:1708.04579",
+      "url": "https://arxiv.org/abs/1708.04579"
+    },
+    {
+      "name": "Discrete integral comparison",
+      "identifier": "arXiv:1905.04038",
+      "url": "https://arxiv.org/abs/1905.04038"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F017"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

@@ -1,0 +1,6 @@
+Omitted terminal 1 minimum crossing counts [0, 2, 4, 7, 9]
+Omitted terminal 2 minimum crossing counts [0, 2, 4, 7, 9]
+Maximum radial weights [0, 2, 4, 6, 6, 6, 4, 2, 0]
+Left boundary below 2^171
+Cleared value squared above 2^-187
+Resulting exponent 285

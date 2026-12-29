@@ -1,0 +1,5 @@
+Independent graph compositions: 1280
+Guaranteed relaxed comparisons tested: 24816
+Failed joint criteria: 756
+Failures with a finite relaxed witness in the grid: 756
+All exact checks passed.

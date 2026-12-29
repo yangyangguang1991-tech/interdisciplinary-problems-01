@@ -1,0 +1,12 @@
+cyclic dilation tests 6238
+odd nonzero vectors 1530
+binary rank, pass weight, singleton 1 0 0
+binary rank, pass weight, singleton 2 0 0
+binary rank, pass weight, singleton 3 0 0
+binary rank, pass weight, singleton 4 6 0
+binary rank, pass weight, singleton 5 30 30
+binary rank, pass weight, singleton 6 120 90
+binary rank, pass weight, singleton 7 420 420
+point sets, line tests 64 3072
+boundary [14, 12, 8, 6, 8, 12]
+PASS finite comparisons only

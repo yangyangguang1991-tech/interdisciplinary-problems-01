@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-380 / A supermodular comparison at a corner"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Under the mixed-activity and free-rank hypotheses in this study, the joint law of the span indicators dominates the product law of the same marginals on supermodular tests. The sign theorem persists in the minors used for single-element conditioning. The two marginal vectors are ordered. The multilinear expectation is convex on their connecting segment by its mixed second derivatives."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-380"

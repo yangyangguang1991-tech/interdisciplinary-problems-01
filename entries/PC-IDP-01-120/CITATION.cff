@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-120 / Strictly subquadratic growth"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the cubic free Ising model $X_R/X_t\\le C(R/t)^{2-\\epsilon}$ for $R\\ge t\\ge1$ and $0\\le\\beta\\le\\beta_c$, with $\\epsilon>0$. An arbitrarily long interval of nearly quadratic growth would violate the interior fourth-cumulant estimate. The direct proof does not assume a thermal scaling theorem."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-120"

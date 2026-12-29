@@ -1,0 +1,2 @@
+Score vectors 345600
+Direct-edge orbits 40014

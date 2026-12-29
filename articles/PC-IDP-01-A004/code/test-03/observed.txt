@@ -1,0 +1,10 @@
+n 3 C 5 c 1 support 14
+all frequencies 729 norm histogram {0: 351, 27: 378}
+n 4 C 4 c 3 support 41
+all frequencies 6561 norm histogram {81: 3321, 0: 3240}
+n 5 C 5 c 1 support 122
+all frequencies 59049 norm histogram {0: 29403, 243: 29646}
+n 6 C 4 c 3 support 365
+all frequencies 531441 norm histogram {729: 266085, 0: 265356}
+n 7 C 11 c 1 support 1094
+all frequencies 4782969 norm histogram {0: 2390391, 2187: 2392578}

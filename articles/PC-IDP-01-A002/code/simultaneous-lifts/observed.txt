@@ -1,0 +1,5 @@
+s, k, p, total, neither, half only, odd only, both 1 2 1 32 0 12 16 4
+s, k, p, total, neither, half only, odd only, both 2 2 1 480 64 96 160 160
+s, k, p, total, neither, half only, odd only, both 3 1 1 1504 448 192 480 384
+s, k, p, total, neither, half only, odd only, both 2 2 3 4400 1728 544 1456 672
+s, k, p, total, neither, half only, odd only, both 2 1 3 640 272 48 240 80

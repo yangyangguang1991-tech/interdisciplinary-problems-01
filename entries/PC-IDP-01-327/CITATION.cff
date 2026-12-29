@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-327 / An exponential scale for the vertex count"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a fixed positive covariance margin below that of a witness and girth $o(d/\\log d)$, the proposed size exponent is $\\log(1+v)/2$. The component-count bound gives the lower exponent. The regular realization with a spanning tree containing the two probes and a shortest connector gives the upper exponent. The finite witness must have a strict margin."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-327"

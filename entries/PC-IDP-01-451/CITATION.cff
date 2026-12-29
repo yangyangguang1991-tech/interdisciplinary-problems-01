@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-451 / A concave curve from two binomial tails"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "With $A_{n,k}(p)=\\Pr(\\mathrm{Bin}(n,p)\\lt k)$, the curve $U_{n,k}(A_{n,k})=A_{n,k+1}$ is strictly increasing and strictly concave for $n\\gt k$, and is constant one for $n=k$. Differentiating the defining polynomials and taking their ratio gives slope $(n-k)p/(k(1-p))$. It decreases as the horizontal coordinate increases. Both endpoints follow from the defining probabilities."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-451"

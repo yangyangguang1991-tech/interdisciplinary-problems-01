@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-132 / Magnetization in positive field"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At criticality the cited wired bound implies $M(h)\\le C_a h^a$ for every $0\\lt a\\lt 1/5$ as $h$ decreases to zero. The finite plus-boundary derivative is controlled by free susceptibility via the GHS inequality. Optimizing the radius gives the claimed powers, including those below $1/13$. The estimate uses Li, Mei and Xia. Combining their bound with Wang gives powers strictly above one fifth as specified below. Compare the separate claims of Goel."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-132"

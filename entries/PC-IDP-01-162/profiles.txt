@@ -1,0 +1,17 @@
+d c profiles
+1 1 30
+1 -1 4
+1 0 0
+-1 1 4
+-1 -1 22
+-1 0 1
+0 1 0
+0 -1 1
+0 0 0
+Column signatures for d = -1 and c = 0
+(1, -1, 0, 0) (1, -1, 0, 0) (0, 0, -1, 1)
+(0, -1, 1, 0) (-1, 0, 0, 1) (0, -1, 1, 0)
+(-1, 1, 0, 0) (0, 0, 1, -1) (0, 0, 1, -1)
+Assignments passing the column equations: 32 of 64
+With slope digit and 0 to 3 rows: 96 0 0 0
+Remaining first-layer profiles: 60

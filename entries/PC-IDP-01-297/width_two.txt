@@ -1,0 +1,12 @@
+Nonsingular bases 494 feasible vertex formulas 28
+Generators 130
+Link polynomials 2730
+Extension polynomials 2730
+Angled margin polynomials 67600 nonzero 15101 15609 15101 15609
+Parallel margin polynomials 67600 nonzero 15561 15593 15575 15593
+Triangle D tested 2197000 nonzero 2032034 residue at t = 1 115913321816
+Triangle F tested 2197000 nonzero 2044840 residue at t = 1 315147689894
+Triangle P tested 2197000 nonzero 2117837 residue at t = 1 471299064720
+Pair D tested 2197000 nonzero 1988552 residue at t = 1 54693789608
+Pair F tested 2197000 nonzero 2044642 residue at t = 1 198756365940
+Pair P tested 2197000 nonzero 2141420 residue at t = 1 304477894320

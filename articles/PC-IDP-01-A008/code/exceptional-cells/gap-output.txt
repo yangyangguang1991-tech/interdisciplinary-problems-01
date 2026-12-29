@@ -1,0 +1,4 @@
+Labeled choices 10368
+Identically constrained families excluded by a zero requirement 4
+Surviving rational slopes in the residue class 0
+PASS mixed and adjacent pairs

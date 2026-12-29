@@ -1,0 +1,67 @@
+{
+  "id": "PC-IDP-01-107",
+  "title": "Frequency above 0.4011",
+  "type": "Computational study",
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Extremal set theory"
+  ],
+  "origin": "Extension",
+  "status": "Superseded",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "In a finite union-closed family with nonempty union the maximum element frequency is strictly greater than $0.4011$. The resampling inequality uses the small-entropy argument and all 39 certified bands. The tree and pair checks test complementary parts of the proof. Stronger bounds are public.",
+  "sources": [
+    {
+      "name": "Yaoran Yang and Yutong Zhang, conditional resampling",
+      "identifier": "Hexagon 2612.01413v1",
+      "url": "https://hexagonmath.org/pdf/2612.01413v1"
+    },
+    {
+      "name": "Yang and Zhang, data and multipliers",
+      "identifier": "Hexagon src/2612.01413v1/files",
+      "url": "https://hexagonmath.org/src/2612.01413v1/files"
+    },
+    {
+      "name": "Tomas Correia",
+      "identifier": "Zenodo 25113498",
+      "url": "https://zenodo.org/records/25113498"
+    },
+    {
+      "name": "Christopher D. Long, frequency bound",
+      "identifier": "Hexagon 2612.01607v1",
+      "url": "https://hexagonmath.org/2612.01607v1"
+    },
+    {
+      "name": "Bogdan Dumitru, An improved frequency bound for union-closed families",
+      "identifier": "Hexagon 2612.04815v1",
+      "url": "https://hexagonmath.org/2612.04815v1"
+    },
+    {
+      "name": "Long, ordered certificate data",
+      "identifier": "github.com / ordered",
+      "url": "https://github.com/long-mathematics/frankl-union-closed-sets/tree/0627682bf65b690c6fbf98aa0209867e76c157a8/research/frequency/resampling/mixture/ordered"
+    },
+    {
+      "name": "Weizhi Shao and Yuxuan Zhou, A frequency bound above 0.4042 for union-closed families",
+      "identifier": "aiXiv 2612.04396v1",
+      "url": "https://aixiv.online/html/2612.04396v1"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O006"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F006"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

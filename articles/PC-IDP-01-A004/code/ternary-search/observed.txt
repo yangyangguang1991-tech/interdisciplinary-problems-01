@@ -1,0 +1,63 @@
+a=0 b=0 #hits=3390 #total=3390 #weighted=3390 elapsed=17.15s
+a=0 b=1 #hits=10 #total=3400 #weighted=5810 elapsed=18.60s
+a=1 b=0 #hits=0 #total=3400 #weighted=5810 elapsed=19.27s
+a=1 b=1 #hits=2 #total=3402 #weighted=6294 elapsed=19.88s
+a=1 b=2 #hits=15 #total=3417 #weighted=9924 elapsed=20.41s
+a=1 b=3 #hits=8 #total=3425 #weighted=19604 elapsed=20.93s
+a=1 b=4 #hits=10 #total=3435 #weighted=31704 elapsed=21.49s
+a=1 b=5 #hits=15 #total=3450 #weighted=49854 elapsed=22.05s
+a=1 b=6 #hits=23 #total=3473 #weighted=77684 elapsed=22.96s
+a=1 b=7 #hits=10 #total=3483 #weighted=89784 elapsed=23.98s
+a=1 b=8 #hits=10 #total=3493 #weighted=101884 elapsed=24.57s
+a=1 b=9 #hits=22 #total=3515 #weighted=128504 elapsed=25.20s
+a=1 b=10 #hits=9 #total=3524 #weighted=139394 elapsed=25.82s
+a=1 b=11 #hits=11 #total=3535 #weighted=152704 elapsed=26.90s
+a=1 b=12 #hits=25 #total=3560 #weighted=182954 elapsed=27.47s
+a=1 b=13 #hits=9 #total=3569 #weighted=193844 elapsed=28.09s
+a=1 b=14 #hits=6 #total=3575 #weighted=201104 elapsed=28.59s
+a=1 b=18 #hits=5 #total=3580 #weighted=207154 elapsed=29.12s
+a=1 b=19 #hits=5 #total=3585 #weighted=213204 elapsed=29.71s
+a=1 b=20 #hits=10 #total=3595 #weighted=225304 elapsed=30.31s
+a=1 b=24 #hits=5 #total=3600 #weighted=231354 elapsed=31.01s
+a=1 b=25 #hits=2 #total=3602 #weighted=233774 elapsed=31.60s
+a=1 b=26 #hits=9 #total=3611 #weighted=244664 elapsed=32.30s
+a=1 b=30 #hits=7 #total=3618 #weighted=253134 elapsed=33.44s
+a=1 b=31 #hits=9 #total=3627 #weighted=264024 elapsed=34.10s
+a=1 b=32 #hits=13 #total=3640 #weighted=279754 elapsed=35.17s
+a=1 b=36 #hits=15 #total=3655 #weighted=297904 elapsed=35.93s
+a=1 b=37 #hits=3 #total=3658 #weighted=301534 elapsed=36.55s
+a=1 b=38 #hits=8 #total=3666 #weighted=311214 elapsed=38.02s
+a=1 b=39 #hits=11 #total=3677 #weighted=324524 elapsed=39.17s
+a=1 b=40 #hits=9 #total=3686 #weighted=335414 elapsed=39.99s
+a=1 b=41 #hits=10 #total=3696 #weighted=347514 elapsed=40.67s
+a=1 b=45 #hits=10 #total=3706 #weighted=359614 elapsed=41.50s
+a=1 b=46 #hits=6 #total=3712 #weighted=366874 elapsed=42.22s
+a=1 b=47 #hits=11 #total=3723 #weighted=380184 elapsed=43.50s
+a=1 b=60 #hits=7 #total=3730 #weighted=388654 elapsed=44.30s
+a=1 b=61 #hits=9 #total=3739 #weighted=399544 elapsed=45.05s
+a=1 b=62 #hits=6 #total=3745 #weighted=406804 elapsed=45.79s
+a=1 b=63 #hits=5 #total=3750 #weighted=412854 elapsed=46.69s
+a=1 b=64 #hits=9 #total=3759 #weighted=423744 elapsed=47.77s
+a=1 b=65 #hits=5 #total=3764 #weighted=429794 elapsed=48.54s
+a=1 b=66 #hits=10 #total=3774 #weighted=441894 elapsed=49.27s
+a=1 b=67 #hits=10 #total=3784 #weighted=453994 elapsed=49.94s
+a=1 b=68 #hits=3 #total=3787 #weighted=457624 elapsed=50.71s
+a=1 b=78 #hits=9 #total=3796 #weighted=468514 elapsed=51.40s
+a=1 b=79 #hits=6 #total=3802 #weighted=475774 elapsed=52.07s
+a=1 b=80 #hits=8 #total=3810 #weighted=485454 elapsed=52.79s
+a=1 b=84 #hits=17 #total=3827 #weighted=506024 elapsed=53.57s
+a=1 b=85 #hits=11 #total=3838 #weighted=519334 elapsed=54.26s
+a=1 b=86 #hits=6 #total=3844 #weighted=526594 elapsed=55.34s
+a=1 b=150 #hits=7 #total=3851 #weighted=535064 elapsed=56.39s
+a=1 b=151 #hits=6 #total=3857 #weighted=542324 elapsed=57.49s
+a=1 b=152 #hits=7 #total=3864 #weighted=550794 elapsed=58.42s
+PASS scanned=2281476213 normalized-word count=550794
+phase quotient positive: 0 0 0 0 0 1 1 5
+phase quotient positive: 0 0 0 0 0 2 1 5
+PASS all forward matrix traces match
+dims: 550792 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0
+passdims: 121 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+tested=4348 weighted=551278 passed=121 weighted=121 rayCount=1736217747 elapsed=32.16s
+Walsh PASS transforms=3129597 words=2281476213 hits=3864
+Verified hits.txt
+Verified pass.txt

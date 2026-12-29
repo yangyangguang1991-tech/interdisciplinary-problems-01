@@ -1,0 +1,3 @@
+directed graphs on three vertices, with red masks: 512
+larger directed samples: 24
+PASS minor, covariance, support, rank and recursion checks

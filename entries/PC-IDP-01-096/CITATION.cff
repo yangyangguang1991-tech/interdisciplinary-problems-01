@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-096 / A positive entropy gap outside characteristic three"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For prime dimension $q=p\\ge5$ the proposed gap is at least $1/(1200q^{1+2(p+1)/(3p-9)})$. Use the basis of least rounding cost. Group the off-diagonal entries by affine line and midpoint. A nonzero algebraic integer has norm of modulus at least one. Counting restricted sums and bounding the combined exterior mass give the displayed rate, with a separate exponent for extension fields."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-096"

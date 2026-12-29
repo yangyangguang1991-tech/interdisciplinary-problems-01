@@ -1,0 +1,65 @@
+{
+  "record": "PC-IDP-01-090 / Comparing two state parametrizations",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-090",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Wootters and Fields",
+      "identifier": "DOI:10.1016/0003-4916%2889%2990322-9",
+      "url": "https://doi.org/10.1016/0003-4916%2889%2990322-9"
+    },
+    {
+      "name": "Amburg, Sharma, Sussman and Wootters",
+      "identifier": "arXiv:1407.4074",
+      "url": "https://arxiv.org/abs/1407.4074"
+    },
+    {
+      "name": "Howard",
+      "identifier": "arXiv:1501.05319#page=2",
+      "url": "https://arxiv.org/pdf/1501.05319#page=2"
+    },
+    {
+      "name": "Fiorentino and Weigert",
+      "identifier": "arXiv:2209.09817#page=2",
+      "url": "https://arxiv.org/pdf/2209.09817#page=2"
+    },
+    {
+      "name": "Katz, Theorem 8.1, proof by Evans",
+      "identifier": "web.math.princeton.edu / page=25",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=25"
+    },
+    {
+      "name": "Katz, Theorem 10.2",
+      "identifier": "web.math.princeton.edu / page=36",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=36"
+    },
+    {
+      "name": "Wu, Yu and Molmer",
+      "identifier": "arXiv:0811.2298",
+      "url": "https://arxiv.org/abs/0811.2298"
+    },
+    {
+      "name": "Dongwei Li on prime dimensions",
+      "identifier": "arXiv:2609.16030",
+      "url": "https://arxiv.org/abs/2609.16030"
+    },
+    {
+      "name": "Dias da Silva and Hamidoune, restricted sums",
+      "url": "https://doi.org/10.1112/blms/26.2.140",
+      "identifier": "Bull. London Math. Soc. 26"
+    },
+    {
+      "name": "Open Quantum Problems, dimension-five comparison",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-07-literature-update.md",
+      "identifier": "Bruneton project review"
+    },
+    {
+      "name": "Average coherence for random pure states",
+      "url": "https://arxiv.org/pdf/1509.08939#page=3",
+      "identifier": "arXiv:1509.08939"
+    }
+  ]
+}

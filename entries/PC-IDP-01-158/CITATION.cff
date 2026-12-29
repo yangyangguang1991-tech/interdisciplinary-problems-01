@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-158 / Loss of a binary factor"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Removing one required factor of two can invalidate the window inference even when all lines in a second direction have even length. Even row sizes alone do not force a horizontal zero at $X=-1$. For a zero-one mask this zero requires equal counts of even and odd exponents in each row. A repeated zero also requires equality of their exponent sums."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-158"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-073 / Strict improvement by a common profile"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A nonzero nonnegative step function on finitely many equal-width cells permits strict reduction of its convolution peak by a common mass-preserving refinement precisely when the discrete self-convolution has no adjacent maxima. A two-step perturbation suffices in the separated case. Adjacent peaks force a full-period integral obstruction."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-073"

@@ -1,0 +1,2 @@
+two-face identities: 2475 integer evaluations
+double star: 64 complementary colourings verified

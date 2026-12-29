@@ -1,0 +1,2 @@
+graph pairs 300 self pairs 75
+counts by (p>0,s>r) [((False, False), 113), ((False, True), 33), ((True, False), 102), ((True, True), 52)]

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-463 / A Poisson comparison without log-concave tails"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The survival sequence $1,0.9,0.1,0.014,0$ has nonincreasing inferred Poisson parameters but is not log-concave. The first parameter is $\\log 10\\gt 2$, the second lies strictly between $1/2$ and $2$, and the third is below $1/2$. Substitute $1.6487\\lt e^{1/2}\\lt 1.6488$ in the tails. Yet $0.1^2\\lt 0.9\\cdot0.014$. No realization as a percolation count is claimed."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-463"

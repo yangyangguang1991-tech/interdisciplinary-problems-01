@@ -1,0 +1,7 @@
+0132 []
+1023 []
+1320 [-1]
+2130 [2]
+3021 [2]
+3102 [-1]
+PASS no permutation admits both slopes

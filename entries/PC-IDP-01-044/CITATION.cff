@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-044 / A limitation of two boxes"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For cyclic modular two-box relations with $D\\gt Q$, the maximum normalized distance $\\alpha$ is strictly greater than $1/4$. For $m$ binary positions and $Q/D\\le m^{-c_0}$ with fixed $c_0\\gt 0$, the excess is at least of order $(\\log m)^2/m$. Track the distance along each doubling block. A product deficit between consecutive wraps costs a minimum number of binary positions, even for unequal block lengths. This applies to the auxiliary boxes before rounding."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-044"

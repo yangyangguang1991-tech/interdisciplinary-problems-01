@@ -1,0 +1,13 @@
+Three variables. Polynomial from degree 3 32 272 1120 2848 4864 5696 4480 2176 512
+Testing 281 57344
+Testing 283 49152
+Testing 303 49152
+Testing 384 26646
+Testing 385 26624
+Testing 386 26644
+Testing 387 26624
+Testing 395 24576
+Four variables. Closed masks 2692 symmetry classes 22
+One fixed partition 279 287 319 393 409 426 427 431 855 863 1632 1638 1911
+Exceptional analytic case 399
+Polynomial sectors [('direct', 2352), ('ordered', 686), ('squares', 34), ('terms', 246)]

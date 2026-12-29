@@ -1,0 +1,2 @@
+Threshold two {"families":7785062,"ordered":69870,"nontrivial":58619,"corners":17719,"extensions":5059,"packings":4039,"nodes":10483,"bottlenecks":283,"violations":0}
+Threshold three {"partitions":877,"tests":385003,"active":227595,"equal":0}

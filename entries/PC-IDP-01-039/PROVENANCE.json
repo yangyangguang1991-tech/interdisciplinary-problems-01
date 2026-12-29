@@ -1,0 +1,85 @@
+{
+  "record": "PC-IDP-01-039 / A composite odd factor defeats a counting bound",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-039",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu, Conjecture 1.1 and Section 7",
+      "identifier": "arXiv:2308.03748#page=9",
+      "url": "https://arxiv.org/pdf/2308.03748#page=9"
+    },
+    {
+      "name": "Journal version",
+      "identifier": "DOI:10.4064/aa231107-13-9",
+      "url": "https://doi.org/10.4064/aa231107-13-9"
+    },
+    {
+      "name": "Glaudo and Kravitz, reconstruction",
+      "identifier": "arXiv:2305.11062",
+      "url": "https://arxiv.org/abs/2305.11062"
+    },
+    {
+      "name": "Schaeffer, Entire Functions, Theorem 3",
+      "identifier": "msp.org / pjm-v6-n2-p14-s.pdf",
+      "url": "https://msp.org/pjm/1956/6-2/pjm-v6-n2-p14-s.pdf"
+    },
+    {
+      "name": "Jamar Johnson, composite shift",
+      "identifier": "Zenodo 24753024",
+      "url": "https://zenodo.org/records/24753024"
+    },
+    {
+      "name": "Jamar Johnson, classification",
+      "identifier": "Zenodo 24755355",
+      "url": "https://zenodo.org/records/24755355"
+    },
+    {
+      "name": "Jamar Johnson, counting",
+      "identifier": "Zenodo 24755584",
+      "url": "https://zenodo.org/records/24755584"
+    },
+    {
+      "name": "Jamar Johnson, thresholds",
+      "identifier": "Zenodo 24757927",
+      "url": "https://zenodo.org/records/24757927"
+    },
+    {
+      "name": "Jamar Johnson, shift four",
+      "identifier": "Zenodo 24756450",
+      "url": "https://zenodo.org/records/24756450"
+    },
+    {
+      "name": "Jamar Johnson, shift five",
+      "identifier": "Zenodo 24753738",
+      "url": "https://zenodo.org/records/24753738"
+    },
+    {
+      "name": "Jamar Johnson, shift six",
+      "identifier": "Zenodo 24756183",
+      "url": "https://zenodo.org/records/24756183"
+    },
+    {
+      "name": "Jamar Johnson, shift seven",
+      "identifier": "Zenodo 24754114",
+      "url": "https://zenodo.org/records/24754114"
+    },
+    {
+      "name": "Jamar Johnson, even shifts",
+      "identifier": "Zenodo 24755784",
+      "url": "https://zenodo.org/records/24755784"
+    },
+    {
+      "name": "Jamar Johnson, shift ten",
+      "identifier": "Zenodo 25127093",
+      "url": "https://zenodo.org/records/25127093"
+    },
+    {
+      "name": "Jamar Johnson, even-group chains",
+      "identifier": "Zenodo 24760785",
+      "url": "https://zenodo.org/records/24760785"
+    }
+  ]
+}

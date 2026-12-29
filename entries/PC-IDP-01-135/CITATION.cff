@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-135 / A rectangular obstruction for independent bases"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For multiplicatively independent positive integers $P,Q\\gt 1$, the list $1,P,Q,PQ$ does not admit bounded-progression approximation. Take both exponent sets equal to $\\{0,1\\}$ and the multiplier list equal to $(1)$ in the rectangular obstruction. The proof retains separate valuation coordinates when a prime divides both bases."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-135"

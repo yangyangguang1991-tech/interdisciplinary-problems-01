@@ -1,0 +1,8 @@
+Complete graph order 3 partitions and configurations 64
+Complete graph order 4 partitions and configurations 4096
+Complete graph order 5 partitions and configurations 1048576
+Loops and parallel edges 4096
+Order 4 graphs and complementary assignments 39 628
+Order 5 graphs and complementary assignments 775 55956
+Forest parameter tuples 1050
+First failing length for s0 + 1/100 12

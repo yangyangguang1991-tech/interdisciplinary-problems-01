@@ -1,0 +1,50 @@
+{
+  "record": "PC-IDP-01-189 / Three-terminal defects in the forest limit",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-189",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Kevin Purbhoo, Section 8",
+      "identifier": "arXiv:2612.21051v1#S8",
+      "url": "https://arxiv.org/html/2612.21051v1#S8"
+    },
+    {
+      "name": "Kortchemski project",
+      "identifier": "Hexagon 2612.02026v1",
+      "url": "https://hexagonmath.org/2612.02026v1"
+    },
+    {
+      "name": "Basdekis, rooted variant",
+      "identifier": "DOI:10.6084/m9.figshare.35281558.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35281558.v1"
+    },
+    {
+      "name": "Schubr, three terminals",
+      "identifier": "DOI:10.5281/zenodo.25313022",
+      "url": "https://doi.org/10.5281/zenodo.25313022"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Lijia Liu, collected progress report",
+      "identifier": "Zenodo 25419275",
+      "url": "https://zenodo.org/records/25419275"
+    }
+  ]
+}

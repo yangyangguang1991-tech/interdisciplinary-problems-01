@@ -1,0 +1,4 @@
+Interior rectangles: 376
+Boundary intervals: 9
+Analytic corner endpoint bounds: verified
+PASS two-edge cut scalar inequality

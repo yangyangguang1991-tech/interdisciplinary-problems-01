@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-352 / The positive root of the giant equation"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The equation $e^{-c\\theta}=(1-\\theta)/(1-(1-q)\\theta)$ has a unique root in $(0,1)$ exactly for $c\\gt q$. Express the logarithmic quotient divided by $\\theta$ as an integral with a strictly increasing integrand. The conditioning parameters are given below."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-352"

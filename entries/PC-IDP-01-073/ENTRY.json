@@ -1,0 +1,61 @@
+{
+  "id": "PC-IDP-01-073",
+  "title": "Strict improvement by a common profile",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "A nonzero nonnegative step function on finitely many equal-width cells permits strict reduction of its convolution peak by a common mass-preserving refinement precisely when the discrete self-convolution has no adjacent maxima. A two-step perturbation suffices in the separated case. Adjacent peaks force a full-period integral obstruction.",
+  "sources": [
+    {
+      "name": "Lin and Li",
+      "identifier": "arXiv:2607.27199v1",
+      "url": "https://arxiv.org/html/2607.27199v1"
+    },
+    {
+      "name": "Penman and Wells",
+      "identifier": "math.colgate.edu / n57.pdf",
+      "url": "https://math.colgate.edu/~integers/n57/n57.pdf"
+    },
+    {
+      "name": "Penman and Wells, existence",
+      "identifier": "DOI:10.4064/aa165-4-6",
+      "url": "https://doi.org/10.4064/aa165-4-6"
+    },
+    {
+      "name": "Zhao, Section 5",
+      "identifier": "arXiv:0911.2288",
+      "url": "https://arxiv.org/abs/0911.2288"
+    },
+    {
+      "name": "Matolcsi and Vinuesa",
+      "identifier": "arXiv:0907.1379",
+      "url": "https://arxiv.org/abs/0907.1379"
+    },
+    {
+      "name": "Constant 1a, maintained problem page",
+      "identifier": "teorth.github.io / 1a.html",
+      "url": "https://teorth.github.io/optimizationproblems/constants/1a.html"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O003"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F003"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

@@ -1,0 +1,4 @@
+Nonconstant increasing rules 166
+Ordered input tuples 625 output laws tested 103750
+Nontrivial bounds 143942
+PASS exact rational comparisons

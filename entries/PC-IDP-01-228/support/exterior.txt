@@ -1,0 +1,10 @@
+Columns 1134 direct-edge orbits 40014 supports 449
+Tests per orbit 2880
+Group 100
+Group 200
+Group 300
+Group 400
+allocation 3652356
+direct sign 104057891
+quad 4834465
+triple 2695608

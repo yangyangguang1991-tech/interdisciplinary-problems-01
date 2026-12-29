@@ -1,0 +1,5 @@
+5.35814859847148 < q* < 5.35814859847149
+2.16445095315 < kappa < 2.16445095316
+2 bits, rho=1/100, order 5 maximizers 4
+2 bits, rho=1/100, order 6 maximizers 8
+PASS finite checks only

@@ -1,0 +1,7 @@
+dimension 1 [42, 18, 18]
+dimension 2 [15306, 15306, 15306]
+order 15 sets examined 5005 passing 60
+order 17 sets examined 19448 passing 272
+order 19 sets examined 75582 passing 684
+order 21 sets examined 293930 passing 1008
+PASS restricted constructions through order 101

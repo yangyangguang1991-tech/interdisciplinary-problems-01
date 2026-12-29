@@ -1,0 +1,8 @@
+Matching comparison, monomials on each side 351104 139749
+Polynomial tables verified at 11 interpolation nodes.
+Arcs 14 middle 4 states 16384 budget 14
+Arcs 14 middle 4 states 16384 budget 14
+Arcs 14 middle 4 states 16384 budget 14
+Arcs 13 middle 3 states 8192 budget 13
+Arcs 13 middle 4 states 8192 budget 5
+Arcs 12 middle 4 states 4096 budget 4

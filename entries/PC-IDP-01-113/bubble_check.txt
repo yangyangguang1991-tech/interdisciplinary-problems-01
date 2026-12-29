@@ -1,0 +1,9 @@
+first block inequalities 192
+mixed-current misses 4096
+pair correlations 1024
+positive predictions 3072
+vacuum second moments 4096
+visit inequalities 768
+All 64 labeled simple graphs on four vertices passed.
+Each present bond has coupling log(2).
+These rational checks apply to finite graphs only.

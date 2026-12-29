@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-308 / A strict improvement over the one-parameter optimum"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The best threshold on the specified one-parameter line has $10^{21}q_c\\lt 11207554721208726$. An explicit five-activity point has $10^{21}q_c\\gt 11207554721383137$. At each fixed cluster weight minimize the quadratic in the variable activity. Its discriminant isolates the line optimum. The separate fifteen-edge interval computation at the new point gives the strict improvement. The global supremum remains unknown. The local optimization certificate treats all fifteen activities independently near a more precise center."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-308"

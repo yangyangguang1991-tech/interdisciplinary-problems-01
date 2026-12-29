@@ -1,0 +1,204 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={A combinatorial majorant for a positive integral}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-165 / Mathematical physics}{A combinatorial majorant for a positive integral}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What separation follows from the given angular integral and strip estimates? We separate an explicit exponent calculation from the underlying analytic continuation.
+
+\textbf{Assessment.} Computational study / Partially Resolved / Finite check proposed
+
+\textbf{Statement.} The graph-rank recursion gives the bound $7979151437161191787500<2^{73}$ for the auxiliary majorant.
+
+\textbf{Argument and limits.} The recurrence groups ordered sectors by initial edge set. Each denominator is obtained from the rank of that set. The calculation in the period appendix repeats the integer and rational checks.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\section{A quantitative comparison for an eighteen-loop pair}
+
+The block, the switch, the equality of the Hepp bounds and the original separation by a seventh-order coefficient are due to the project of Christopher D. Long, cited below. We rederive the normalization and pole calculation to specify precisely what enters a numerical lower bound. The aim is an explicit positive separation, not an estimate of the typical scale of the periods. In the normalization below the proposed bound is
+\[
+                        P_+-P_->2^{-295}.
+\]
+
+\subsection{Graph, rank and convergence}
+The block has terminals $0,1,2,3$ and internal vertices $4,\ldots,9,A,B$, with $A=10,B=11$. Its edges, each written as a pair, are
+\[
+\begin{array}{l}
+04,\ 05,\ 16,\ 19,\ 28,\ 2B,\ 37,\ 3A,\ 49,\ 4A,\\
+4B,\ 59,\ 5A,\ 5B,\ 67,\ 68,\ 6B,\ 78,\ 79,\ 8A .
+\end{array}
+\]
+Identify like terminals of two copies for the plus graph. For the minus graph first exchange labels 1 and 2 in the second copy. Delete vertex 0 in both cases. There are 19 vertices and 36 edges. Write $\Psi(x)=\sum_T\prod_{e\notin T}x_e$ over spanning trees and $\Psi_{\max}$ for the largest summand. Set any one edge variable to one and integrate $\Psi^{-2}$ over the other positive variables, with Lebesgue measure, to obtain $P$. Replacing $\Psi$ by $\Psi_{\max}$ gives $\mathcal H$. The density becomes invariant under common rescaling in logarithmic coordinates because both polynomials are homogeneous of degree 18. Changing the normalized edge is a linear change of logarithmic variables of absolute determinant one.
+
+For transparency the following finite checks are specified as loops over sets. In the undeleted block enumerate $S\subseteq\{4,\ldots,B\}$ and $T\subseteq\{0,1,2,3\}$. For fixed $|T|=t, |S|=a$ minimize the number of edges having just one endpoint in $S\cup T$. In order $a=0,\ldots,8$ the minima are
+\[
+\begin{array}{c|rrrrrrrrr}
+t&0&1&2&3&4&5&6&7&8\\\hline
+0&0&4&6&6&8&8&10&10&8\\
+1&2&4&6&6&6&6&8&8&6\\
+2&4&6&6&6&6&6&6&6&4\\
+3&6&8&8&6&6&6&6&4&2\\
+4&8&10&10&8&8&6&6&4&0
+\end{array}
+\]
+For each $2\le t+a+b\le18$ the sum of the entries at $(t,a),(t,b)$ is at least six. Hence the four-regular glued graph has this cut bound whenever both sides have size at least two. On the deleted graph any proper subset of $v\ge2$ vertices spans at most $2v-3$ edges. A proper edge set spanning all 19 vertices has at most 35 edges. Summing over nontrivial components proves $2r(F)>|F|$ for every nonempty proper edge set, with $r$ the graphic rank.
+
+In a sector $x_1\le\cdots\le x_{36}$ in some edge order fix the largest variable to one and put $u_j=x_j/x_{j+1}$. Kruskal's tree has exactly $r_j$ edges among the first $j$ and minimizes the tree product. Thus its complementary monomial is maximal. In logarithmic measure the density for that monomial is $\prod_{j<36}u_j^{2r_j-j}$. Integrating gives $\prod_{j<36}(2r_j-j)^{-1}$ and proves convergence. The Hepp bounds are equal: in the second block the three surviving terminal partitions of the successive prefixes evolve by mergers, with one intermediate pair before all terminals join. Rotate that block by the unique power of $(1\,2\,3)(6\,8\,7)(9\,B\,A)$ sending the intermediate pair to its required preimage under the switch. This preserves all induced partitions after identification, and hence all prefix ranks by counting components in the two blocks and their common terminals. The reverse operation recovers the order.
+
+Here is a sharper bound than counting sectors. Define $f(0)=0,f(18)=36,f(r)=2r-1$ otherwise. At a prefix $(j,r)$ at most $f(r)-j$ further choices leave the rank unchanged, by applying the rank bound to its closure. Start $H(36,18)=1$. Retain states $0\le r\le\min(j,18)$ with $j\le f(r)$ and $r+36-j\ge18$. Put $V_j(s)=0$ for a missing successor, $H(j+1,s)/(2s-j-1)$ for a retained one when $j<35$, and $H(36,s)$ otherwise. Then set
+\[
+ H(j,r)=\max_{d\in\{0,f(r)-j\}}
+ \{dV_j(r)+(36-j-d)V_j(r+1)\}.
+\]
+True successors are retained. Maximizing an affine function over the larger interval bounds the sum over all actual choices, proving the recursion by backward induction. Exact rational arithmetic gives
+\[
+               P_\pm\le\mathcal H_\pm\le H(0,0)
+               =7979151437161191787500<2^{73}.
+\]
+
+\subsection{Position space and the angular functional}
+Write $d\mu(x)=d^4x/(2\pi^2)=r^4(dr/r)d\sigma$, with normalized surface measure on the unit three-sphere. In a deleted block put terminal $i\in\{1,2\}$ at $z$, terminal $3-i$ at the origin and terminal 3 at $b$ of unit norm. Integrate the product of $|x_u-x_v|^{-2}$ over the eight internal vertices with $d\mu$ to obtain $F_i(z,b)$.
+
+To check the normalization, use $|x|^{-2}=\int_0^\infty e^{-a|x|^2}\,da$ on every edge of the glued graph. Ground the vertex at the origin and denote the reduced weighted Laplacian determinant by $T(a)$. Deleting the row and column at $b$ as well gives a determinant $D(a)$. Both are positive for positive conductances. The Gaussian integral over 17 free four-dimensional positions is
+\[
+               2^{-17}D(a)^{-2}\exp(-T(a)/D(a))
+\]
+by the Schur complement at the fixed unit vector and the elementary Gaussian integral. Set $a_e=t y_e$, fixing one $y_e=1$. The Jacobian is $t^{35}$, while $D$ and $T$ have degrees 17 and 18. Integrating $t e^{-tT(y)/D(y)}$ removes the factor $D^{-2}$ and leaves $T(y)^{-2}$. The matrix-tree identity $T(y)=(\prod y_e)\Psi(1/y)$ and inversion of each free variable give $2^{-17}P$. Nonnegative integrands justify the changes of order. Splitting into two blocks and averaging $b$ now yields, in $d\mu(z)d\sigma(b)$,
+\[
+ \|F_i\|_2^2=2^{-17}P_+,\qquad
+ \langle F_1,F_2\rangle=2^{-17}P_-,\qquad
+ \|F_1-F_2\|_2^2=2^{-16}\Delta,\quad\Delta=P_+-P_- .
+\]
+
+Set $\delta=9/10$, $z=\rho a$ and
+\[
+ M_i(s)=\int_0^\delta \rho^s\frac{d\rho}{\rho}
+ \int 2(a\cdot b)F_i(\rho a,b)\,d\sigma(a)d\sigma(b),\qquad M=M_1-M_2 .
+\]
+This converges absolutely for $\Re s>2$ by Cauchy--Schwarz. Write $I_i$ for the integral at $s=3$ with multiplier one. The radial factor for Cauchy--Schwarz has squared norm $\int_0^\delta \rho^2\,d\rho/\rho<1$, so $I_i<2^{28}$. At $\sigma_0=65/32$ we similarly have
+\[
+ |M(\sigma_0+it)|\le2^{-8}\sqrt{\Delta}
+  \left(\frac{\delta^{2\sigma_0-4}}{2\sigma_0-4}\right)^{1/2}
+ \le2^{-6}\sqrt\Delta ,
+\]
+since the mean of $(2a\cdot b)^2$ is one.
+
+\subsection{Meromorphic continuation and pole orders}
+Sort the ten positive radii, including $\rho$ and one. Write the smaller radius divided by the larger as $t$ on an edge. After extracting the larger radius to the power $-2$, the angular factor for two positive radii is
+\[
+ K(t;x)=(1-2tx+t^2)^{-1}=\sum_{n\ge0}t^n U_n(x),
+ \qquad x=u\cdot v .
+\]
+Here $U_n(\cos\theta)=\sin((n+1)\theta)/\sin\theta$, $|U_n|\le n+1$. These are spherical harmonics of degree $n$ in either endpoint by the homogeneous expansion of the harmonic function $|v-x|^{-2}$ inside the unit ball. They are orthonormal for the angle measure $2\sin^2\theta\,d\theta/\pi$.
+
+There are at most nine consecutive ratios between $\rho$ and one. The cut at such a ratio has below it a set $S$ of internal vertices and the moving vertex. With $e$ counting induced edges put $w(S)=2|S|-e(S\cup\{1,2\})$. The exponent in logarithmic radial measure is $s+2w(S)$: each internal vertex below contributes four, each edge wholly below contributes minus two, and the moving vertex contributes $s$. Enumerating the 256 sets gives $0\le w\le8$, with zeros only at sizes 0 and 8. For each sector let $J$ consist of the middle ratios smaller than $\delta$. If it is empty then $\rho\ge\delta^9$ and the contribution is entire. Otherwise the cutoff on $\rho$ holds automatically. Expand precisely the kernels spanning at least one cut in $J$. For $q\in J$ let $N_q$ sum their degrees across that cut. Its integral gives
+\[
+            \frac{\delta^{s+2w(S)+N_q}}{s+2w(S)+N_q}.
+\]
+All unexpanded kernels are independent of those ratios. The change from the nine free logarithmic radii to successive logarithmic ratios is triangular on each side of the fixed unit radius with absolute determinant one.
+
+Reflect all directions below a given cut. The multiplier changes sign, so $N_q$ must be odd. Potential poles are negative odd integers, with order at most two at $-1$. Index cuts by $|S|$. Two cuts 0 and 1 cannot both contribute at one pole. Otherwise $N_0-N_1=2w(S_1)>0$. The first internal vertex has at most one angular edge coming from below. Its degree would exceed the sum of all outgoing degrees after canceling edges skipping the vertex. Orthogonality to lower degree polynomials makes the angular integral zero. The cuts 7 and 8 are excluded together by reversing this argument. Thus no pole has order above seven.
+
+To justify the continuation, each expanded kernel on its sector was at least $(1+\delta)^{-2}$ before expansion. Replacing it by this constant in $I_i$ gives an integrable comparison. Each expanded edge spans some small ratio and yields at least one factor $\delta^n$ after integration, so absolute summation costs at most $\sum(n+1)\delta^n$ per edge. On any fixed vertical strip outside disks of radius $1/4$ about the candidate integers, the denominator reciprocals are uniformly bounded. Ratios not in $J$ between the moving and fixed radii are bounded below by $\delta$. These estimates justify termwise integration first in the initial half-plane and give normal convergence off the candidate poles. Within each disk the same argument works after clearing the corresponding denominators. Angular cancellations hold before radial integration. This proves the asserted orders and boundedness on a closed strip after pole removal.
+
+\subsection{Which terms survive at order seven?}
+At $s=-3$ an interior resonant cut has $w=1,N_q=1$, and an extreme resonant cut has $w=0,N_q=3$. To attain order seven, cuts 2 through 6 must all resonate, together with exactly one cut from each end pair. We give the extra argument that rules out cuts 0 and 8.
+
+For a two-element first set with $w=1$ the vertices are adjacent and each has one neighbor in $\{1,2\}$, with these neighbors distinct. Indeed three induced edges are required and neither 1 nor 2 has adjacent internal neighbors. For a six-element first set with $w=1$, its two complementary vertices are adjacent with one incident to 0 and the other to 3. To see this, deleting the two vertices and terminal 3 from the block without 0 removes seven edges. Counting the degrees in the full block gives ten, less the number of edges from the two vertices to 0, less their mutual edge and their edges to 3. Each vertex has at most one neighbor among 0 and 3, and neither pair of neighbors of these terminals is adjacent.
+
+Suppose cuts 0 and 2 both resonate. Across the two intervening vertices at most one positive-radius angular edge enters from the moving vertex. If the edge between the two vertices has degree $d$, orthogonality at the vertex with no incoming edge forces $d$ to be at most the sum of the outgoing degrees there. Orthogonality at the other vertex bounds its incoming degree by $d$ plus its own outgoing degrees. This argument also holds when the connecting kernel was unexpanded: expand it at fixed distinct radii, where the series is uniformly absolutely convergent. Adding the degrees of edges that skip both vertices yields $N_0\le N_2$, contradicting $3>1$. The complementary pair gives $N_8\le N_6$ by reversal. Therefore precisely cuts 1 through 7 must resonate.
+
+Across each of these seven cuts exactly one edge carries degree one, all others degree zero. Each intervening singleton vertex is either skipped or has one incoming and one outgoing degree-one edge, since integration of a single linear harmonic is zero. The first group consists of the moving vertex and the first internal vertex. Its unique outward unit either starts at the moving vertex or continues from it through the first internal vertex. In the first case any kernel joining the pair contributes only its constant term, and in the second only degree one survives, by orthogonality at the internal vertex. The same description holds at the last group with terminal 3. These are all possibilities. Thus one obtains an increasing simple path from $i$ to 3. Integration over its internal vertices gives $2^{-p}$ for $p$ visited internal vertices, since $\int (2u\cdot x)(2x\cdot v)d\sigma(x)=(2u\cdot v)/2$, and the final squared multiplier has mean one.
+
+For clarity, the residual finite sum can be reproduced as follows. Enumerate the $8!$ internal orders and retain the 32 with $w=1$ on all seven strict nonempty prefixes. Enumerate all simple paths from $i$ to 3 with internal vertices in the block interior (61 paths for each $i$), keeping those increasing in the chosen order. Insert the moving vertex immediately before or after the first vertex, and 3 immediately after or before the last, in that order of choices. Initialize the exponent list to four on internal vertices, $-3$ at $i$ and zero at 3. Subtract two at the larger end of every undeleted edge, with the origin always smallest. For each path edge add one at the smaller and subtract one at the larger. For a cut below the unit radius take the prefix sum, and above it the negative suffix sum. The seven middle values vanish. Denote the two remaining nonzero values by $e_1,e_9$. Add $2^{-p}/(e_1e_9)$. Indeed the seven small-ratio residues each equal one and ensure the cutoff on $\rho$. The other end ratios range over $(0,1)$ after recombining their two subintervals by continuation of the monomial integrals, even when one exponent is negative at the pole. There is no integration of a divergent monomial at that value.
+
+The four placement sums, in lexicographic order, give
+\[
+\begin{array}{c|rrrr|r}
+ i&00&01&10&11&\text{sum}\\\hline
+1&755/128&-1481/384&-1441/384&2803/1152&13/18\\
+2&1727/256&-3437/768&-3373/768&6679/2304&7/9 .
+\end{array}
+\]
+Thus $\lim_{s\to-3}(s+3)^7 M(s)=-1/18$. This is the coefficient attributed above to Long's project.
+
+\subsection{A uniform left boundary}
+We use two estimates to avoid paying a worst-case factor for every edge. First, deleting angular kernels (replacing them by one) cannot increase the positive angular integral at fixed distinct radii. For one chosen edge fix its endpoints $u,v$. Expand every other kernel as $(1+t^2)^{-1}\sum_{\ell\ge0}(2t/(1+t^2))^\ell(x\cdot y)^\ell$. In a finite truncation, integrating all other directions produces a polynomial in $u\cdot v$ with nonnegative coefficients. Indeed odd moments vanish and each even spherical moment is a positive multiple of the sum over index pairings, by separating a standard Gaussian into radius and direction. Contractions give closed loops of weight four and paths yielding $1$ or $u\cdot v$. Powers of $x$ have nonnegative $U_n$ coefficients by $2xU_n=U_{n+1}+U_{n-1}$ with $U_{-1}=0$. Orthonormality shows that inserting the chosen kernel adds nonnegative summands. Pass to the limit by absolute convergence at the fixed radii and repeat.
+
+Second, let $j=|J|>0$ and contract consecutive groups between these cuts. Independently rotate each group by a Haar rotation. The factors internal to the groups are unchanged. For a forest of crossing edges the mean of the squared product of its $U_n$ factors is one by integrating a leaf group at each step. Thus two disjoint forests cost at most one in mean absolute product by Cauchy--Schwarz. The sixteen edges with two positive radii split into the forests
+\[
+\begin{array}{ll}
+ \{16,19\}\text{ or }\{28,2B\},&37,\ 49,\ 4A,\ 59,\ 5B,\ 67,\\
+ &3A,\ 4B,\ 5A,\ 68,\ 6B,\ 78,\ 79,\ 8A .
+\end{array}
+\]
+The choice in the first row corresponds to $i$. The graph is connected and both rows are acyclic, as checked by merging the endpoints of each edge successively. Each of the $9-j$ vertex identifications lowers each rank by at most one. We can therefore keep at least $\max(j,2j-2)$ crossing edges in two forests, using a single spanning tree when stronger. Sum degrees for these edges using $\sum\delta^n$ and the others using $\sum(n+1)\delta^n$. The cost is at most $10^{\min(32-j,34-2j)}$.
+
+On $\Re s=-26$ the surviving denominators have modulus at least one by odd parity. Relative to $I_i$ with the crossing kernels deleted, each middle ratio costs at most $\delta^{-29}$ and each small ratio an additional $3+2w\le19$ from its integrated denominator. The factor $\delta^{N_q}$ for small ratios has already been counted in the angular sum. The deletion estimate permits comparison with $I_i$ on the same sector. For empty $J$ compare directly. Summing disjoint sectors using the original positive measure and allowing for the multiplier and the two terms yields
+\[
+ |M(-26+it)|\le2^{30}(10/9)^{261}
+       \max_{1\le j\le9}19^j 10^{\min(32-j,34-2j)}<2^{178}.
+\]
+The maximum is at $j=2$.
+
+\subsection{Clearing the poles and interpolating}
+Let $L=26+\sigma_0=897/32$, $u=\pi/(2L)$, $z(s)=\exp(i\pi(s+26)/L)$, $m_1=2$ and $m_j=7$ at the other positive odd $j<26$. The function
+\[
+ G(s)=M(s)\prod_{j=1,3,\ldots,25}
+ \left(\frac{z(s)-z(-j)}{z(s)-\overline{z(-j)}}\right)^{m_j}
+\]
+is bounded and holomorphic inside the strip and continuous on its closure. The factors have modulus one on the boundary and modulus at most one inside, since the exponential maps to the upper half-plane. The derivative of the factor at $-3$ and the other factors evaluated there give
+\[
+ |G(-3)|=\frac1{18}\left(\frac{u}{\sin((6+2\sigma_0)u)}\right)^7
+ \prod_{j\ne3}\left(\frac{\sin(|j-3|u)}
+ {\sin((3+2\sigma_0+j)u)}\right)^{m_j}>2^{-94}.
+\]
+For the last strict inequality use $3.1415<\pi<3.1416$ from the eight-term alternating arctangent bounds in Machin's identity. At argument $xu$ use $v=3.1415x/(2L)$. Bound sine below by its degree-seven Taylor polynomial at $v$ minus $10^{-4}$ and above by its degree-nine polynomial plus $10^{-4}$. The alternating remainder has the indicated sign since the omitted terms decrease, and the extra error follows by Lipschitz continuity. All lower factors are positive. The accompanying rational checks implement these comparisons without floating point.
+
+At $-3$ the three-lines weights are $161/897$ and $736/897$. Consequently
+\[
+ 2^{-94\cdot897}<2^{178\cdot161-6\cdot736}\Delta^{368},
+ \qquad 94\cdot897+178\cdot161-6\cdot736=295\cdot368 .
+\]
+This proves the stated numerical separation within the derivation. The quantitative estimate uses the specified graph only. No implication in the reverse direction between periods and Hepp bounds is asserted.
+
+\begingroup\sloppy
+\section{Why endpoint maximization gives a majorant}
+At a retained state let $d$ count unused edges in the closure of the prefix. The closure has the same rank, hence $d\le f(r)-j$. For every true successor of rank $s$ at a nonfinal step, $j+1\le2s-1$ by the proper-set rank bound, including the case $s=18$ since then $j+1\le35$. Thus no denominator vanishes. Missing states may be assigned zero because no edge of the actual prefix leads to one. The continuation sum is bounded by $dV_j(r)+(36-j-d)V_j(r+1)$. Its slope has fixed sign or is zero over this interval, so the endpoint recursion majorizes every continuation by induction from $(36,18)$. The integer at $(0,0)$ is a bound on the sum, with no claim that both maximizing endpoint choices are realizable by graphs.
+\par\endgroup
+
+\begingroup\sloppy
+\section{Application}
+Subtraction from $2^{73}=9444732965739290427392$ leaves $1465581528578098639892>0$. This checks the final integer comparison. In grouping sectors by a last edge of a prefix, each ordering has exactly one predecessor, so no extra factorial is to be inserted in a recurrence already summing over choices of that edge.
+\par\endgroup
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://hexagonmath.org/2612.01992v1}{Christopher D. Long, eighteen-loop pair} \quad {\small\color{muted}\textnormal{Hexagon 2612.01992v1}}
+\item \href{https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex}{Long, pinned source and normalization} \quad {\small\color{muted}\nolinkurl{github.com} / \nolinkurl{hepp-bound.tex}}
+\item \href{https://hexagonmath.org/2612.01974v1}{Related study of periods} \quad {\small\color{muted}\textnormal{Hexagon 2612.01974v1}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{A combinatorial majorant for a positive integral}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-165}{PC-IDP-01-165}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

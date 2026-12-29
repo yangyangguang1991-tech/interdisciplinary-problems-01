@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-440 / Cut constraints versus dual distances"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Three- and four-terminal fans give 272916 capacity and demand comparisons, allowing both directed and undirected edges. For each fan, enumerate the capacity vectors and boundary heights. Check every cut in the primal network and compute every directed shortest distance between the corresponding outer sectors in the dual. Compare the two feasibility indicators before adding the weights. The four cases refer to directed and undirected fans with three or four spokes."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-440"

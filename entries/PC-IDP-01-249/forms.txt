@@ -1,0 +1,4 @@
+Vertices 5 labeled 5 representatives 2
+Vertices 7 labeled 432 representatives 14
+Vertices 9 labeled 110700 representatives 112
+Graph file SHA-256 1e014afa067b84081611157c8690afe178d830c7e69a114ed654d6091396e2e7

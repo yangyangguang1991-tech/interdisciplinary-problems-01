@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-127 / Comparing correlation lengths"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the isotropic nearest-neighbor zero-field Ising model on $\\mathbb Z^d$, $d\\ge2$, each fixed mass quantile radius is comparable to both the second-moment and axial exponential lengths as $\\beta$ increases to $\\beta_c$ from below. Prediction from a plane gives a doubling bound on layer sums. Reflection gives the reverse exponential comparison. The constants may depend on the quantile and the dimension."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-127"

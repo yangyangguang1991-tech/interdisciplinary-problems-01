@@ -1,0 +1,235 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Tail comparisons for sums and monotone systems}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}TAIL COMPARISONS FOR INTEGER SUMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}PC-IDP-01-466}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research article \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-466 / Probability theory}{Tail comparisons for sums and monotone systems}
+\textbf{Yang-Guang Yang}\quad\href{https://orcid.org/0000-0001-9236-7544}{ORCID 0000-0001-9236-7544}
+
+\paragraph{Abstract.}
+For an integer-valued random variable, match its upper tail at each threshold to the corresponding binomial tail with a prescribed number of trials. We consider laws for which the resulting success probabilities decrease weakly with the threshold. Independent sums inherit this property with the trial counts added. Every increasing Boolean rule applied to independent inputs at each threshold inherits the largest trial count. This includes minima and all other order statistics. Both conclusions extend to comparisons with Poisson laws. The proof minimizes a two-tail discrepancy and reduces a possible extremizer to two binomial laws clipped above and below. A second variation excludes multiple interior parameter levels, and one-sided derivatives exclude the relevant truncations. For the Boolean rule, concavity of a derivative ratio yields an inequality on every subinterval of the unit interval. The input masses need not be log-concave.
+
+\section{Tail matching}
+
+For an integer $n\ge1$ put $A_{n,j}(p)=\Pr(\mathrm{Bin}(n,p)<j)$ for integers $j$, with $A_{n,j}=0$ for $j\le0$ and $A_{n,j}=1$ for $j>n$. Write $F_X(j)=\Pr(X<j)$. For a variable supported on $\{0,\ldots,n\}$, solve
+\[
+             A_{n,j}(\alpha_j)=F_X(j),\quad 1\le j\le n .
+\]
+Each solution exists and is unique in $[0,1]$. Differentiating the finite sum gives
+\[
+ A_{n,j}'(p)=-n\binom{n-1}{j-1}p^{j-1}(1-p)^{n-j}.
+\]
+Say that $X$ satisfies the $n$-trial comparison when the $\alpha_j$ are nonincreasing. Define $U_{n,j}$ by $U_{n,j}(A_{n,j}(p))=A_{n,j+1}(p)$. These maps are continuous and nondecreasing and the test becomes
+\[
+ F_X(j+1)\ge U_{n,j}(F_X(j)),\qquad
+ U'_{n,j}(A_{n,j}(p))=\frac{n-j}{j}\frac{p}{1-p}
+\]
+at interior $p$. The final test at $j=n$ is automatic by support.
+
+For nonnegative integer variables of arbitrary support the Poisson analog uses $B_j(t)=e^{-t}\sum_{i=0}^{j-1}t^i/i!$ and $\lambda_j=B_j^{-1}(F_X(j))$, allowing infinity at a zero left tail. The condition $\lambda_{j+1}\le\lambda_j$ occurs in Gladkov's question about disjoint paths [1]. We prove a closure property. We do not assume that an arbitrary graph admits a series-parallel description.
+
+\paragraph{Relation to earlier convolution results.}
+Liggett's convolution theorem [2], also stated in Yu [3, Theorem 2], concerns ultra-log-concave sequences. If an interval-supported mass divided by $\binom nj$ is log-concave on its support, its ratio to any interior binomial mass is log-concave. When the left tail below $k$ agrees with that binomial and is strictly between zero and one, the set where the ratio is at least one meets both sides of $k$. Being an interval it contains $k$. Thus the mass at $k$ is at least the matched binomial mass, as required. For example, the law of $\max(1,\mathrm{Bin}(3,1/8))$ has ordered parameters $1,1/8,1/8$ and masses $490,21,1$ in units of $1/512$ at $1,2,3$. Since $21^2<490$, it fails even ordinary mass log-concavity. The conclusion here concerns the matched tails. No priority claim relative to other concentration orders is intended.
+
+\section{Two preliminary lemmas}
+
+\paragraph{Adding a single independent Bernoulli trial.}
+If $X$ has the $n$-trial property, then $X+E$ has the $(n+1)$-trial property for an independent Bernoulli variable of parameter $b$. For $k\le n$ match the left tail below $k$ of $X+E$ with that of $H+E$, $H\sim\mathrm{Bin}(n,p)$. Such a $p$ exists by continuity and the extreme choices $H=0,n$. Write
+\[
+ \Delta_j=\Pr(X<j)-\Pr(H<j).
+\]
+If $\Delta_j\ge0$ then $\Delta_{j+1}\ge0$ for $1\le j\le n$ by the comparison and monotonicity of $U_{n,j}$. Matching says $(1-b)\Delta_k+b\Delta_{k-1}=0$. For $0<b<1$ this forces $\Delta_k\ge0$, since $\Delta_0=0$. Hence the difference at the next threshold is nonnegative too.
+
+Now compare $H+E$ with $J\sim\mathrm{Bin}(n+1,p')$ matched below $k$. For interior parameters the mass ratio at $j$ is
+\[
+ \left(\frac p{p'}\right)^j\left(\frac{1-p}{1-p'}\right)^{n+1-j}
+ \left(\frac{n+1-j}{n+1}\frac{1-b}{1-p}
+             +\frac{j}{n+1}\frac b p\right).
+\]
+It is log-concave, so its superlevel set at one is an interval. Equal total mass on each side of $k$ gives a point of that interval on each side, hence it contains $k$. Thus the left tail at $k+1$ of $H+E$ is at least that of $J$. This last comparison extends to all parameters by continuity. The preceding matching argument needs no interior assumption on $p$. Take limits in $b$ and use the support bound for $k=n+1$. In particular every sum of $n$ independent Bernoulli variables has this property. Taking $b=0$ also shows that a trial budget can be increased arbitrarily.
+
+\paragraph{Minimum of independent routes.}
+The minimum of two independent variables with the $n$-trial property also has it. Fix $k<n$ and put $T_j(p)=1-A_{n,j}(p)$, $g(T_k(p))=T_{k+1}(p)$. The claim reduces to $g(xy)\ge g(x)g(y)$. The derivative of $-\log g(e^{-t})$ in $t$ at $e^{-t}=T_k(p)$ is
+\[
+ \frac{n-k}{k}\,\frac p{1-p}\,\frac{T_k(p)}{T_{k+1}(p)} .
+\]
+Up to a positive constant this is the reciprocal of the conditional mean of $(n-I)/(I+1)$ given $I\ge k$ for $I\sim\mathrm{Bin}(n,p)$. This follows by shifting the binomial sum by one. The conditional law increases stochastically with $p$ by its increasing mass ratio, so the derivative decreases with $t$. The function is concave and vanishes at zero. Applying concavity at $s,t$ on $[0,s+t]$ gives subadditivity, exactly the desired comparison. Endpoints follow by limits. At $k=n$ the assertion follows from support. For differing budgets enlarge the smaller one by adding sure failures. This gives the larger budget for the minimum.
+
+\section{Closure at every index without a mass assumption}
+
+\paragraph{Theorem.}
+Suppose independent $X,Y$ satisfy the $n$- and $m$-trial comparisons, respectively. Then $X+Y$ satisfies the $(n+m)$-trial comparison. In addition, if independent nonnegative integer variables satisfy the Poisson comparisons at every index, so do their sum and their minimum. No shape condition on their mass functions is imposed.
+
+The second conclusion will follow by approximation from the finite theorem and the preceding minimum lemma. The proof of addition uses the single independent Bernoulli lemma above.
+
+\paragraph{Optimization over profiles.}
+Write $p_{d,j}(a)=\binom dj a^j(1-a)^{d-j}$ with zero outside $0\le j\le d$. Write $F_X(i)=\Pr(X<i)$. An admissible law for $X$ is specified exactly by
+\[
+ F_X(i)=A_{n,i}(\alpha_i),\qquad
+ 1\ge\alpha_1\ge\cdots\ge\alpha_n\ge0 .
+\]
+Indeed $A_{n,i}$ decreases in its argument and increases in $i$, so these are ordered distribution values. The trial comparisons are precisely the indicated inequalities on the inverse parameters. Use a second such vector for $Y$. Fix $1\le k<N=n+m$, put $S=X+Y$ and minimize
+\[
+ D=F_S(k+1)-U_{N,k}(F_S(k))
+\]
+over these two compact sets. The case $k=N$ is automatic. Assume the minimum is negative. Then $0<F_S(k)<1$ and $F_S(k+1)<1$. At a minimizer put $r=U_{N,k}'(F_S(k))>0$, finite because the matched parameter is interior. Let $y_j=\Pr(Y=j)$, with zero outside the support. By convolution, the coefficient of the first variation of $F_X(i)$ in $D$ is
+\[
+         G_i=y_{k+1-i}-r y_{k-i}\qquad(1\le i\le n).
+\]
+In particular, at every strict drop $\alpha_i>\alpha_{i+1}$ we have $G_i\ge0$ and $G_{i+1}\le0$. One can increase $F_X(i)$ or decrease $F_X(i+1)$ alone by a sufficiently small amount, even when the corresponding parameter is one or zero. The inequalities follow by one-sided differentiation in the probabilities. Use the analogous conditions for $Y$.
+
+\paragraph{Reduction to a single interior level.}
+Among the minimizers choose one with the least total number of distinct levels strictly between zero and one, counted separately in the two profiles. For a maximal constant block $I=[s,t]$ of the first profile at such a level $a$, let $w_i=n p_{n-1,i-1}(a)=-A_{n,i}'(a)$. Varying the whole block in either direction, and increasing the parameters on any initial segment of the block, respectively give
+\[
+ \sum_{i=s}^t w_iG_i=0,\qquad
+ \sum_{i=s}^j w_iG_i\le0\quad(s\le j<t).
+\]
+The block derivative of $F_S(k)$ is $-c_I=-\sum_{i\in I}w_i y_{k-i}$. If $c_I=0$, all $G_i$ in this block are nonnegative and hence zero. Changing the block up to its neighbor or an endpoint leaves both tails fixed and removes a level, a contradiction.
+
+If two such blocks $I,J$ occur in that order, vary their parameters along a straight line with nonzero velocities $v_I=c_J$, $v_J=-c_I$. This annihilates the first derivative of $F_S(k)$. Thus the second derivative of $D$ on this line is
+\[
+ -\sum_{H=I,J}v_H^2
+       \sum_{i\in H}\left(\frac{i-1}{a_H}-\frac{n-i}{1-a_H}\right)w_iG_i ,
+\]
+where the weights are evaluated at the respective block levels $a_H$. The expression in parentheses is the logarithmic derivative of $w_i$. Each inner sum is nonnegative by summation by parts. In fact it is $-1/(a_H(1-a_H))$ times the sum of the proper weighted prefix sums. At a minimum both inner sums must vanish. Every proper prefix sum vanishes and hence every $G_i$ in both blocks is zero.
+
+This equality permits a finite move. Increase the first level towards its preceding level (or one) and decrease the second towards its following level (or zero). This separates them even if they are adjacent. The block contributions to $F_S(k)$ are continuous strictly decreasing functions of their respective parameters, since $c_H>0$ throughout the interiors. Match the smaller of the two available absolute changes by the opposite change in the other block. This keeps $F_S(k)$ fixed until at least one block merges or reaches an endpoint. Because $G_i=0$ on both blocks, the change in $F_S(k+1)$ is exactly $r$ times that in $F_S(k)$, hence zero. This contradicts minimality of the number of levels. The argument also applies to $Y$.
+
+A profile with no interior level represents a deterministic count. Adding it is covered by the single-trial lemma, using the requisite number of sure successes and sure failures. We may consequently write the minimizing laws as
+\[
+ X=\min(A,\max(a,H)),\qquad Y=\min(B,\max(b,J)),
+\]
+where $H,J$ are independent binomials with parameters $(n,\alpha),(m,\beta)$ and $0<\alpha,\beta<1$. Here $0\le a<A\le n$ and $0\le b<B\le m$ are integers. The strict tail conditions imply $a+b\le k-1$ and $A+B\ge k+1$.
+
+\paragraph{Excluding active upper truncations.}
+Suppose $A<n$ and $A+b\le k$. Put $j=k-A$, so $b\le j\le B-1$. At the drop from $\alpha$ to zero the conditions are
+\[
+           y_{j+1}\ge r y_j,\qquad y_j\le r y_{j-1}.
+\]
+The second inequality rules out $j=b$. Thus $A+b\le k-1$, and removing the floor $b$ of $Y$ changes neither tail. All affected pairs have sum strictly below $k$. This new pair is also a minimizer, so the same two conditions hold with its new masses. If $j\le B-2$ or $B=m$, these three masses are ordinary binomial probabilities. The two conditions contradict the strict decrease of their successive ratios. Therefore $B<m$ and $j=B-1$, or $A+B=k+1$.
+
+Now $B+a\le k$. The symmetric cap condition excludes $B+a=k$ and we may remove the floor $a$ of $X$ too. In particular $A,B\ge2$. Put $s=\Pr(H\ge A)$ and $t=\Pr(J\ge B)$. Directly
+\[
+ 1-F_S(k+1)=st,\qquad
+ 1-F_S(k)=st+p_{n,A-1}(\alpha)t+s p_{m,B-1}(\beta).
+\]
+Stationarity in $\alpha$ gives
+\[
+ \frac1r=\frac{A-1}{n-A+1}\frac{1-\alpha}{\alpha}+
+         \frac{p_{m,B-1}(\beta)}{t}.
+\]
+Here $s'=n p_{n-1,A-1}(\alpha)$ and $s'+p'_{n,A-1}(\alpha)=n p_{n-1,A-2}(\alpha)$. At the cap of $Y$, however, the second one-sided condition gives $p_{n,A-1}(\alpha)\le r p_{n,A-2}(\alpha)$, so
+\[
+ \frac1r\le\frac{A-1}{n-A+2}\frac{1-\alpha}{\alpha}.
+\]
+This contradiction excludes such an active cap. Interchanging the inputs excludes the other one. Any remaining cap below its trial budget can be removed, since every affected sum is already at least $k+1$.
+
+\paragraph{Excluding active floors.}
+The laws now have only floors $a,b$. Remove any floor $a>0$ with $a+m<k$, and any floor $b>0$ with $b+n<k$. These changes preserve both tails. If $a>0$ survives, put $j=k-a$. The drop at $a$ implies
+\[
+ y_{j+1}\ge r y_j,\qquad y_j\le r y_{j-1},\qquad b+1\le j\le m.
+\]
+Hence $j<m$. Except when $j=b+1$ and $b>0$, the three masses are ordinary binomial probabilities, which again contradicts decreasing ratios. In this last case $k=a+b+1$. Put $x_i=\Pr(X=i)$. Then
+\[
+ F_S(k)=x_a A_{m,b+1}(\beta),\qquad
+ F_S(k+1)=x_a A_{m,b+2}(\beta)+x_{a+1} A_{m,b+1}(\beta).
+\]
+Stationarity in $\beta$ and the first drop inequality now give incompatible bounds
+\[
+ r=\frac{m-b-1}{b+1}\frac{\beta}{1-\beta}+\frac{x_{a+1}}{x_a},
+ \qquad
+ r\le\frac{y_{b+2}}{y_{b+1}}=\frac{m-b-1}{b+2}\frac{\beta}{1-\beta}.
+\]
+Thus $a=0$, and by symmetry $b=0$. The remaining sum of two ordinary binomials is a sum of independent Bernoulli variables, already covered by the single-trial lemma. This contradicts negativity and proves the finite theorem.
+
+\paragraph{Passage to the Poisson law.}
+For a fixed $k$ take the first $k+1$ inferred means $\lambda_i$ of one input, allowing infinity when $F_X(i)=0$. For each integer $d>k+1$ prescribe the finite profile $\alpha_i=\min(1,\lambda_i/d)$ through $k+1$, and zero subsequently. This ordered profile gives a valid $d$-trial law. The corresponding first $k+1$ left tails converge to the desired values by the binomial limit, also at the endpoints. Repeat independently for $Y$. The sum satisfies the $2d$-trial comparison and the minimum the $d$-trial comparison by the preceding minimum lemma. Their left tails through $k+1$ converge by finite convolution and multiplication of survival probabilities, respectively. Both comparisons pass to the limit. Indeed if the first left tail converges to $B_k(\lambda)$ strictly between zero and one, bracket the matched parameter times its budget by $\lambda\pm\epsilon$ using the binomial limit and strict monotonicity. The same brackets at $k+1$ give the result as $\epsilon$ decreases. A first left tail of zero or one needs only the trivial bounds.
+
+
+\section{Thresholds defined by increasing Boolean functions}
+
+Let $X_1,\ldots,X_l$ be independent nonnegative integer variables. Let $\phi$ be an increasing Boolean function on $l$ bits, with values zero and one at the bottom and top of the cube. Define $W$ by
+\[
+ \{W\ge j\}=\{\phi(\mathbf 1_{\{X_1\ge j\}},\ldots,\mathbf 1_{\{X_l\ge j\}})=1\},\qquad j\ge1 .
+\]
+These events decrease and $W\le\max_i X_i$. This is the usual construction of a system lifetime from a structure function [4]. It allows the same component to occur in several minimal winning sets.
+
+\paragraph{Theorem.}
+If the inputs satisfy their binomial comparisons, $W$ satisfies the comparison with the largest input trial count. If all satisfy their Poisson comparisons, so does $W$. At a nonfinal index where every input survival probability is interior, the output comparison is strict unless $\phi$ is a coordinate projection.
+
+\paragraph{The scalar inequality.}
+For a common trial count $n$ (increase smaller budgets first) fix $1\le k<n$ and use the preceding map $g(T_k(p))=T_{k+1}(p)$. For the Poisson version use $T_j(p)=1-B_j(p)$, $0<p<\infty$, at any $k\ge1$. Write $x=T_k(p)$ and put $J(x)=g'(x)/g''(x)$. Differentiation gives
+\[
+\begin{array}{c|ccc}
+ &g'(x)&J(x)&J'(x)\\ \hline
+ \text{binomial}&\dfrac{n-k}{k}\dfrac{p}{1-p}&p(1-p)T_k'(p)&k-(n+1)p\\[4pt]
+ \text{Poisson}&p/k&pT_k'(p)&k-p .
+\end{array}
+\]
+Indeed $T_k'$ is a constant times $p^{k-1}(1-p)^{n-k}$ or $p^{k-1}e^{-p}$, respectively. Thus $J$ is strictly concave, positive in the interior and continuous with zero endpoint values. For $0\le a<b\le1$, $d=b-a$, we claim
+\[
+                 g(a+dx)\ge g(a)+(g(b)-g(a))g(x).
+\]
+When $d<1$ the point $a/(1-d)$ belongs to $[0,1]$, so $J(a+dx)\ge dJ(x)$ by concavity. Hence
+\[
+ \frac{d}{dx}\log\frac{d\,g'(a+dx)}{g'(x)}
+    =\frac d{J(a+dx)}-\frac1{J(x)}\le0 .
+\]
+The ratio of the integrals of the two positive densities $d\,g'(a+dx)$ and $g'(x)$ on $[0,x]$ is at least their ratio on $[0,1]$, by averaging the decreasing density ratio against $g'$. This is the claim. Both densities have finite integrals by continuity of $g$ at the endpoints and integration on interior intervals. For $0<d<1$ the derivative is strictly negative except possibly at one point, so the claim is strict for interior $x$. For $d=0$ or $1$ equality is immediate.
+
+\paragraph{Induction on the bits.}
+Let $Q_\phi(x_1,\ldots,x_l)$ be the probability of output one for independent bits of probabilities $x_i$. Then
+\[
+ Q_\phi(g(x_1),\ldots,g(x_l))\le g(Q_\phi(x_1,\ldots,x_l)).
+\]
+The assertion includes the constant rules since $g(0)=0$, $g(1)=1$. For a chosen bit with probability $x$, condition on zero or one and call the two restricted probabilities on the other bits $a\le b$. Induction bounds the left side by $(1-g(x))g(a)+g(x)g(b)$. The scalar inequality bounds this by $g(a+(b-a)x)$, as required. For interior probabilities choose a bit on which the rule depends. Then $b>a$ by full support. If $b-a=1$, the two restricted rules are identically zero and one, giving a projection. Otherwise the scalar inequality is strict.
+
+Apply the result with $x_i=\Pr(X_i\ge k)$. The next survival probabilities are at most $g(x_i)$ and $Q_\phi$ is nondecreasing in every argument. This proves the theorem. The same weak conclusion holds if the increasing rules used at successive thresholds decrease pointwise, since using the smaller rule at the next threshold can only lower its probability.
+
+\paragraph{Consequences and limit of the method.}
+Threshold voting gives every order statistic. Taking the rule for terminal connectivity gives the maximum, over paths, of the minimum edge capacity on that path. The paths can overlap. This bottleneck variable differs from the total flow through several paths. For example two parallel unit edges give bottleneck one and total flow two. One cannot apply the theorem to the list of cut capacities in a general network, since different cuts can use the same random edge.
+
+\section{Applications and finite checks}
+
+A maximum packing of edge-disjoint terminal paths adds under parallel composition when two networks meet exactly at the terminals. Each simple path belongs to one piece and compatible packings can be combined. In series it is the minimum when the pieces meet at just the joining vertex. Every path must traverse both pieces, and two packings of the smaller size can be paired arbitrarily. Disjoint edge sets make the counts independent under product percolation. A single edge count is Bernoulli, with all inferred Poisson means from the second one onward equal to zero. Induction therefore gives the Poisson comparison at all thresholds of these networks. Any other eligible two-terminal laws may be substituted independently. The additive trial count is sharp in general since two binomials of positive success probabilities attain the sum of their upper endpoints with positive probability.
+
+An accompanying integer-arithmetic check uses all weakly decreasing profiles of lengths one through four with entries in $\{0,1/4,1/2,3/4,1\}$. The number is $\sum_{j=1}^4\binom{j+4}4=125$. For every unordered pair, including equal profiles, compute the output mass by convolution or by summing the product law over the level sets of the minimum. To certify a nontrivial bound at index $k$ with budget $d$, exhibit a dyadic $t$ with
+\[
+ A_{d,k}(t)\ge F(k),\qquad A_{d,k+1}(t)\le F(k+1).
+\]
+Monotonicity of $U_{d,k}$ then proves the bound. Compare integers after multiplying by common denominators. The program stops with an error if it cannot exhibit the witness within its search limit. All 7,875 pairs passed, giving 23,982 nontrivial sum tests and 7,486 nontrivial minimum tests. The finite test is supplementary to the variational proof.
+
+A second program lists all subsets of the four-dimensional Boolean cube that contain the top element, omit the bottom and are closed upward under single-bit increases. This tests all 166 nonconstant increasing rules. For each of the four labelled inputs choose a three-trial profile from
+\[
+ \tfrac14(4,2,1),\quad\tfrac14(3,3,3),\quad\tfrac14(2,2,1),\quad
+ \tfrac14(4,4,0),\quad\tfrac14(1,1,1).
+\]
+For each threshold, sum the independent bit probabilities over the winning states with denominator $64^4$. Difference the resulting survival probabilities and use the same dyadic certificate. The $166\cdot5^4=103750$ cases gave 143942 nontrivial comparisons. This checks the weak inequality only.
+
+\Needspace{14\baselineskip}
+\section*{References}
+\begin{enumerate}
+\item N. Gladkov, \emph{Percolation Inequalities and Decision Trees}, \href{https://arxiv.org/pdf/2408.08457v2\#page=19}{arXiv:2408.08457v2}, Conjecture 10.2.
+\item T. M. Liggett, \emph{Ultra Logconcave Sequences and Negative Dependence}, Journal of Combinatorial Theory, Series A 79 (1997), 315--325. \href{https://doi.org/10.1006/jcta.1997.2790}{DOI 10.1006/jcta.1997.2790}.
+\item Y. Yu, \emph{Relative log-concavity and a pair of triangle inequalities}, \href{https://arxiv.org/abs/1010.2043}{arXiv:1010.2043}, Theorem 2.
+\item A. Dukhovny and J.-L. Marichal, \emph{Reliability analysis of semicoherent systems through their lattice polynomial descriptions}, \href{https://arxiv.org/pdf/0809.1332\#page=5}{arXiv:0809.1332}, Theorem 2.
+\end{enumerate}
+\textbf{Data and attribution.} Both exact checks, their outputs and the editable manuscript accompany \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018/code/trial-closure}{entry 466 in the first edition of Interdisciplinary Problems, Volume I}. This research manuscript was prepared with AI assistance in derivation, writing and testing. Original text and data are licensed under CC BY 4.0 and original software under the MIT License.
+\end{document}

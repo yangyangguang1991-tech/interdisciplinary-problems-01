@@ -1,0 +1,6 @@
+Prime characteristics 299 in the improved class 77
+Plane examples 23 49 minimum at the central size 253
+Plane examples 31 49 minimum at the central size 465
+Plane examples 47 49 minimum at the central size 1081
+Total plane examples 147
+All checks passed.

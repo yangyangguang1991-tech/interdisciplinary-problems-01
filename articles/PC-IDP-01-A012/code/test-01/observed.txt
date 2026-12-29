@@ -1,0 +1,5 @@
+square obstruction -2 0
+inversion and individual star evaluations 1650
+rational gluing tests 90
+direct checks with zero or one internal vertex 400 35964
+PASS requested independent checks

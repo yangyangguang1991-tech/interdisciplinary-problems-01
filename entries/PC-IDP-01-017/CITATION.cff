@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-017 / The second exceptional layer"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $R\\ge6$ and $H=2^R$ the strict inequality $F(2R-2,h)\\gt C(h)$ on $H/2\\lt h\\le H$ holds exactly at $3H/4-3$ and throughout $[3H/4,H]$. The boundary injection handles one oversized odd weight. Two missing collision targets allow an arbitrary binary string of tail increments. Peeling leaves one-hole orbits at two possible cuts. The orbit of three produces the isolated excess."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-017"

@@ -1,0 +1,6 @@
+terminal 1 orders 32 paths 61 survive 8
+endpoints 755/128 -1481/384 -1441/384 2803/1152 total 13/18
+terminal 2 orders 32 paths 61 survive 8
+endpoints 1727/256 -3437/768 -3373/768 6679/2304 total 7/9
+strip: lower > 2^-102, left < 2^300, gap > 2^-350 if analytic inputs hold
+PASS finite checks only

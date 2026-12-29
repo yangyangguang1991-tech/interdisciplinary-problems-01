@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-057 / Typical structure for even shifts"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For fixed $s\\ge1$ and odd $p\\ge1$, with $M=2^k+p$, the fraction of nonstandard terminal sets counted by their original preimages is $O_t(k^A/M)$ for some $A$. Projecting the gaps to the odd group bounds the number of free directions. A grid argument determines the lifts up to signs and polynomially many choices. In the maximal case a power-of-two character on the core detects an additional relation or forces a standard terminal set."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-057"

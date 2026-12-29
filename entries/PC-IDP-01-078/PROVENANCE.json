@@ -1,0 +1,40 @@
+{
+  "record": "PC-IDP-01-078 / Half-density in even groups",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-078",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Lin and Li",
+      "identifier": "arXiv:2607.27199v1",
+      "url": "https://arxiv.org/html/2607.27199v1"
+    },
+    {
+      "name": "Penman and Wells",
+      "identifier": "math.colgate.edu / n57.pdf",
+      "url": "https://math.colgate.edu/~integers/n57/n57.pdf"
+    },
+    {
+      "name": "Penman and Wells, existence",
+      "identifier": "DOI:10.4064/aa165-4-6",
+      "url": "https://doi.org/10.4064/aa165-4-6"
+    },
+    {
+      "name": "Zhao, Section 5",
+      "identifier": "arXiv:0911.2288",
+      "url": "https://arxiv.org/abs/0911.2288"
+    },
+    {
+      "name": "Matolcsi and Vinuesa",
+      "identifier": "arXiv:0907.1379",
+      "url": "https://arxiv.org/abs/0907.1379"
+    },
+    {
+      "name": "Constant 1a, maintained problem page",
+      "identifier": "teorth.github.io / 1a.html",
+      "url": "https://teorth.github.io/optimizationproblems/constants/1a.html"
+    }
+  ]
+}

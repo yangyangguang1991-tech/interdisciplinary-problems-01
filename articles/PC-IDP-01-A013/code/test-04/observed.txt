@@ -1,0 +1,7 @@
+polynomial hash ef302492de12b1035f8e18d7a7b76687d21e608010617121b2d72126eacc6928
+number of terms 11417
+replayed 64 rows 4664 pairs
+fixed weights: negative
+connected limit -279539537923701559514402771631621408000
+numerator 112040668 direct determinant sign -1
+numerator 112040671 direct determinant sign 1

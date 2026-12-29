@@ -1,0 +1,68 @@
+{
+  "id": "PC-IDP-01-422",
+  "title": "Association conditional on failed reachability",
+  "type": "Construction check",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Literature",
+  "status": "Construction reviewed",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "Conditional positive association of reachable vertices is the input from van den Berg, Häggström and Kahn, Theorem 3.2 and Remark (i). A supersource with deterministic arcs turns a source set into a single vertex. Arcs of probability one follow by a limit after clearing conditional denominators. Reversal of the entire digraph gives the target version. This result concerns the reachable set under a particular conditioning event.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Gladkov, Theorem 9.1",
+      "identifier": "arXiv:2408.08457v2#page=18",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=18"
+    },
+    {
+      "name": "van den Berg, Haggstrom and Kahn",
+      "identifier": "arXiv:math/0408176#page=16",
+      "url": "https://arxiv.org/pdf/math/0408176#page=16"
+    },
+    {
+      "name": "Discrete midpoint convexity",
+      "identifier": "arXiv:1708.04579",
+      "url": "https://arxiv.org/abs/1708.04579"
+    },
+    {
+      "name": "Discrete integral comparison",
+      "identifier": "arXiv:1905.04038",
+      "url": "https://arxiv.org/abs/1905.04038"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F017"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

@@ -1,0 +1,10 @@
+Consistent slot and sign patterns before pair tests: 924
+Column 0 keys 813 midpoint choices 2173
+Column 1 keys 804 midpoint choices 2146
+After row constraints: 4255
+After signed means: 370
+Nonconstant systems counted with multiplicity: 24
+Distinct normalized candidates: 18
+Class -3 2
+Class 3 6
+Class column residue 10

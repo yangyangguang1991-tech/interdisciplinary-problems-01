@@ -1,0 +1,5 @@
+edge pairs 1048576 coefficients 59049 q (7167, 7168)
+has opposing pairs 4271
+identically zero 50449
+positive 8600
+PASS complement and rational coefficient checks

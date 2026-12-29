@@ -1,0 +1,404 @@
+{
+  "id": "PC-IDP-01-A002",
+  "title": "Modular subset sums and omitted residues",
+  "type": "Research manuscript",
+  "subjects": [
+    "Additive number theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "summary": "How many subsets can a list of residues distinguish and how large must its largest representative be? The character argument and the inverse counting problem require different hypotheses.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu, Conjecture 1.1 and Section 7",
+      "identifier": "arXiv:2308.03748#page=9",
+      "url": "https://arxiv.org/pdf/2308.03748#page=9"
+    },
+    {
+      "name": "Journal version",
+      "identifier": "DOI:10.4064/aa231107-13-9",
+      "url": "https://doi.org/10.4064/aa231107-13-9"
+    },
+    {
+      "name": "Glaudo and Kravitz, reconstruction",
+      "identifier": "arXiv:2305.11062",
+      "url": "https://arxiv.org/abs/2305.11062"
+    },
+    {
+      "name": "Schaeffer, Entire Functions, Theorem 3",
+      "identifier": "msp.org / pjm-v6-n2-p14-s.pdf",
+      "url": "https://msp.org/pjm/1956/6-2/pjm-v6-n2-p14-s.pdf"
+    },
+    {
+      "name": "Jamar Johnson, composite shift",
+      "identifier": "Zenodo 24753024",
+      "url": "https://zenodo.org/records/24753024"
+    },
+    {
+      "name": "Jamar Johnson, classification",
+      "identifier": "Zenodo 24755355",
+      "url": "https://zenodo.org/records/24755355"
+    },
+    {
+      "name": "Jamar Johnson, counting",
+      "identifier": "Zenodo 24755584",
+      "url": "https://zenodo.org/records/24755584"
+    },
+    {
+      "name": "Jamar Johnson, thresholds",
+      "identifier": "Zenodo 24757927",
+      "url": "https://zenodo.org/records/24757927"
+    },
+    {
+      "name": "Jamar Johnson, shift four",
+      "identifier": "Zenodo 24756450",
+      "url": "https://zenodo.org/records/24756450"
+    },
+    {
+      "name": "Jamar Johnson, shift five",
+      "identifier": "Zenodo 24753738",
+      "url": "https://zenodo.org/records/24753738"
+    },
+    {
+      "name": "Jamar Johnson, shift six",
+      "identifier": "Zenodo 24756183",
+      "url": "https://zenodo.org/records/24756183"
+    },
+    {
+      "name": "Jamar Johnson, shift seven",
+      "identifier": "Zenodo 24754114",
+      "url": "https://zenodo.org/records/24754114"
+    },
+    {
+      "name": "Jamar Johnson, even shifts",
+      "identifier": "Zenodo 24755784",
+      "url": "https://zenodo.org/records/24755784"
+    },
+    {
+      "name": "Jamar Johnson, shift ten",
+      "identifier": "Zenodo 25127093",
+      "url": "https://zenodo.org/records/25127093"
+    },
+    {
+      "name": "Jamar Johnson, even-group chains",
+      "identifier": "Zenodo 24760785",
+      "url": "https://zenodo.org/records/24760785"
+    },
+    {
+      "name": "David W. Boyd, Kronecker's theorem and Lehmer's problem for polynomials in several variables",
+      "identifier": "DOI 10.1016/0022-314X(81)90033-0",
+      "url": "https://doi.org/10.1016/0022-314X(81)90033-0"
+    },
+    {
+      "name": "H. B. Mann, On linear relations between roots of unity",
+      "identifier": "Mathematika 12, 107--117",
+      "url": "https://doi.org/10.1112/S0025579300005210"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O002"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F002"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-024",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-024",
+      "note": "For $n\\ge3$, positive weights with distinct subset sums modulo $N=2^n+4$ satisfy $\\max_i a_i\\ge N/3$. The holes on the odd quotient force a unit doubling orbit for $n\\gt 4$. A cyclic estimate on this orbit proves the claim for $n\\ge10$. Rational cosine bounds cover $7\\le n\\le9$, and direct subset extension covers $3\\le n\\le6$. The shift-four classification is due to Johnson."
+    },
+    {
+      "entry_id": "PC-IDP-01-025",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-025",
+      "note": "Multiplicities on the odd factor restrict the positions of omitted classes. Sum representation counts over each fiber. The deficit in a fiber is its size less that sum. Discarding these multiplicities can turn an exclusion into a spurious solution. With four holes, centering and the reconstruction theorem force an entire folded orbit of units once its size exceeds two."
+    },
+    {
+      "entry_id": "PC-IDP-01-026",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-026",
+      "note": "Classify folded solutions at shift four up to sign changes and multiplication by one common unit. Doubling on the odd factor generates cycles. Lifts must pass a second test on the full modulus since distinct quotient classes need not account for all subset pairs."
+    },
+    {
+      "entry_id": "PC-IDP-01-027",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-027",
+      "note": "For $k=n-2\\ge4$, $M=2^k+1$, the proposed count is $\\varphi(M)(3\\cdot8^k+4^k+4k2^k)/k$. Compare the half-modulus and one-odd-weight terms separately. A self-negative weight has only one sign."
+    },
+    {
+      "entry_id": "PC-IDP-01-028",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-028",
+      "note": "At fixed shift $2^sp$, $p$ odd, the lift family contributes at least $2^{\\binom{s}{2}+(s+1)k}\\varphi(2^k+p)/(2h)$ eventually, with $k=n-s$, $h=k$ for $p=1$ and $h=1$ otherwise. Combine free binary lifts with the signed unit orbit of the ordinary powers. For $p=1$ the orbit is periodic under doubling."
+    },
+    {
+      "entry_id": "PC-IDP-01-029",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-029",
+      "note": "Separate solutions containing a half-modulus weight and solutions with a single odd weight at shift eight. Removing the former gives disjoint antipodal pairs. In the latter branch divide the even weights by two and separate the sums by parity. The branches may overlap. With an odd total and three or more odd weights, the equal first moments of the two parity classes produce a list of three projected weights and a full unit orbit for $n\\gt 6$."
+    },
+    {
+      "entry_id": "PC-IDP-01-030",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-030",
+      "note": "A counterexample with all $a_i\\lt N/3$ must satisfy $\\prod_i2\\lvert\\cos(\\pi r a_i/N)\\rvert\\le t$ for every nontrivial character. The complete group sums to zero at that character. The holes contribute at most their number by the triangle inequality."
+    },
+    {
+      "entry_id": "PC-IDP-01-031",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-031",
+      "note": "For $5\\le t\\le7$, $n\\ge3289$ and $N=2^n+t$, distinct subset sums modulo $N$ of positive weights imply $\\max_i a_i\\ge N/3$. The first two moments restrict eight forced coordinates. The fourth and thirteenth frequencies contradict the respective remaining alternatives."
+    },
+    {
+      "entry_id": "PC-IDP-01-032",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-032",
+      "note": "For $N=2^n+8$ and $n\\ge3290$, distinct subset sums modulo $N$ of positive weights imply $\\max_i a_i\\ge N/3$. For an even total, two fixed holes sharpen the moment bound. For an odd total use either division by two or reconstruction on the odd quotient. This does not classify all lifts."
+    },
+    {
+      "entry_id": "PC-IDP-01-033",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-033",
+      "note": "A common sufficient dimension for $\\max_i a_i\\ge (2^n+t)/3$ under injectivity of subset sums of positive weights modulo $2^n+t$, $5\\le t\\le8$, is $3290$. The chord estimate forces eight disjoint dyadic choices already at $3289$. Division by two can use one further dimension. All trigonometric comparisons have rational enclosures. No minimality is asserted."
+    },
+    {
+      "entry_id": "PC-IDP-01-034",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-034",
+      "note": "The odd modulus admits reconstruction through doubling. At shift eight the projection must retain the labels of the lifts. For odd order, doubling is a permutation. On an even cycle the kernel has size two and the inverse step loses a bit. For an odd total with at least three odd weights and $n\\gt 6$, a nonzero folded residual difference is supported on orders $3,5,7,9$. For even total, signed power sums give restrictions in the odd quotient ring."
+    },
+    {
+      "entry_id": "PC-IDP-01-035",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-035",
+      "note": "For each fixed $t\\ge0$, eventually every admissible set has $\\max A\\gt N/3$. Injectivity gives discrepancy exactly $t$. Apply the uniform estimate below with $C=0$."
+    },
+    {
+      "entry_id": "PC-IDP-01-036",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-036",
+      "note": "When the total absolute error from one representation per class is bounded, $n(\\max A/N-1/3)\\to+\\infty$. The key is that an infinite product with positive parameters winds without bound on an imaginary ray. Integer samples of bounded complexity force the opposite behavior."
+    },
+    {
+      "entry_id": "PC-IDP-01-037",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-037",
+      "note": "Cancellation in products with mixed signs invalidates the monotone argument estimate. Conjugate factors at $iy$ have opposite arguments. A two-frequency identity needs explicit telescoping, not just this cancellation."
+    },
+    {
+      "entry_id": "PC-IDP-01-038",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-038",
+      "note": "For fixed integer $t$, $N=2^n+t$, there are $n$ distinct positive weights with $\\max A/N\\le 1/4+O((\\log n)^2/n)$ and at least $2^n(1-O(n^{-4}))$ occupied residues. An odd cycle of blocks yields a complementary pair of boxes. After rounding the block generators, a short binary segment fills disjoint intervals of almost the prescribed total size. A vanishing loss fraction allows unbounded absolute discrepancy."
+    },
+    {
+      "entry_id": "PC-IDP-01-039",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-039",
+      "note": "At shift nine one obtains at least $\\lfloor(n-1)/2\\rfloor 2^{n-1}\\varphi(2^n+9)$ solutions in the block construction. Johnson has prior work on the composite obstruction. Vary the split of two factors of three. Counting requires separation of the unit orbits up to reversal. Counting ordered splits as independent would overstate this bound."
+    },
+    {
+      "entry_id": "PC-IDP-01-040",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-040",
+      "note": "The stable shift-five classification gives order $2^n\\varphi(2^n+5)$. The three-class formula implies the order immediately. A logarithmic mean argument must control small values of the polynomial before passing to a limit."
+    },
+    {
+      "entry_id": "PC-IDP-01-041",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-041",
+      "note": "For $1\\le\\Delta\\le 2^n$ and $N\\gt 1$, $\\max A/N\\ge\\arccos(\\Delta^{1/n}/2)/\\pi$. If the maximum is below half the modulus, bound every first-character cosine below by the cosine at the maximum. Otherwise the inequality is immediate."
+    },
+    {
+      "entry_id": "PC-IDP-01-042",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-042",
+      "note": "The eventual count is $3\\cdot 2^{n-1}\\varphi(2^n+5)$ under the odd-shift classification. The finite template test gives three normal forms. Completeness up to units is the substantive external classification step."
+    },
+    {
+      "entry_id": "PC-IDP-01-043",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-043",
+      "note": "The symmetric five-term sum on the two-dimensional torus has exactly twenty ordered torsion zeros. Its primitive one-variable restrictions have all roots on the unit circle precisely for the slope pairs $(1,2)$, $(1,3)$ and $(3,4)$. The counts of ordered points are eight of order five, four of order six and eight of order twelve. A primitive circle preserves order. The derivative test and divisibility by the fifth cyclotomic polynomial restrict the largest slope to at most four."
+    },
+    {
+      "entry_id": "PC-IDP-01-044",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-044",
+      "note": "For cyclic modular two-box relations with $D\\gt Q$, the maximum normalized distance $\\alpha$ is strictly greater than $1/4$. For $m$ binary positions and $Q/D\\le m^{-c_0}$ with fixed $c_0\\gt 0$, the excess is at least of order $(\\log m)^2/m$. Track the distance along each doubling block. A product deficit between consecutive wraps costs a minimum number of binary positions, even for unequal block lengths. This applies to the auxiliary boxes before rounding."
+    },
+    {
+      "entry_id": "PC-IDP-01-045",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-045",
+      "note": "The eventual count is $7\\cdot2^{n-1}\\varphi(2^n+7)$ under the odd-shift classification. Use the finite normal-form test with $p=7$. The count concerns unordered residue sets before quotienting by units and signs."
+    },
+    {
+      "entry_id": "PC-IDP-01-046",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-046",
+      "note": "Exactly nine primitive symmetric seven-term masks have every root on the unit circle. Of these, seven occur as centered sets of missing residues of distinct subset sums modulo $2^n+7$ for every sufficiently large $n$. The isolated torsion points and the rational lines give a degree bound of 372. Exact division identifies the nine masks. Reconstruction excludes $(4,5,6)$ and $(6,9,10)$, and binary perturbations realize the other seven."
+    },
+    {
+      "entry_id": "PC-IDP-01-047",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-047",
+      "note": "At $n=5$, $t=7$, there are eight orbits under signs and units. Enumerate five-element subsets of $1,\\ldots,19$, reject subset collisions, then minimize the sorted folded tuple over all units. This is a finite check."
+    },
+    {
+      "entry_id": "PC-IDP-01-048",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-048",
+      "note": "For fixed odd prime $p$ the classification uses a short odd perturbation followed by consecutive powers of two. The finite test below verifies a proposed template for every sufficiently large dimension. For exhaustiveness compare Johnson's odd-shift theorem."
+    },
+    {
+      "entry_id": "PC-IDP-01-049",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-049",
+      "note": "At $p=3,5,7,11,13$ the target numbers of classes are $1,3,7,25,43$. Extend a word by an odd digit and form the disjoint union of its sums and their translate. Check the cyclic inequality at each final length."
+    },
+    {
+      "entry_id": "PC-IDP-01-050",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-050",
+      "note": "For fixed positive odd $p$, the count $C_p(k)$ is $O_p((2^k+p)^2)$ exactly when $p=1$ or $p$ is prime. For prime $p$ the projected mask has only one direction. There is a single growing segment of prescribed length. For composite $p$ the two possible initial positions after folding bound the number of repetitions of each dilated two-block list. The argument needs no exact odd counting polynomial."
+    },
+    {
+      "entry_id": "PC-IDP-01-051",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-051",
+      "note": "For fixed even $t\\ge12$ there are proposed examples with three odd weights and no half-modulus. These properties distinguish the examples from the two elementary families. Johnson's construction has priority for the general obstruction."
+    },
+    {
+      "entry_id": "PC-IDP-01-052",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-052",
+      "note": "At shift $2p$ two odd weights without the half-modulus give a pair of solutions at shift $p$ sharing the other weights after division. If the odd weights are $u,v$, the extra quotient weights are $(u+v)/2$ and $(u-v)/2$. Apply parity to the two layers of subset sums and track the sign ambiguity on lifting."
+    },
+    {
+      "entry_id": "PC-IDP-01-053",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-053",
+      "note": "A computable bound for the next independent relation gives a terminating rank search. The prime-shift cutoff uses the effective prescribed-run theorem of Johnson instead. A rank drop is finite. A complete algorithm also needs explicit bounds for the length of every relation inspected before the drop."
+    },
+    {
+      "entry_id": "PC-IDP-01-054",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-054",
+      "note": "For $t=2^sp$ with $p$ odd and positive, the bound $C_t(n)=O_t(N^{2+s})$ holds exactly for $p=1$ or $p$ prime. The odd upper bound uses the projection to a single direction for prime shift. The elementary terminal sets give the principal contribution at even shift. A character with signs on the core enforces a relation whenever the free positions could otherwise contribute one more power of $M$."
+    },
+    {
+      "entry_id": "PC-IDP-01-055",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-055",
+      "note": "For $M=2^k+p$, the two elementary branches together contribute $(2^k+M-1)C_p(k)$. There are $2^k$ lifts after inserting the half-modulus and $M$ possible odd weights in the other branch. Exactly one choice in the second branch is the half-modulus."
+    },
+    {
+      "entry_id": "PC-IDP-01-056",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-056",
+      "note": "For $k=n-1$, $M=2^k+3$, Johnson's shift-six analysis covers the formula $(2^k+M-1)2^{k-1}\\varphi(M)+2^n\\varphi(M)$ in its stable range. The second summand counts the exceptional branch. Retain the original dimension restriction when citing the formula."
+    },
+    {
+      "entry_id": "PC-IDP-01-057",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-057",
+      "note": "For fixed $s\\ge1$ and odd $p\\ge1$, with $M=2^k+p$, the fraction of nonstandard terminal sets counted by their original preimages is $O_t(k^A/M)$ for some $A$. Projecting the gaps to the odd group bounds the number of free directions. A grid argument determines the lifts up to signs and polynomially many choices. In the maximal case a power-of-two character on the core detects an additional relation or forces a standard terminal set."
+    },
+    {
+      "entry_id": "PC-IDP-01-058",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-058",
+      "note": "For odd $p\\ge1$, $M=2^k+p$ and $(2^sp)^{12}(\\log_2 k)^{16}\\le k$, the count after $s\\ge1$ lifts is asymptotic to $(s+1)2^{\\binom{s}{2}}M^s C_p(k)$. The relative error is $2^{-k+O(p\\log k)}$ uniformly as $k$ grows. Interpolation forces a run with zero binary labels. A subgroup count controls the residuals in the exact recurrence. No unrestricted growth in the shift is asserted."
+    },
+    {
+      "entry_id": "PC-IDP-01-059",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-059",
+      "note": "Separate the prime templates, composite obstruction, effective thresholds and fixed small shifts when assigning priority. Johnson's odd-shift and fixed-shift papers cover overlapping conclusions. No independent discovery claim follows from using a different argument."
+    },
+    {
+      "entry_id": "PC-IDP-01-060",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-060",
+      "note": "For $p$ odd the proposed exceptional correction to the elementary count is $2^k\\varphi(M)Q_p(k)$. Retain each quotient weight and a binary label. The two parity classes must both inject. A count of quotient supports alone misses exceptional lifts."
+    },
+    {
+      "entry_id": "PC-IDP-01-061",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-061",
+      "note": "For $p\\gt 1$ the proposed degree of $Q_p$ is $\\Omega(p)-1$, where prime factors are counted with repetition. Free spacings between prescribed chain ends give polynomial terms. To prove equality one must exclude cancellations and account for stabilizers of the labeled chains."
+    },
+    {
+      "entry_id": "PC-IDP-01-062",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-062",
+      "note": "Project to $M=2^k+1$ and assign one label modulo eight to each projected weight. The Chinese remainder theorem gives a bijection when $M$ is odd. For each residue sum retain the set of labels and reject repeated labels. The moment restrictions on the projected multiset precede the separate problem of choosing labels."
+    },
+    {
+      "entry_id": "PC-IDP-01-063",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-063",
+      "note": "At $t=2^s$ for a fixed positive integer $s$ the exceptional orbits are generated eventually by finitely many tables independent of $k$. The label test decides any fixed table. Uniformity of the bound on the number of nonstandard positions remains essential to completeness."
+    },
+    {
+      "entry_id": "PC-IDP-01-064",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-064",
+      "note": "The proposed stable classification has nine exceptional orbits and signed contribution $112\\cdot2^k\\varphi(M)$ for $M=2^k+1$. Orbit sizes depend on stabilizers. The normalized count of labeled objects is not simply the number of orbits."
+    },
+    {
+      "entry_id": "PC-IDP-01-065",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-065",
+      "note": "Two additional small-dimensional orbits are reported outside the stable list. To certify a new orbit minimize over the full unit group after folding signs. Comparison with a single chosen representative is insufficient."
+    },
+    {
+      "entry_id": "PC-IDP-01-066",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-066",
+      "note": "When $s\\ge2$ and $p\\gt 1$ the proposed residual count divided by $2^{k+s-1}\\varphi(M)$ is eventually a rational polynomial in $k$. The exact recurrence isolates this residual. Polynomiality requires a finite decomposition of feasible spacing vectors with no periodic dependence on $k$."
+    },
+    {
+      "entry_id": "PC-IDP-01-067",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-067",
+      "note": "The proposed degree at $s\\ge2$, $p\\gt 1$ is $\\Omega(p)$. The leading term should separate the binary labels from the odd prime factors. A dimension count yields at most an upper bound until maximal cells have been exhibited."
+    },
+    {
+      "entry_id": "PC-IDP-01-068",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-068",
+      "note": "The shift-twelve lift templates give a pointwise lower bound by counting a fixed family of orbits. Each accepted template must extend to arbitrarily long binary strings and remain inequivalent to the others. Sample counts alone do not control the constant term."
+    },
+    {
+      "entry_id": "PC-IDP-01-069",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-069",
+      "note": "A state consisting of translated layers in the quotient generates marked lifts without repetition when the mark and a canonical order are fixed. Process one weight at a time and union each layer with its translate. Keep the multiplicity or reject overlaps before merging states."
+    },
+    {
+      "entry_id": "PC-IDP-01-070",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-070",
+      "note": "An eventual bound of two on the exceptional stabilizer order would reduce orbit counting to fixed points of involutions and the identity in the effective group. Burnside's formula uses the entire effective unit group. Omitting higher-order elements is valid only after the bound has been proved."
+    },
+    {
+      "entry_id": "PC-IDP-01-071",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-071",
+      "note": "For $k=n-2$, $L=2^k$, the proposed stable number of exceptional orbits is $2k+27$ and the total count is $(3L^2+15L+114+4k)L\\varphi(L+3)$. The exceptional orbit formula and the total use different weights. Test the elementary terms separately before substituting the stabilizer counts."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

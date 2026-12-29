@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-009 / Exceptions one dimension below the dyadic bound"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "With $R=\\lceil\\log_2 h\\rceil\\ge6$ and $H=2^R$, the exceptions at $2R-1$ are $H$ and, when $R$ is even, $H-3$. The one-hole classification of Cambie, Gao, Kim and Liu reduces the final case to an orbit of signed powers. The total permits only the orbits of one and three. The latter is a unit orbit exactly for even $R$. The explicit extra lists cannot be obtained from any stable cut."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-009"

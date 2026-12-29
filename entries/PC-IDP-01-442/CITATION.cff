@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-442 / A binomial comparison with an edge budget"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "On a reachable network with $m\\ge1$ independent zero-one edges, use $m+k-1$ common-parameter trials to match $\\Pr(D\\lt k)$. The resulting probability below $k+1$ is a lower bound for $\\Pr(D\\lt k+1)$. This preliminary bound keeps $r+k-1$ trials at a node with $r$ unread edges. A second induction treating internal nodes and terminal misses separately sharpens the count to $m$ throughout $1\\le k\\le m$."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-442"

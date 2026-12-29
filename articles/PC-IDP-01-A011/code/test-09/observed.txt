@@ -1,0 +1,10 @@
+negative test 8192 (310, 228, 28, 28, 24, 4) defect 26 upper -2
+marking audit k, size, orbits, tests 4 3 126 31916
+marking audit k, size, orbits, tests 4 4 382 79162
+marking audit k, size, orbits, tests 5 3 340 9918506
+marking audit k, size, orbits, tests 5 4 1711 31709567
+all inside 5 orbits, labeled, tests 2234 181067 2716005
+all inside 6 orbits, labeled, tests 242836 149053015 6707385675
+graph identities and exact strictness 380
+sharp range path tests 28
+PASS finite cross-checks and count totals

@@ -1,0 +1,88 @@
+{
+  "id": "PC-IDP-01-092",
+  "title": "Fixed measurement directions",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Quantum information"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "Within the proposed family for $q=3^n$, $n\\ge3$, four predetermined directions suffice if and only if the quadruple is nonharmonic. Three are insufficient. Two normalized forms agreeing in four directions have difference and sum vanishing on two directions each. Equal discriminants force a harmonic quadruple. An explicit pair realizes every such quadruple after a coordinate change.",
+  "sources": [
+    {
+      "name": "Wootters and Fields",
+      "identifier": "DOI:10.1016/0003-4916%2889%2990322-9",
+      "url": "https://doi.org/10.1016/0003-4916%2889%2990322-9"
+    },
+    {
+      "name": "Amburg, Sharma, Sussman and Wootters",
+      "identifier": "arXiv:1407.4074",
+      "url": "https://arxiv.org/abs/1407.4074"
+    },
+    {
+      "name": "Howard",
+      "identifier": "arXiv:1501.05319#page=2",
+      "url": "https://arxiv.org/pdf/1501.05319#page=2"
+    },
+    {
+      "name": "Fiorentino and Weigert",
+      "identifier": "arXiv:2209.09817#page=2",
+      "url": "https://arxiv.org/pdf/2209.09817#page=2"
+    },
+    {
+      "name": "Katz, Theorem 8.1, proof by Evans",
+      "identifier": "web.math.princeton.edu / page=25",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=25"
+    },
+    {
+      "name": "Katz, Theorem 10.2",
+      "identifier": "web.math.princeton.edu / page=36",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=36"
+    },
+    {
+      "name": "Wu, Yu and Molmer",
+      "identifier": "arXiv:0811.2298",
+      "url": "https://arxiv.org/abs/0811.2298"
+    },
+    {
+      "name": "Dongwei Li on prime dimensions",
+      "identifier": "arXiv:2609.16030",
+      "url": "https://arxiv.org/abs/2609.16030"
+    },
+    {
+      "name": "Dias da Silva and Hamidoune, restricted sums",
+      "url": "https://doi.org/10.1112/blms/26.2.140",
+      "identifier": "Bull. London Math. Soc. 26"
+    },
+    {
+      "name": "Open Quantum Problems, dimension-five comparison",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-07-literature-update.md",
+      "identifier": "Bruneton project review"
+    },
+    {
+      "name": "Average coherence for random pure states",
+      "url": "https://arxiv.org/pdf/1509.08939#page=3",
+      "identifier": "arXiv:1509.08939"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O004"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F004"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

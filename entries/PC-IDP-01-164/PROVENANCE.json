@@ -1,0 +1,25 @@
+{
+  "record": "PC-IDP-01-164 / Poles at negative odd integers",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-164",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    }
+  ]
+}

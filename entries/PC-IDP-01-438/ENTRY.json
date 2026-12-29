@@ -1,0 +1,68 @@
+{
+  "id": "PC-IDP-01-438",
+  "title": "Why the boundary order matters",
+  "type": "Counterexample or obstruction",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Counterexample proposed"
+  ],
+  "summary": "The multi-terminal lattice inequality fails for an arbitrary prescribed order of the terminals. In the order $0,1,2,3$ use only unit edges $02,13$. Heights $1100$ and $0110$ give feasible demands. Their meet and join violate conservation on the pair $02$. A zero-capacity connecting edge makes the graph connected without changing feasibility. The two-terminal question survives this test.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Gladkov, Theorem 9.1",
+      "identifier": "arXiv:2408.08457v2#page=18",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=18"
+    },
+    {
+      "name": "van den Berg, Haggstrom and Kahn",
+      "identifier": "arXiv:math/0408176#page=16",
+      "url": "https://arxiv.org/pdf/math/0408176#page=16"
+    },
+    {
+      "name": "Discrete midpoint convexity",
+      "identifier": "arXiv:1708.04579",
+      "url": "https://arxiv.org/abs/1708.04579"
+    },
+    {
+      "name": "Discrete integral comparison",
+      "identifier": "arXiv:1905.04038",
+      "url": "https://arxiv.org/abs/1905.04038"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F017"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

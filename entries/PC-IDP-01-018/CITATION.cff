@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-018 / The additive growth exponent"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For additive cores the proposed form is $C_{\\rm add}(h)=b(h)h^{\\lambda+o(1)}$, with comparison roots approximately $0.43226$ and $0.47733$. Writing a core as $2D'\\cup(w+2D')$ shows it is additive exactly when $D'$ is additive and $w\\in D'$. The odd plus odd case forces this extra membership. The two decimal values are bounds from integral comparisons, not measurements of $\\lambda$ itself."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-018"

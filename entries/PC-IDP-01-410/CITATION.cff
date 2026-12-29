@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-410 / A ratio for probes on opposite sides"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Across a two-separation put $K=1-(1-q)v_Lu_R$ for interface probabilities. The proposed crossing probability and the ratio $D/P$ each compose by product divided by $K$. The ratio requires positive crossing probability. Essential operations must be inherited by the corresponding local test."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-410"

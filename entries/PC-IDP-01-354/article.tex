@@ -1,0 +1,56 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Exponential concentration for truncated sizes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-354 / Probability theory}{Exponential concentration for truncated sizes}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
+
+\textbf{Assessment.} Proposed proof / Partially Resolved / Proof Proposed
+
+\textbf{Statement.} Changing one edge alters the vertex count in components of a fixed size $k$ by at most $2k$.
+
+\textbf{Argument and limits.} For independent edge revelation the conditional variance is at most $4k^2p_e(1-p_e)$ per edge. The sum is linear in the number of vertices at bounded mean degree.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\begingroup\sloppy
+\section{Changing one edge and exposing the graph}
+
+Write $N_k$ for the number of vertices in components of size $k$. Adding an edge inside a component does not change $N_k$. Merging sizes $r,s$ changes it by $(r+s){\bf1}_{r+s=k}-r{\bf1}_{r=k}-s{\bf1}_{s=k}$. A positive term excludes either negative term. Thus the absolute change is at most $2k$, with equality when two size-$k$ components merge. Deletion reverses these possibilities. A restriction to one vertex class obeys the same bound. For a statistic counting rooted types of order at most $K$, internal changes can affect up to $K$ vertices, and a merge can affect at most $2K$.
+
+Now expose independent Bernoulli edge variables of probabilities $p_e$ with $\sum_e p_e\le Cn$. Couple the remaining variables identically in the two branches of the current exposure. The Doob increment is $Y=(X_e-p_e)(g_1-g_0)$, where the conditional expectations in the two branches satisfy $|g_1-g_0|\le 2K$. The conditional variance is at most $4K^2p_e(1-p_e)$. For $|t|\le1/(2K)$, use $e^u\le1+u+2u^2$ on $[-1,1]$ and conditional centering to bound the conditional moment by $\exp(8t^2K^2p_e)$. Multiplication and exponential Markov give a two-sided deviation bound $2\exp((-t\epsilon+8t^2K^2C)n)$ at tolerance $\epsilon n$. Taking $t>0$ sufficiently small proves exponential concentration. This direct exposure argument assumes independent edges.
+\par\endgroup
+
+\medskip\noindent Related study \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A015}{PC-IDP-01-A015}.
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1007/BF01213683}{Bollobas, Grimmett and Janson} \quad {\small\color{muted}\nolinkurl{DOI:10.1007/BF01213683}}
+\item \href{https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf}{Complete-graph benchmark} \quad {\small\color{muted}\nolinkurl{www.statslab.cam.ac.uk} / \nolinkurl{USmeanf.pdf}}
+\item \href{https://arxiv.org/abs/2201.05485}{Large deviations for the mean-field law} \quad {\small\color{muted}\nolinkurl{arXiv:2201.05485}}
+\item \href{https://arxiv.org/abs/2612.19358}{Fixed-degree local convergence} \quad {\small\color{muted}\nolinkurl{arXiv:2612.19358}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Exponential concentration for truncated sizes}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-354}{PC-IDP-01-354}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

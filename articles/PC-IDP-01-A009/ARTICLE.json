@@ -1,0 +1,70 @@
+{
+  "id": "PC-IDP-01-A009",
+  "title": "Quantitative separation of Feynman periods",
+  "type": "Research manuscript",
+  "subjects": [
+    "Mathematical physics"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "summary": "What separation follows from the given angular integral and strip estimates? We separate an explicit exponent calculation from the underlying analytic continuation.",
+  "sources": [
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O009"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F009"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-163",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-163",
+      "note": "For the specified eighteen-loop pair the difference of normalized periods satisfies $P_+-P_-\\gt 2^{-350}$. The quantitative estimate follows from the sharper strip estimate proved here. The graph pair, equal Hepp bounds, square identity, seventh-order coefficient and qualitative separation are credited to the cited project of Christopher D. Long."
+    },
+    {
+      "entry_id": "PC-IDP-01-164",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-164",
+      "note": "Only negative odd poles occur in the continued Mellin transform in the indicated strip. The individual order bounds used in the strip product follow from the radial gaps. Angular orthogonality constrains successive pole labels. The two boundary restrictions and the interior transition rule are imposed simultaneously, before estimating the pole-removing product."
+    },
+    {
+      "entry_id": "PC-IDP-01-165",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-165",
+      "note": "The graph-rank recursion gives the bound $7979151437161191787500\\lt 2^{73}$ for the auxiliary majorant. The recurrence groups ordered sectors by initial edge set. Each denominator is obtained from the rank of that set. The calculation in the period appendix repeats the integer and rational checks."
+    },
+    {
+      "entry_id": "PC-IDP-01-166",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-166",
+      "note": "For the stated pair in the specified normalization, $P_+-P_-\\gt 2^{-295}$. The strip from $-26$ to $65/32$ gives weights $161/897$ and $736/897$ at $-3$. Raising to the power 897 and using the strict lower bound at this point yields the exponent 295. The rational computations check the finite steps of the argument."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

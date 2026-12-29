@@ -1,0 +1,3 @@
+Maximal classes 942 constant coordinate 251
+Sectors 22112 singleton subtractions 494 no pair debits 16534 verified pair debits 465911
+PASS: five independent coordinates.

@@ -1,0 +1,20 @@
+Five terms {(5, (1, 2)): 14, (6, (1, 3)): 5, (12, (3, 4)): 20}
+Seven terms off the lines {(7, (1, 2, 3)): 36, (10, (1, 3, 5)): 14, (12, (2, 3, 6)): 20, (20, (4, 5, 8)): 56, (30, (1, 11, 12)): 57, (30, (6, 7, 13)): 91}
+All, primitive, distinct modulo seven 1055240 882025 126399
+Coefficients verified (1, 2, 3) (7,)
+Coefficients verified (1, 2, 4) (6, 7)
+Coefficients verified (1, 3, 5) (7, 10)
+Coefficients verified (1, 4, 5) (7, 12)
+Coefficients verified (2, 3, 6) (6, 7, 12)
+Coefficients verified (3, 8, 9) (7, 12, 24)
+Coefficients verified (4, 5, 6) (7, 18)
+Coefficients verified (4, 5, 8) (6, 7, 20)
+Coefficients verified (6, 9, 10) (6, 7, 12, 30)
+Perturbation () gives (1, 2, 3)
+Perturbation (1,) gives (1, 3, 5)
+Perturbation (2,) gives (1, 2, 4)
+Perturbation (1, 1) gives (4, 5, 8)
+Perturbation (1, 2) gives (2, 3, 6)
+Perturbation (2, 2) gives (1, 4, 5)
+Perturbation (1, 1, 2) gives (3, 8, 9)
+Excluded by reconstruction [(4, 5, 6), (6, 9, 10)]

@@ -1,0 +1,4 @@
+Pairs of independent binomial capacities 2205
+Terminal gain comparisons 24255
+Six-vertex residual patterns 186624
+Patterns blocking every private trial 33

@@ -1,0 +1,66 @@
+{
+  "id": "PC-IDP-01-019",
+  "title": "Comparing two periodic profiles",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "The problem is to decide whether the normalized contributions of two fixed cores have a limiting ratio. The ratio has a limit exactly when the quotient of the gap polynomials is a rational multiplicative coboundary with regular nonzero endpoint values. The degree bound and the coefficient equations give a terminating decision procedure.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    },
+    {
+      "name": "Bell, Coons and Rowland, The Rational-Transcendental Dichotomy of Mahler Functions",
+      "identifier": "Journal of Integer Sequences 16, Article 13.2.10",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

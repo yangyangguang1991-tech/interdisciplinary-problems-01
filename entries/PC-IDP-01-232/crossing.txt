@@ -1,0 +1,10 @@
+triangle 0 L 3 2085136
+triangle 0 H 4 2085136
+aligned 0 L 3 2085136
+aligned 0 H 4 2085136
+aligned 1 L 3 2085136
+aligned 1 H 4 2085136
+reversed 0 L 3 2085136
+reversed 0 H 4 2085136
+reversed 1 L 3 2085136
+reversed 1 H 4 2085136

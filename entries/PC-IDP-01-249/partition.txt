@@ -1,0 +1,5 @@
+Vertices partitions minor_checks exponent_checks certificates
+2 3 4 5 2
+3 27 108 125 7
+4 729 5832 15625 135
+5 59049 787320 9765625 3123

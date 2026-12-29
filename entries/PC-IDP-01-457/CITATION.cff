@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-457 / Trial accounting in an adaptive exploration"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "In the preliminary comparison on a reachable graph, a node with a positive number $r$ of unread edges uses $r+k-1$ trials and remembers the largest conditional child value seen so far on its branch. Reachability persists after enlarging the source set. Truncate a fixed directed path at its last visit to that set. The remaining edges are unexamined. With no trials left to query the original distance is at most one."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-457"

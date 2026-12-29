@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-218 / One arbitrary side in each module"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For numerical nonnegative activities one side of each block may be arbitrary if the other passes the stronger three-terminal tests. The numerical proof uses the hitting and incident inequalities. Their permuted forms also give all four coefficient inequalities in the variables of the restricted sides under the conditions of the entry supplement."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-218"

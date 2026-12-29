@@ -1,0 +1,13 @@
+end 800 cumulative pairs 5050 unverified 0
+end 2700 cumulative pairs 10406 unverified 0
+end 8000 cumulative pairs 18032 unverified 0
+end 20000 cumulative pairs 26160 unverified 0
+end 44000 cumulative pairs 34806 unverified 0
+end 85000 cumulative pairs 41946 unverified 0
+end 155000 cumulative pairs 47406 unverified 0
+end 260000 cumulative pairs 53401 unverified 0
+end 350000 cumulative pairs 57056 unverified 0
+end 440000 cumulative pairs 60296 unverified 0
+end 555000 cumulative pairs 63617 unverified 0
+end 700000 cumulative pairs 65387 unverified 0
+PAIR CERTIFICATE PASSED

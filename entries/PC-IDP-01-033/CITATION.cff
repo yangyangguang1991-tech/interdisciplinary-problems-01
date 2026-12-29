@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-033 / An explicit dimension for four shifts"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A common sufficient dimension for $\\max_i a_i\\ge (2^n+t)/3$ under injectivity of subset sums of positive weights modulo $2^n+t$, $5\\le t\\le8$, is $3290$. The chord estimate forces eight disjoint dyadic choices already at $3289$. Division by two can use one further dimension. All trigonometric comparisons have rational enclosures. No minimality is asserted."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-033"

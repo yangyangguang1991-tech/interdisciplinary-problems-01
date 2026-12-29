@@ -1,0 +1,4 @@
+Independent bases 494 vertices 28
+Split tables 116 projected lists 23 41
+Keys 943 one term 623 two terms 320
+Complementary star colorings 64

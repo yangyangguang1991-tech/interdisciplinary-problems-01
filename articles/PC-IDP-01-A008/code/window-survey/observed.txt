@@ -1,0 +1,12 @@
+fiber partitions 5 20 7
+matching cycles and final mixed layouts 12 1815
+negative subproducts 7, final positive terms 18
+directions of 60 weights [(0, 1), (1, 1), (2, 1), (3, 2)]
+multiway labels and projections 1400 22400
+extension label tests 1053
+Ramanujan identities 607
+CRT frequency checks 5362
+Z17 checked, AP, squares 24310 136 34
+Z444 restricted sums 34 frequency rounding PASS
+survey v8 [(2, 240), (4, 240), (6, 180), (6, 252), (8, 240), (32, 240), (64, 240), (128, 240), (180, 216), (216, 252)]
+PASS finite comparisons only

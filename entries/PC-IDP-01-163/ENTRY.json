@@ -1,0 +1,47 @@
+{
+  "id": "PC-IDP-01-163",
+  "title": "An explicit separation for two periods",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Mathematical physics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For the specified eighteen-loop pair the difference of normalized periods satisfies $P_+-P_-\\gt 2^{-350}$. The quantitative estimate follows from the sharper strip estimate proved here. The graph pair, equal Hepp bounds, square identity, seventh-order coefficient and qualitative separation are credited to the cited project of Christopher D. Long.",
+  "sources": [
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O009"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F009"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

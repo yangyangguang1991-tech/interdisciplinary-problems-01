@@ -1,0 +1,50 @@
+{
+  "record": "PC-IDP-01-148 / Six heights in two projections",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-148",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Jamar Johnson, weighted blocks",
+      "identifier": "DOI:10.5281/zenodo.25138893",
+      "url": "https://doi.org/10.5281/zenodo.25138893"
+    },
+    {
+      "name": "Jamar Johnson, fixed source",
+      "identifier": "github.com / paper.tex",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/weighted-blocks/paper.tex"
+    },
+    {
+      "name": "Jamar Johnson, rectangle blocks",
+      "identifier": "DOI:10.5281/zenodo.25168371",
+      "url": "https://doi.org/10.5281/zenodo.25168371"
+    },
+    {
+      "name": "Jamar Johnson, parameter table",
+      "identifier": "github.com / results.json",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/prime-rectangle-blocks/edge/results.json"
+    },
+    {
+      "name": "Jamar Johnson, Fourier gap",
+      "identifier": "DOI:10.5281/zenodo.25173018",
+      "url": "https://doi.org/10.5281/zenodo.25173018"
+    },
+    {
+      "name": "Mann, roots of unity",
+      "identifier": "DOI:10.1112/S0025579300005210",
+      "url": "https://doi.org/10.1112/S0025579300005210"
+    },
+    {
+      "name": "Bjorn Poonen, decidability over local fields",
+      "url": "https://math.mit.edu/~poonen/papers/millennial.pdf#page=4",
+      "identifier": "Poonen, p. 4 and reference AK1"
+    },
+    {
+      "name": "Encyclopedia of Mathematics, fixed-prime decidability",
+      "url": "https://encyclopediaofmath.org/wiki/P-adically_closed_field",
+      "identifier": "P-adically closed field"
+    }
+  ]
+}

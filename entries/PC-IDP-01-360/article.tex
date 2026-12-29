@@ -1,0 +1,56 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Transferring concentration by exponential moments}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-360 / Probability theory}{Transferring concentration by exponential moments}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
+
+\textbf{Assessment.} Proposed proof / Partially Resolved / Proof Proposed
+
+\textbf{Statement.} Upper and lower exponential moments transfer fixed-tolerance concentration of finite component statistics when the tilted free energies agree to $o(n)$.
+
+\textbf{Argument and limits.} Apply exponential Markov bounds with both signs. The largest component can change by linear size after one edge and requires a different argument.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\begingroup\sloppy
+\section{Comparison of centered exponential moments}
+
+Let $Z_W(t)$ and $Z_B(t)$ be the partition sums of two finite weighted laws after multiplication of the original weight by $e^{tS}$. Assume $\log Z_W(t)-\log Z_B(t)=o(n)$ for every sufficiently small fixed positive and negative $t$ and for zero. Put $Y=S-ns$, with $|Y|\le nL$. For fixed $\epsilon>0$ suppose the reference probability $\Pr_B(|Y|>\epsilon n/2)$ is at most $\exp(-\delta n)$ for some $\delta>0$. Splitting the expectation gives $\mathbb E_B e^{\pm tY}\le e^{t\epsilon n/2}+e^{(tL-\delta)n}$ for $t>0$. Choose $t<\delta/(L+1)$ inside the allowed interval.
+
+Subtracting the untilted log partition sums and the common centering term yields a difference $o(n)$ of log moments at each of the two tilts. Markov's inequality thus gives $\Pr_W(|Y|>\epsilon n)\le4\exp(-t\epsilon n/2+o(n))$. The tolerance is fixed before the tilt, and the tilt before the size limit. A component statistic with bounded support in the size variable and bounded value per component obeys the required linear bound. The largest component requires a separate comparison.
+\par\endgroup
+
+\medskip\noindent Related study \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A015}{PC-IDP-01-A015}.
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1007/BF01213683}{Bollobas, Grimmett and Janson} \quad {\small\color{muted}\nolinkurl{DOI:10.1007/BF01213683}}
+\item \href{https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf}{Complete-graph benchmark} \quad {\small\color{muted}\nolinkurl{www.statslab.cam.ac.uk} / \nolinkurl{USmeanf.pdf}}
+\item \href{https://arxiv.org/abs/2201.05485}{Large deviations for the mean-field law} \quad {\small\color{muted}\nolinkurl{arXiv:2201.05485}}
+\item \href{https://arxiv.org/abs/2612.19358}{Fixed-degree local convergence} \quad {\small\color{muted}\nolinkurl{arXiv:2612.19358}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Transferring concentration by exponential moments}, \mbox{\href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-360}{PC-IDP-01-360}}, \mbox{version 1.0.0.} Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

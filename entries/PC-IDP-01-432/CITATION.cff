@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-432 / Feasibility of a planar boundary flow"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "With independent integer capacities having log-concave tails, the feasibility probability of demands $b_i=x_{i-1}-x_i$ in facial order satisfies the two comparisons in the height vector $x$. Close the demands to a circulation through a hub. Heights of the sectors between the spokes supply the coordinates of the boundary vector. After imposing edge bounds the circulation exists exactly when the prescribed heights extend on the dual graph."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-432"

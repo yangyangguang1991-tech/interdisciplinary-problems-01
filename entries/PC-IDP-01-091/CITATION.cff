@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-091 / Rigidity from a single support"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "An equality state sharing one labeled support with a member of the trace family belongs to that family. The support need not determine the ray. At the given support the sign polynomial is fixed. A phase moment condition, followed by elimination in balanced ternary digits or the small-field rank certificate, leaves only quadratic and linear trace phases. The conclusion is membership of the family, without uniqueness of the ray."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-091"

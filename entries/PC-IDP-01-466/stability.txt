@@ -1,0 +1,2 @@
+Networks 68 nontrivial tail indices 36 one-step checks 194
+Finite checks only. The proof is independent of this computation.

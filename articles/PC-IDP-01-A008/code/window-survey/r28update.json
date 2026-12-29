@@ -1,0 +1,12 @@
+{
+  "observations": [
+    {
+      "url": "https://raw.githubusercontent.com/alchemist2014/left-to-solve-research/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/prime-rectangle-blocks/edge/results.json",
+      "sha256": "3e5c3ea88914e60fa4114961eb7ee1f855d5d38da858ecef34540399ed0225b3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alchemist2014/left-to-solve-research/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/prime-rectangle-blocks/windows/survey.json",
+      "sha256": "e62bbfdb36c504985a415f370ce7914fb228e93320ae43e5430dc2c6ddb4dbff"
+    }
+  ]
+}

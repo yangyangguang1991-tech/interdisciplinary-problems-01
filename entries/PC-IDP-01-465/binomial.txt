@@ -1,0 +1,5 @@
+Tangent checks: 378
+Strict adjacent trial comparisons: 378
+Nested endpoint comparisons: 315
+Diagonal comparisons: 315
+Three-edge counterexample: 31/32 > 29/32

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-182 / Connectivity coefficients at cover size five"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The targets are $\\Gamma-PY\\succeq0$ and $\\Gamma-RY\\succeq0$ coefficientwise for vertex covers of size at most five with arbitrary marks. Color each copy of a forest separately. Vertices outside the cover may themselves be marked and cannot all be identified with unmarked stars."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-182"

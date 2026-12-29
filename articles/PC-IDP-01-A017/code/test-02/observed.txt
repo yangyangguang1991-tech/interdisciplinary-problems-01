@@ -1,0 +1,6 @@
+spokes, directed, capacities, comparisons, pairs 3 False 64 1728 729
+spokes, directed, capacities, comparisons, pairs 3 True 324 8748 729
+spokes, directed, capacities, comparisons, pairs 4 False 1296 104976 6561
+spokes, directed, capacities, comparisons, pairs 4 True 1944 157464 6561
+total comparisons 272916
+crossing pairs: (1, 1, 0, 0) (0, 1, 1, 0)

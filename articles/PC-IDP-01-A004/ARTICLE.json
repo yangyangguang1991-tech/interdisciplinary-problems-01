@@ -1,0 +1,207 @@
+{
+  "id": "PC-IDP-01-A004",
+  "title": "Entropy and support in finite-field measurements",
+  "type": "Research manuscript",
+  "subjects": [
+    "Quantum information"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "summary": "Which states attain the measurement bounds, and what information determines their rays? All measurements refer to a specified complete family. Support rigidity is stronger than existence.",
+  "sources": [
+    {
+      "name": "Wootters and Fields",
+      "identifier": "DOI:10.1016/0003-4916%2889%2990322-9",
+      "url": "https://doi.org/10.1016/0003-4916%2889%2990322-9"
+    },
+    {
+      "name": "Amburg, Sharma, Sussman and Wootters",
+      "identifier": "arXiv:1407.4074",
+      "url": "https://arxiv.org/abs/1407.4074"
+    },
+    {
+      "name": "Howard",
+      "identifier": "arXiv:1501.05319#page=2",
+      "url": "https://arxiv.org/pdf/1501.05319#page=2"
+    },
+    {
+      "name": "Fiorentino and Weigert",
+      "identifier": "arXiv:2209.09817#page=2",
+      "url": "https://arxiv.org/pdf/2209.09817#page=2"
+    },
+    {
+      "name": "Katz, Theorem 8.1, proof by Evans",
+      "identifier": "web.math.princeton.edu / page=25",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=25"
+    },
+    {
+      "name": "Katz, Theorem 10.2",
+      "identifier": "web.math.princeton.edu / page=36",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=36"
+    },
+    {
+      "name": "Wu, Yu and Molmer",
+      "identifier": "arXiv:0811.2298",
+      "url": "https://arxiv.org/abs/0811.2298"
+    },
+    {
+      "name": "Dongwei Li on prime dimensions",
+      "identifier": "arXiv:2609.16030",
+      "url": "https://arxiv.org/abs/2609.16030"
+    },
+    {
+      "name": "Dias da Silva and Hamidoune, restricted sums",
+      "url": "https://doi.org/10.1112/blms/26.2.140",
+      "identifier": "Bull. London Math. Soc. 26"
+    },
+    {
+      "name": "Open Quantum Problems, dimension-five comparison",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-07-literature-update.md",
+      "identifier": "Bruneton project review"
+    },
+    {
+      "name": "Average coherence for random pure states",
+      "url": "https://arxiv.org/pdf/1509.08939#page=3",
+      "identifier": "arXiv:1509.08939"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O004"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F004"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-081",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-081",
+      "note": "In the standard complete bases of odd prime-power order $q$, the proposed attainable dimensions for $(q+1)\\log((q+1)/2)$ are exactly the powers of three. The cyclotomic propagation argument excludes the other odd characteristics. In characteristic three the normalized projection has measurement values zero or $2/(q+1)$ on every affine line by a linearized cubic substitution. The proof includes even extension degrees."
+    },
+    {
+      "entry_id": "PC-IDP-01-082",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-082",
+      "note": "The corresponding support bound is $(q+1)^2/2$. Its equality states coincide with those for total entropy. The collision identity and equality in Cauchy--Schwarz force uniform weights on exactly half the dimension rounded up in each measurement."
+    },
+    {
+      "entry_id": "PC-IDP-01-083",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-083",
+      "note": "The proposed family in $q=3^n$ has $(q+1)/2$ equally probable outcomes in every standard basis, including for $q=9^j$. Use the normalized projection as discussed by Katz. The product calculation retains the linear symplectic phase. Summation over a line and the adjoint of the permutation $t-Dt^3$ give the full probability distribution. Compare the prior balanced construction for odd degrees."
+    },
+    {
+      "entry_id": "PC-IDP-01-084",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-084",
+      "note": "A second description uses signed traces of two-dimensional representations over the complex numbers. The field trace of the matrix product has a signed lift. The character computation gives one common complex multiplier of squared modulus two. Dividing it out and normalizing by $\\sqrt m$ yields the same ray as the projection."
+    },
+    {
+      "entry_id": "PC-IDP-01-085",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-085",
+      "note": "The specified field bases in dimension nine have exactly 486 rays attaining entropy $10\\log5$ and total support 50. There are nine centers, two multiplicative cosets and $3^3$ exponent choices modulo the zero-sum equation. The direct example and its orbit are described below."
+    },
+    {
+      "entry_id": "PC-IDP-01-086",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-086",
+      "note": "The integer classification reports $255879$ rays from thirteen normalized representatives. The search reports 81 sign candidates and 15 viable supports. Each passing representative contributes $27^3$ translated and modulated rays if the normalization acts freely."
+    },
+    {
+      "entry_id": "PC-IDP-01-087",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-087",
+      "note": "The proposed count is $21257640$ rays from forty normalized representatives. Among 1050 candidate supports the phase quotients of dimensions zero, one and two have reported counts 1008, 40 and 2. This gives 1146 phase representatives before testing."
+    },
+    {
+      "entry_id": "PC-IDP-01-088",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-088",
+      "note": "For a state supported on two coordinates in any standard basis the minimum total entropy is $V_q=\\log2+q(\\log q-D_p)$ with $D_p$ given in the two-coordinate calculation. Nonnegative Fourier coefficients determine the best phase. Concavity in the squared contrast compares the two endpoints. The minimizing state is an equal-amplitude difference with a relative phase given by a prime-order root of unity."
+    },
+    {
+      "entry_id": "PC-IDP-01-089",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-089",
+      "note": "For odd prime powers $q\\ge7$ the proposed global entropy minimum cannot have support two in a standard basis. For extension fields compare a difference of coset states, using the explicit equality state at order nine. At large primes compare the Haar average. The remaining five primes have a four-coordinate competitor with an exact interval certificate."
+    },
+    {
+      "entry_id": "PC-IDP-01-090",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-090",
+      "note": "In characteristic three the nonsquare projection and signed-trace descriptions are proposed to generate the same rays. The quartic root condition gives the zero set. Forward differences restrict the ternary digits of the sign polynomial, so the support determines its monic normalization. The group character then explains the common complex multiplier."
+    },
+    {
+      "entry_id": "PC-IDP-01-091",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-091",
+      "note": "An equality state sharing one labeled support with a member of the trace family belongs to that family. The support need not determine the ray. At the given support the sign polynomial is fixed. A phase moment condition, followed by elimination in balanced ternary digits or the small-field rank certificate, leaves only quadratic and linear trace phases. The conclusion is membership of the family, without uniqueness of the ray."
+    },
+    {
+      "entry_id": "PC-IDP-01-092",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-092",
+      "note": "Within the proposed family for $q=3^n$, $n\\ge3$, four predetermined directions suffice if and only if the quadruple is nonharmonic. Three are insufficient. Two normalized forms agreeing in four directions have difference and sum vanishing on two directions each. Equal discriminants force a harmonic quadruple. An explicit pair realizes every such quadruple after a coordinate change."
+    },
+    {
+      "entry_id": "PC-IDP-01-093",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-093",
+      "note": "In the same family for $n\\ge3$ the proposed minimum with adaptive choice is three directions. Two readings leave at most four candidates and at most twelve further directions failing to separate them all. A fixed first reading admits more possible states than any one follow-up can distinguish."
+    },
+    {
+      "entry_id": "PC-IDP-01-094",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-094",
+      "note": "Two integer computations report $1736217747$ rays for the standard bases at $q=243$. The normalized number is $121$ after dividing by $243^3$. This identity checks the orbit multiplier only. Exhaustiveness requires the sign and phase searches."
+    },
+    {
+      "entry_id": "PC-IDP-01-095",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-095",
+      "note": "For $p=3$ and excess $\\Delta\\lt 1/(56mq^2)$ the proposed rule selects outcomes with $mp_{ji}\\ge1/2$ and bounds the infidelity by $5\\Delta/(2m)$. The rounding error controls the squared mass outside the selected rows. Eisenstein integrality forces complete row vanishing in more than three quarters of the bases. The collision identity for the normalized range projection forces rank one and hence positivity."
+    },
+    {
+      "entry_id": "PC-IDP-01-096",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-096",
+      "note": "For prime dimension $q=p\\ge5$ the proposed gap is at least $1/(1200q^{1+2(p+1)/(3p-9)})$. Use the basis of least rounding cost. Group the off-diagonal entries by affine line and midpoint. A nonzero algebraic integer has norm of modulus at least one. Counting restricted sums and bounding the combined exterior mass give the displayed rate, with a separate exponent for extension fields."
+    },
+    {
+      "entry_id": "PC-IDP-01-097",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-097",
+      "note": "The proposed classification in dimension 729 assumes a real equality representative with a center of reflection. The symmetry reduces the phase search. Counting its solutions does not classify general real or complex representatives."
+    },
+    {
+      "entry_id": "PC-IDP-01-098",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-098",
+      "note": "Suppose each pair of distinct reflections belongs to exactly one block of five reflections. A total between two and ten inclusive must then equal five. When every pair lies in exactly one five-element block, a fixed reflection is paired in groups of four. The divisibility of the total number of pairs by ten then eliminates nine."
+    },
+    {
+      "entry_id": "PC-IDP-01-099",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-099",
+      "note": "For an exact equality state, $s$ independent shots per basis recover all supports with failure probability at most $(q+1)m e^{-s/m}$. A given supported label is missed with probability $(1-1/m)^s$. Sum this over the $(q+1)m$ supported labels. No independence across bases is needed for the union bound."
+    },
+    {
+      "entry_id": "PC-IDP-01-100",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-100",
+      "note": "Suppose two distinct reflections stabilize a ray represented over the field of cube roots of unity and their product has projective order five with a lift over this field. In dimension 729 the lift can be normalized to fix the representative. For a linear order-five lift over the field of cube roots, ray invariance implies eigenvalue one. For a projective lift a scalar normalization may be needed. These are necessary conditions. Existence and exclusion both remain unsettled."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

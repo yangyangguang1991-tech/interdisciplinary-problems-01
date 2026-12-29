@@ -1,0 +1,4 @@
+16 A, row-major SHA256 1583ca09c402f7e2c155e46254a1252d12018cadee34e4e6c321d4483cae5718
+128 times weighted sum 956144
+minimum scaled pivot 7899483016614483595
+PASS 1280 rows, 169 positive pivots

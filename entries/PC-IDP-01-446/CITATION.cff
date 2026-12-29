@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-446 / A leaf dominates both answers to every ancestral query"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Let $X,Y$ be the leaf probabilities below $k,k+1$ respectively. Each leaf value $Y$ dominates both conditional means of $X$ immediately after any ancestral query. Take the expanded source set of that specific leaf as a fixed set under either hypothetical answer. This enlargement only helps the shorter-distance event. All examined edges are redundant, and integrating the remaining ones gives exactly the leaf's $Y$. No later conditioning is imported into the child law."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-446"

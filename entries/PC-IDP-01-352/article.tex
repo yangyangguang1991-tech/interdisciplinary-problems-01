@@ -1,0 +1,58 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={The positive root of the giant equation}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-352 / Probability theory}{The positive root of the giant equation}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
+
+\textbf{Assessment.} Construction check / Construction reviewed / Finite check proposed
+
+\textbf{Statement.} The equation $e^{-c\theta}=(1-\theta)/(1-(1-q)\theta)$ has a unique root in $(0,1)$ exactly for $c>q$.
+
+\textbf{Argument and limits.} Express the logarithmic quotient divided by $\theta$ as an integral with a strictly increasing integrand. The conditioning parameters are given below.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\begingroup\sloppy
+\section{Uniqueness and the critical slope}
+
+Fix $0<q<1$ and $c\ge0$. The undivided equation always has the root zero. For $0<x<1$, taking logarithms and dividing by $x$ gives the equivalent equation $c=F(x)$, where $F(x)=\int_{1-q}^1(1-sx)^{-1}\,ds$. This function starts at $q$, is strictly increasing because its integrand increases for $s>0$, and diverges at one by the explicit logarithmic primitive. This gives the positive root exactly when $c>q$.
+
+Set $\theta$ equal to this positive root when it exists and zero otherwise. Write $A=q(2-q)/2$ and $B=(1-(1-q)^3)/3$. Integration of the geometric series gives $F(x)=q+Ax+Bx^2+R(x)$ with $0\le R(x)\le qx^3/(1-x)$. For $d=c-q>0$, all nonconstant coefficients are at most $A$, so $d/(A+d)\le\theta\le d/A$. In particular $\theta=d/A+O_q(d^2)$ and substitution yields $\theta=d/A-Bd^2/A^3+O_q(d^3)$.
+
+The conditioning parameters $\rho=q/(1-(1-q)\theta)$ and $a=c/\rho$ satisfy $1-\rho\theta=(1-\theta)/(1-(1-q)\theta)=e^{-a\rho\theta}$. When $\theta>0$, the function $t\mapsto e^{a(t-1)}-t$ is strictly convex and has the two roots $1-\rho\theta$ and one. The smaller is the extinction probability of a Poisson branching process of mean $a$, obtained by iterating the generating function from zero. At $\theta=0$ one has $a\le1$ and extinction is certain.
+\par\endgroup
+
+\medskip\noindent Related study \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A015}{PC-IDP-01-A015}.
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1007/BF01213683}{Bollobas, Grimmett and Janson} \quad {\small\color{muted}\nolinkurl{DOI:10.1007/BF01213683}}
+\item \href{https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf}{Complete-graph benchmark} \quad {\small\color{muted}\nolinkurl{www.statslab.cam.ac.uk} / \nolinkurl{USmeanf.pdf}}
+\item \href{https://arxiv.org/abs/2201.05485}{Large deviations for the mean-field law} \quad {\small\color{muted}\nolinkurl{arXiv:2201.05485}}
+\item \href{https://arxiv.org/abs/2612.19358}{Fixed-degree local convergence} \quad {\small\color{muted}\nolinkurl{arXiv:2612.19358}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{The positive root of the giant equation}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-352}{PC-IDP-01-352}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

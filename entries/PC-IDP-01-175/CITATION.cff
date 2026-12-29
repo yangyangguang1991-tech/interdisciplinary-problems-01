@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-175 / A factor of 65 over 64 for two forest edges"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For arbitrary nonnegative weights the stronger proposed bound is $\\Pr(e,f\\in F)\\le(65/64)\\Pr(e\\in F)\\Pr(f\\in F)$. The rank-one perturbation argument still leaves a gap of $1/64$ to negative correlation. Vanishing marginals are trivial."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-175"

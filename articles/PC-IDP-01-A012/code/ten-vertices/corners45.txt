@@ -1,0 +1,13 @@
+U2,4 2 5 corners 24 terms 102 mixed 36
+U2,4 3 4 corners 24 terms 102 mixed 36
+U2,5 2 5 corners 80 terms 480 mixed 270
+U2,5 3 4 corners 80 terms 480 mixed 270
+U3,6 2 5 corners 240 terms 1950 mixed 810
+U3,6 3 4 corners 240 terms 1950 mixed 810
+Fano 2 5 corners 672 terms 5040 mixed 3276
+Fano 3 4 corners 672 terms 5040 mixed 3276
+K4 2 5 corners 240 terms 1350 mixed 738
+K4 3 4 corners 240 terms 1350 mixed 738
+Vamos 2 5 corners 1792 terms 23920 mixed 11262
+Vamos 3 4 corners 1792 terms 23920 mixed 11262
+OK {'corners': 6096, 'terms': 65684, 'mixed': 32784}

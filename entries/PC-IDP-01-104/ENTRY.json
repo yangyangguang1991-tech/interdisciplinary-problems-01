@@ -1,0 +1,52 @@
+{
+  "id": "PC-IDP-01-104",
+  "title": "Local cost of extending the grid",
+  "type": "Computational study",
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Finite check reproduced"
+  ],
+  "summary": "Subject only to rectangles containing the added row, the minimum number of old cells to change is 18. The transpose has the same minimum. The bit masks give the upper bounds. For each orientation 35 surviving profiles are exhausted for the lower bound. Feasibility of a full square extension is separate.",
+  "sources": [
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O005"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F005"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

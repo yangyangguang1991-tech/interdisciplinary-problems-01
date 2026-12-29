@@ -1,0 +1,164 @@
+{
+  "test-01": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-02": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-03": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-04": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-05": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-06": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-07": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-08": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-09": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-10": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-11": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-12": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-13": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-14": {
+    "script": "check.js",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-15": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-16": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-17": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-18": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-19": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-20": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-21": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-22": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-23": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-24": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-25": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-26": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-27": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  }
+}

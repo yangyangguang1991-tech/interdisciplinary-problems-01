@@ -1,0 +1,5 @@
+All interval and mixed-pair bounds hold.
+m = 748611/1250000 z = 8599/12500 branch 1
+m = 1/10 z = 7/10 branch 2
+Both aligned A rows are probability laws throughout the interval.
+The obstruction is strictly between -109 and -108 in units of 1e-9.

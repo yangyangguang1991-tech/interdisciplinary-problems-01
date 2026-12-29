@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-441 / Poisson parameters inferred from distance tails"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a shortest distance $D$ with independent binary lengths, let $\\Pr(\\mathrm{Pois}(\\lambda_k)\\lt k)=\\Pr(D\\lt k)$. Then $\\lambda_{k+1}\\le\\lambda_k$. The inequality is strict on a finite graph when $0\\lt \\Pr(D\\lt k)\\lt 1$. The zero-cluster exploration exposes only zero-length reachability. Stopping before a query proves an integral comparison. A finite binomial curve gives the strict inequality, which also covers mixtures of deterministic and random edges by continuity of the finite bound."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-441"

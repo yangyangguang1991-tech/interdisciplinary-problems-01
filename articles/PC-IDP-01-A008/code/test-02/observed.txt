@@ -1,0 +1,12 @@
+two cross 3 True [0, 0, 0, 0, 0]
+two inner 3 True [0, 0, 0, 0]
+two cross 3 False [414, 102, 180, 0, 0]
+two inner 3 False [12, 144, 144, 0]
+two cross 2 True [12, 0, 0, 0, 0]
+two inner 2 True [0, 0, 0, 0]
+single 2 False [('L0', 'L0', 'L0', 'd0'), ('L1', 'L1', 'd1', 'L1'), ('a2', 'b2', 'c2', 'd2')] [('R0', 'R0', 'R0', 'd0'), ('R1', 'R1', 'd1', 'R1'), ('a2', 'b2', 'd2', 'c2')] 1 1 4 4 1 0 [(0, 3, 2, 1), (2, 1, 0, 3), (2, 3, 0, 1)]
+two cross 2 False [534, 192, 260, 731, 1]
+two inner 2 False [150, 13672, 5395, 0]
+two inner 1 True [120, 4896, 2592, 0]
+two inner 1 False [152, 28416, 7360, 0]
+PASS finite pairing exclusions only

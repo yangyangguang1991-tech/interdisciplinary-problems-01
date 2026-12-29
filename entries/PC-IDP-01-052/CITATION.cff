@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-052 / Two odd weights above a prime shift"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At shift $2p$ two odd weights without the half-modulus give a pair of solutions at shift $p$ sharing the other weights after division. If the odd weights are $u,v$, the extra quotient weights are $(u+v)/2$ and $(u-v)/2$. Apply parity to the two layers of subset sums and track the sign ambiguity on lifting."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-052"

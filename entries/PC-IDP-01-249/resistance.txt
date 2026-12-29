@@ -1,0 +1,6 @@
+connected inputs 801
+improved over D/C 5654
+site pairs 7731
+strict ratio bounds 5773
+unique paths 1958
+All exact comparisons passed.

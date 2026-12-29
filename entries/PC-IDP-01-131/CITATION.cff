@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-131 / Wired one-arm powers"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At criticality the cited wired exponent bound gives $\\pi_w(R)\\le C_s R^{-s}$ for each $0\\lt s\\lt 1/2$. Apply equation (1.2) of Li, Mei and Xia using the infrared estimate and the axial lower bound. This covers the proposed powers below $7/78$ without validating the mixed-current deletion argument. With Wang the upper estimate also holds for some powers strictly above one half."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-131"

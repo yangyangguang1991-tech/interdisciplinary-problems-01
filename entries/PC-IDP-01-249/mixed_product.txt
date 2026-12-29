@@ -1,0 +1,2 @@
+Partition and parameter tests 3360
+Strict degree savings at the tested points 388

@@ -1,0 +1,68 @@
+{
+  "id": "PC-IDP-01-423",
+  "title": "Enlarging two sets on the same side",
+  "type": "Construction check",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Literature",
+  "status": "Construction reviewed",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "Avoidance probabilities satisfy the same-side product comparison for two sets of extra targets or two sets of extra sources. Under avoidance of the original targets the two further avoidance indicators are both decreasing functions of the reached set. Positive association also holds for two decreasing indicators by negation. Multiply through by the square of the conditioning probability.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Gladkov, Theorem 9.1",
+      "identifier": "arXiv:2408.08457v2#page=18",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=18"
+    },
+    {
+      "name": "van den Berg, Haggstrom and Kahn",
+      "identifier": "arXiv:math/0408176#page=16",
+      "url": "https://arxiv.org/pdf/math/0408176#page=16"
+    },
+    {
+      "name": "Discrete midpoint convexity",
+      "identifier": "arXiv:1708.04579",
+      "url": "https://arxiv.org/abs/1708.04579"
+    },
+    {
+      "name": "Discrete integral comparison",
+      "identifier": "arXiv:1905.04038",
+      "url": "https://arxiv.org/abs/1905.04038"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O017"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F017"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

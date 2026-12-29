@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-199 / Connectivity on unrestricted graphs"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Is the covariance of the two connectivity indicators nonnegative for arbitrary graphs and $0<q<1$? On a connected graph of cycle rank $r$ the sign and the upper comparison $(1-q)c\\le p$ hold for arbitrary nonnegative activities when $1-q\\le((r+1)2^{3r+5})^{-1}$. The coefficient arguments cover the specified query placements on partial 2-trees and the stated four-arm configurations. The general question remains open."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-199"

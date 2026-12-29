@@ -1,0 +1,12 @@
+B,A,weight,support: 2 0 0 1 0 1 91 533
+B,A,weight,support: 3 0 0 562 0 501 182 365
+PASS all 729^2 norms and all 729 forward matrix entries
+B,A,weight,support: 0 0 1 0 0 1 13 701
+support reps=1 norms reps=1 weighted norms=182 frequency orbits=22
+B reps=13465 linear dimensions from -1: 13444 17 1 3 0 0 0 0 0 0 0 0 0 0 0 0 0
+linear=47 weighted=13247 cubes=3 weighted=286 seconds=24.3675054
+direct moments: multiplicity=13 support=701
+direct moments: multiplicity=91 support=533
+direct moments: multiplicity=182 support=365
+independent histogram=13444,17,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+orbit reps=13465 words=47 weight=13247 passed=3 weight=286

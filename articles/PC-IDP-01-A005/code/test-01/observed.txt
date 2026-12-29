@@ -1,0 +1,11 @@
+McLaughlin local spectrum and inequalities OK 266/275 42/5 84/25 39/7700 4936
+Johnson t=12 direct distinct subset sums OK at n=8,...,16
+Two-site uncertainty stability grid q= 3 minimum bits 4.0
+Two-site uncertainty stability grid q= 5 minimum bits 10.252448125511
+Two-site uncertainty stability grid q= 7 minimum bits 17.48056406711
+Two-site uncertainty stability grid q= 9 minimum bits 24.26466250649
+Two-site uncertainty stability grid q= 11 minimum bits 34.155231857556
+Two-site uncertainty stability grid q= 25 minimum bits 105.310442999738
+Two-site uncertainty stability grid q= 27 minimum bits 113.587975038942
+Two-site uncertainty stability grid q= 49 minimum bits 253.924339650593
+samples above are floating point consistency checks only

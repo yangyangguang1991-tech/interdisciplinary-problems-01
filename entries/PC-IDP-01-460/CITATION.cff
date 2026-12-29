@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-460 / Sharpness at a fixed tail probability"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Without an edge budget the Poisson comparison is pointwise sharp for each specified nontrivial probability at threshold $k$, even on simple plane graphs. Use $n$ internally disjoint paths of two edges between the terminals. Make each edge open with probability $\\sqrt{p_n}$, choosing $p_n$ to match the specified tail exactly. The count is binomial and converges to the matching Poisson law. For distance alone a chain suffices."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-460"

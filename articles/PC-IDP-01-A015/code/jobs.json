@@ -1,0 +1,8 @@
+{
+  "test-01": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  }
+}

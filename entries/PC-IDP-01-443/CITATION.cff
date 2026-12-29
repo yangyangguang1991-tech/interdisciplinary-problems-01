@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-443 / The Poisson conjecture for a facial pair"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The maximum count of edge-disjoint open paths between cofacial vertices in a plane graph has decreasing inferred Poisson parameters, in the weak sense including endpoints. Add an edge in their common face and remove its dual. A simple path between the two exposed faces corresponds to a separating bond by cycle-cut duality. Give a dual edge the open indicator of its primal edge. Integral max-flow min-cut now identifies the two random variables. This is the cofacial case of Gladkov's Conjecture 10.2."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-443"

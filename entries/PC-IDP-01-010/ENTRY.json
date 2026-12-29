@@ -1,0 +1,61 @@
+{
+  "id": "PC-IDP-01-010",
+  "title": "Nonuniqueness of the slowest excess",
+  "type": "Counterexample or obstruction",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Counterexample proposed"
+  ],
+  "summary": "Conditional on the adjacent-layer classification, the worst threshold has nonendpoint witnesses for every even $R\\ge6$. Take $h=2^R-3$. This belongs strictly to the dyadic interval. Failure of stabilization at $2R-1$ and validity from $2R$ together imply $U(h)=2R$. The argument does not claim uniqueness for any other interval.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

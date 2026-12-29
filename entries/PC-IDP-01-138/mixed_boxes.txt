@@ -1,0 +1,6 @@
+Maximum span 36
+Boxes 1938
+Boxes per sample 2 tested 28262 integral averages 1945 with collisions 207 with exchange 7
+Boxes per sample 3 tested 437730 integral averages 1952 with collisions 207 with exchange 14
+Examples verified 20
+All checks are finite.

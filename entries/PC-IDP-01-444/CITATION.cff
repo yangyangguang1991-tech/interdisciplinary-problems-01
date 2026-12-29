@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-444 / All thresholds from the disconnection probability"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a cofacial pair put $p_0=\\Pr(K=0)$. Then $\\Pr(K\\lt k)\\ge p_0\\sum_{j=0}^{k-1}(-\\log p_0)^j/j!$ for $k\\ge1$, with limits at the endpoints. At level one the matching parameter is $-\\log p_0$. Monotonicity bounds all later parameters by that value. In particular the probability of exactly one path in the optimal packing is at least $-p_0\\log p_0$."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-444"

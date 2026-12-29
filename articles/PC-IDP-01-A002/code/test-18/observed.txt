@@ -1,0 +1,41 @@
+p 1 m 7 Q ascending [] terms 0 max base 0
+p 3 P ascending ['1']
+p 3 m 9 Q ascending ['2'] terms 38 max base 21
+p 5 P ascending ['3']
+p 5 m 9 Q ascending ['12'] terms 57 max base 22
+p 7 P ascending ['7']
+p 7 m 10 Q ascending ['42'] terms 84 max base 25
+p 9 P ascending ['21/2', '1/2']
+p 9 m 10 Q ascending ['98', '2'] terms 251 max base 33
+p 11 P ascending ['25']
+p 11 m 11 Q ascending ['252'] terms 115 max base 28
+p 13 P ascending ['43']
+p 13 m 11 Q ascending ['516'] terms 115 max base 28
+p 15 P ascending ['46', '3']
+p 15 m 11 Q ascending ['821', '18'] terms 366 max base 38
+p 17 P ascending ['104']
+p 17 m 11 Q ascending ['1674'] terms 138 max base 29
+p 19 P ascending ['154']
+p 19 m 11 Q ascending ['2781'] terms 138 max base 29
+p 21 P ascending ['165', '7']
+p 21 m 12 Q ascending ['3973', '56'] terms 460 max base 42
+p 25 P ascending ['779/2', '9/2']
+p 25 m 12 Q ascending ['9923', '36'] terms 460 max base 42
+p 27 P ascending ['1420/3', '21/2', '1/6']
+p 27 m 12 Q ascending ['13842', '119', '1'] terms 780 max base 51
+direct 3 9 1 1
+direct 5 9 1 3
+direct 7 10 1 6
+direct 3 9 2 3
+direct 5 9 2 12
+direct 7 10 2 30
+direct 9 10 2 60
+direct 3 9 3 5
+direct 5 9 3 24
+subset sums 3 9 [5, 7]
+subset sums 5 9 [24, 36]
+subset sums 7 10 [69, 111]
+subset sums 9 10 [156, 269]
+subset sums 11 11 [304, 553]
+subset sums 15 11 [882, 1787]
+PASS

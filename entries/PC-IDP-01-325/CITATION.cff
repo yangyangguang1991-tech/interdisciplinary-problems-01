@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-325 / Fourth-power decay in the iterated limit"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For fixed $0\\lt q\\lt 1$ and fixed positive separation, the extremal absolute covariance of disjoint edges multiplied by $d^2$ is of order $(c-q)^4$ as $d$ tends to infinity first and then $c$ decreases to $q$. The graph class is simple with maximum degree at most $d$ and activity $c/d$. Four simultaneous explorations give the upper bound. Matched clique blocks give the lower bound and the positive-part version when a positive finite witness exists at this $q$. The companion paper on the critical window gives the joint order for absolute covariance at fixed positive separation on simple graphs of maximum degree at most $d$. Its lower examples have negative covariance. The joint rate for the positive part and restrictions on girth or regularity require separate arguments."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-325"

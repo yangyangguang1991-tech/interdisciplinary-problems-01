@@ -1,0 +1,29 @@
+n 1 q 3 different supports tested 1
+n 2 q 9 different supports tested 2
+n 3 q 27 different supports tested 13
+n 4 q 81 different supports tested 40
+n 5 q 243 different supports tested 121
+n 6 q 729 different supports tested 3
+n 7 q 2187 different supports tested 3
+n 8 q 6561 different supports tested 3
+centered q 3 words 1 agreements []
+fixed 2 good 6 bad 0 first bad []
+centered q 9 words 6 agreements [(4, 15)]
+fixed 2 good 0 bad 45 first bad [(0, 1)]
+fixed 3 good 60 bad 60 first bad [(0, 1, 2)]
+fixed 4 good 195 bad 15 first bad [(0, 1, 2, 3)]
+fixed 5 good 252 bad 0 first bad []
+q=9 first identifying triple (0, 1, 4)
+q=9 rows, columns infinity then 0..8
+1110011101
+1101110011
+1011101110
+0111000000
+0000111000
+0000000111
+centered q 27 words 351 agreements [(0, 14742), (2, 29484), (4, 17199)]
+fixed 2 good 0 bad 378 first bad [(0, 1)]
+fixed 3 good 0 bad 3276 first bad [(0, 1, 2)]
+fixed 4 good 19656 bad 819 first bad [(0, 1, 2, 3)]
+fixed 5 good 98280 bad 0 first bad []
+PASS

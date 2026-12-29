@@ -1,0 +1,19 @@
+blocks 100
+blocks 200
+blocks 300
+blocks 400
+blocks 500
+blocks 600
+blocks 700
+blocks 800
+blocks 900
+blocks 1000
+blocks 1100
+allocation 4354560
+allocation nonzero 2184784
+columns 1134
+graphs 72576
+quad 870912
+quad nonzero 328792
+triple 3483648
+triple nonzero 1470656

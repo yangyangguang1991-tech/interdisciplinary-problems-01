@@ -1,0 +1,11 @@
+OK corners45
+OK gen45
+OK core-counts
+OK all rows
+rows sha256 a54102d4c23c696dda230c1da2ab756a29da072ee39f97fad9dcca06ebb765e3
+OK all C# tests
+OK 62 Python vs C# cases
+graphs 21467 tasks 88027 states 209553408
+nonzero 935575 950214 1091416 1092190 zero polynomials 25334 24391 19702 19702
+max 118687008 digest f7a3314d95b32f74e003917b3136a7fd4aba69b511775e08e8956c16a643cd29
+Finished finite checks only.

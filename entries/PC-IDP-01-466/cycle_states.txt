@@ -1,0 +1,4 @@
+Dense adjacency matrices 34
+Stationarity grid 625
+Coefficient rows 13
+Both coefficient tables agree.

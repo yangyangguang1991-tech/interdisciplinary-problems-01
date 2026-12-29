@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-003 / Peeling the largest integers"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "If $h\\le2^{i-3}$ then the sorted weight $a_i$ lies between $2^{i-1}$ and $2^{i-1}+h$. If the last weight were too small, packing pairs a distance equal to that weight apart puts it below a third of the span. The first Fourier coefficient then forces more missing positions than allowed. Peeling decreases the remaining excess. The argument builds on Cambie, Gao, Kim and Liu."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-003"

@@ -1,0 +1,2 @@
+Quadratic interpolation nodes 60
+State maps 4 link arguments 3 mass identities 3600

@@ -1,0 +1,5 @@
+four=false sign=-1 residue=48 charts=48 trials=434
+four=false sign=1 residue=18 charts=18 trials=34
+four=true sign=-1 residue=24 charts=0 trials=0
+four=true sign=1 residue=6 charts=6 trials=6
+PASS: 72 cases, 474 rational specializations, no compatible matching.

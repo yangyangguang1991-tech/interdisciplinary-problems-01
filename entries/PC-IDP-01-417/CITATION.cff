@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-417 / Counting paths that may share vertices"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "In independent bond percolation put $f(k)=\\Pr(K\\ge k)$, where $K$ is the maximum number of edge-disjoint open paths between two distinct vertices. The question is whether $f(k)^2\\ge f(k-1)f(k+1)$ for every $k\\ge1$. The disjoint occurrence operation uses disjoint open edge witnesses. Each such witness contains a path, and conversely the edge sets of disjoint paths witness the occurrences. Replacing these witnesses by internally vertex-disjoint paths changes the question. Gladkov states the conjecture in Section 1 and specifies the event in Section 9."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-417"

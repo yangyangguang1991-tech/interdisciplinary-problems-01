@@ -1,0 +1,2 @@
+limit 14 graphs 21467 groups [(9, 2), (10, 23), (11, 361), (12, 3346), (13, 11656), (14, 6079)]
+targets 88027 naive pairs 525363200 bytes 1083249 sha256 a54102d4c23c696dda230c1da2ab756a29da072ee39f97fad9dcca06ebb765e3

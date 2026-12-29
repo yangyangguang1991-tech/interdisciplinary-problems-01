@@ -1,0 +1,4 @@
+n=3 q=27 support=14 primitive=5 representatives=6 checked_bases=28/28 status=complete
+n=5 q=243 support=122 primitive=5 representatives=26 checked_bases=244/244 status=complete
+n=7 q=2187 support=1094 primitive=11 representatives=158 checked_bases=2188/2188 status=complete
+n=9 q=19683 support=9842 primitive=41 representatives=1098 checked_bases=19684/19684 status=complete

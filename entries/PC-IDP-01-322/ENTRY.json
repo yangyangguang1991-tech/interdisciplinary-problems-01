@@ -1,0 +1,63 @@
+{
+  "id": "PC-IDP-01-322",
+  "title": "Subcritical edge decay",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For $0<q<1$ and $0<c\\le q$ the proposed uniform limit of $d^2$ times covariance is zero for disjoint edges. At fixed positive $q,c$ the unscaled covariance is $O(d^{-2})$. Each conditional open probability is at most $c/(qd+c)$. The improved little-oh conclusion uses vanishing connectivity after probe deletion.",
+  "sources": [
+    {
+      "name": "Heng Guo, graph and original counterexample",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Tang and Zhang",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O013"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F013"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

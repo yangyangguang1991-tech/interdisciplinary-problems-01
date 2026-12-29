@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-071 / The shift-twelve formula"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $k=n-2$, $L=2^k$, the proposed stable number of exceptional orbits is $2k+27$ and the total count is $(3L^2+15L+114+4k)L\\varphi(L+3)$. The exceptional orbit formula and the total use different weights. Test the elementary terms separately before substituting the stabilizer counts."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-071"

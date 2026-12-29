@@ -1,0 +1,3 @@
+Coefficient identities for sets: 810
+Published example: 9 616 512 104 161
+Alternating-sign Laurent identities: 1 through 12 factors.

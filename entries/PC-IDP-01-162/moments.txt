@@ -1,0 +1,3 @@
+Four-position symmetry tests 9900
+Labeled vertical pairings 4384
+Signed row profiles 504

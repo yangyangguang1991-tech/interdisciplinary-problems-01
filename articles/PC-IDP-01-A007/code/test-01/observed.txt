@@ -1,0 +1,5 @@
+four-color graphs 81
+visits 256; derivatives 1536; deletion 16; observations 70
+visits 256; derivatives 1536; deletion 16; observations 70
+visits 256; derivatives 1536; deletion 16; observations 70
+PASS finite Ising comparisons

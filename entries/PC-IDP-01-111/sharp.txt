@@ -1,0 +1,4 @@
+sites 2 edges 1 g 1/4 source pairs 4 quadruples 16 maximizers 6 endpoint tests 256
+sites 6 edges 5 g 1/4 source pairs 36 quadruples 1296 maximizers 486 endpoint tests 256
+sites 5 edges 5 g 59/152 source pairs 25 quadruples 256 maximizers 6 endpoint tests 256
+sites 5 edges 5 g 1/4 source pairs 25 quadruples 625 maximizers 216 endpoint tests 256

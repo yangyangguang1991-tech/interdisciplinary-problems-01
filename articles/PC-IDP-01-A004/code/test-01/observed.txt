@@ -1,0 +1,15 @@
+a= 0 support= [0, 1, 5, 6, 7]
+a= 1 support= [1, 4, 6, 7, 8]
+a= 2 support= [0, 1, 2, 3, 6]
+a= 3 support= [1, 3, 5, 6, 8]
+a= 4 support= [0, 3, 4, 5, 6]
+a= 5 support= [2, 5, 6, 7, 8]
+a= 6 support= [1, 2, 4, 5, 6]
+a= 7 support= [0, 1, 2, 5, 8]
+a= 8 support= [1, 3, 4, 5, 7]
+checked 163296 survival by basis {0: 1458, 1: 486, 2: 486, 3: 486, 4: 486, 5: 486, 6: 486, 7: 486, 8: 486}
+solutions 486 supports 18 multiplicity distribution Counter({27: 18})
+affine and chirp orbit 486 contained? True full? True
+example smaller supports [(0, 1, 2, 3, 6), (0, 1, 2, 4, 7), (0, 1, 2, 5, 8)]
+complements with lines 0
+cap complements 54

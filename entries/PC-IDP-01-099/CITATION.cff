@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-099 / Support recovery with finite samples"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For an exact equality state, $s$ independent shots per basis recover all supports with failure probability at most $(q+1)m e^{-s/m}$. A given supported label is missed with probability $(1-1/m)^s$. Sum this over the $(q+1)m$ supported labels. No independence across bases is needed for the union bound."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-099"

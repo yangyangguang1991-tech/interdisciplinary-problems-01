@@ -1,0 +1,4 @@
+degree vertices pairs 6 96 4272
+degree vertices pairs 7 112 5824
+exact strip checks 36
+bundle and star checks 9

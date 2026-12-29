@@ -1,0 +1,13 @@
+vertices 2 overlap 2 graphs, feasible, shortest pairs 2 2 2
+vertices 3 overlap 1 graphs, feasible, shortest pairs 8 4 4
+vertices 3 overlap 2 graphs, feasible, shortest pairs 8 8 8
+vertices 4 overlap 0 graphs, feasible, shortest pairs 64 28 32
+vertices 4 overlap 1 graphs, feasible, shortest pairs 64 40 40
+vertices 4 overlap 2 graphs, feasible, shortest pairs 64 64 64
+vertices 5 overlap 0 graphs, feasible, shortest pairs 1024 608 704
+vertices 5 overlap 1 graphs, feasible, shortest pairs 1024 768 800
+vertices 5 overlap 2 graphs, feasible, shortest pairs 1024 1024 1024
+vertices 6 overlap 0 graphs, feasible, shortest pairs 32768 24328 30464
+vertices 6 overlap 1 graphs, feasible, shortest pairs 32768 27968 31168
+vertices 6 overlap 2 graphs, feasible, shortest pairs 32768 32768 32768
+Totals 101586 87610 97078

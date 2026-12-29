@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-424 / Enlarging opposite sides of a reachability test"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Adding sources and adding targets give a mixed product inequality in the opposite direction. Condition on the original reached set. The exterior induced graph keeps its independent law. Deleting a larger reached set makes avoidance by the extra sources more likely, while avoiding the extra targets is decreasing. Their negative covariance supplies the required direction before imposing the last avoidance event."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-424"

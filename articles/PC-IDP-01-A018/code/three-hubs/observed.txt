@@ -1,0 +1,3 @@
+Residual matching and minimum cut agree on 320 cases
+First and second three-trial comparisons passed on 300 mixtures
+K(3,4) independent edge laws passed 72 checks over 4096 masks each, including first-index tests

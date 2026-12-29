@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-422 / Association conditional on failed reachability"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Conditional positive association of reachable vertices is the input from van den Berg, Häggström and Kahn, Theorem 3.2 and Remark (i). A supersource with deterministic arcs turns a source set into a single vertex. Arcs of probability one follow by a limit after clearing conditional denominators. Reversal of the entire digraph gives the target version. This result concerns the reachable set under a particular conditioning event."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-422"

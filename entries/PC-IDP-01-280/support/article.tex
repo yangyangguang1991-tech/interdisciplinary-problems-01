@@ -1,0 +1,533 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Connectivity margins for graphs of cycle rank at most six or with at most sixteen edges}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-261 / Probability theory}{Connectivity margins for graphs of cycle rank at most six or with at most sixteen edges}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Abstract.} For every fixed cluster weight strictly between zero and one, both signed connectivity margins for both marginals have nonnegative activity coefficients after clearing the squared partition sum if the ordinary cycle rank is at most six or there are at most sixteen ordinary edges. The rank-six calculation reconstructs the range reported by Dash-bee. Path insertion generates the cores. The additional ranks use a separate edge cutoff. Two integer traversals check the untransformed polynomials against one another.
+
+\begingroup\sloppy
+\section{The four margins}
+
+Take a finite multigraph $G=(V,E)$, with all isolated vertices counted. For $0<q<1$ let $h=1-q$. The probability of an edge set $A$ is proportional to $q^{k(A)}\prod_{e\in A} z_e$, where $k(A)$ counts components of $(V,A)$ and the activities $z_e$ are nonnegative. Write $Z$ for the partition sum. Two queries ask if $a,b$ are connected and if $c,d$ are connected. Query edges are formal markers and do not count toward $m=|E|$. Ordinary edges on the same endpoints are allowed. Write $X,U$ for the indicators, $x,u$ for their expectations and $w$ for the probability of both. Put $c_0=w-xu$.
+
+The indicator $I$ is one if $a,b$ are in distinct components and $c,d$ occupy these two components in either order. Other components are immaterial. This definition handles repeated sites. Write $p$ for its mean. For $y=x,u$ put
+
+\[
+ L_y=c_0-yp,\qquad H_y=2p-h(c_0+yp).
+\]
+
+\textbf{Theorem.} Suppose that $m-|V|+k(E)\le6$ or that $m\le16$. Each of the four polynomials $Z^2L_y,Z^2H_y$ has nonnegative coefficients in the edge activities at every fixed $q$ in the stated interval.
+
+This gives both inequalities $p\max(x,u)\le c_0$ and $hc_0\le p(2-h\max(x,u))$. With $D=p-hc_0$ and $M_y=p(1-hy)$ the two signed margins $M_y-D,M_y+D$ are $hL_y,H_y$. In particular the result covers connected ordinary graphs with at least ten vertices and at most fifteen edges, since $m-|V|+1\le6$. The edge bound also handles smaller graphs. The unrestricted connectivity question remains separate.
+
+\section{Reduction in the ordinary graph}
+
+Induct on the sum of the numbers of vertices and edges. Both classes in the theorem are closed under deletion, contraction, suppression of a degree-two vertex and passage to a subgraph. For the rank assertion, a nonloop contraction preserves the rank of the cycle space and an edge deletion either preserves it or drops it by one. Each product of two probabilities below is read with denominator $Z^2$. A single probability may be multiplied by $Z/Z$. Thus an event probability or the probability of its complement contributes a polynomial with nonnegative coefficients after clearing one denominator.
+
+\textbf{Coincidences and components.} A query with identical endpoints gives $p=c_0=0$. For two identical unordered queries one has $p=1-x$, $c_0=x(1-x)$, $L_x=0$ and $H_x=2p(1-hx)$. Here $1-hx=(1-x)+qx$. If an ordinary connected component contains all four sites, other components contribute squared partition sums. If the two queries are in different components then $p=c_0=0$. If a query is impossible across components, then $c_0=0$. A positive crossing probability would force both queries to be impossible, in which case $x=u=0$ and $H_x=H_u=2p$.
+
+\textbf{A single common vertex.} Let two nonempty parts of an edge partition form connected subgraphs sharing only a vertex $s$. The partition sum is $Z_1Z_2/q$ since every pair of configurations loses exactly one component upon identification. The restrictions are independent. If all sites lie on one side the reduction follows immediately. If the queries are local to different sides, they are independent and a crossing would require two different components through $s$.
+
+Suppose only the first query spans the two sides. The second is local to side one. Replace the remote endpoint of the first by $s$, and let $\alpha$ be the probability of its connection to $s$ on side two. Then $x=\alpha x_1$, $u=u_1$, $c_0=\alpha c_1$ and $p=\alpha p_1$. Indeed the remote endpoint must reach the first side for either connection of the spanning query or a crossing. For $y=u$ both margins scale by $\alpha$. For $y=x$ the lower margin is $\alpha L_{1x}+\alpha(1-\alpha)x_1p_1$ and the upper one is $\alpha H_{1x}+h\alpha(1-\alpha)x_1p_1$. All factors use at most two denominators per side. Exchange the queries if necessary.
+
+Now both queries span the sides. The two local events on each side connect its two query endpoints separately to $s$. Write $c_i=w_i-x_iu_i$ for each local covariance. Use $x_i,u_i,w_i,c_i,p_i$ for the local quantities. In a crossing the two sites on each side must be connected to one another. If they lie in the component of $s$ the local event is the joint event, otherwise it is the local crossing. At least one side must avoid $s$. Consequently
+
+\[
+ x=x_1x_2,\quad u=u_1u_2,\quad w=w_1w_2,\quad
+ p=p_1w_2+w_1p_2+p_1p_2.
+\]
+
+Using $L_x=w-x(u+p)$ and expanding gives
+
+\[
+\begin{aligned}
+ L_x={}&L_{1x}w_2+x_1(u_1+p_1)L_{2x}\\
+ &+x_1x_2\{(u_1-w_1)p_2+p_1(u_2-w_2)\}.
+\end{aligned}
+\]
+
+For the other sign use $c_0=c_1w_2+w_1c_2-c_1c_2$. Subtracting the product terms yields
+
+\[
+\begin{aligned}
+ H_x={}&w_2H_{1x}+w_1H_{2x}+(2-hx_1x_2)p_1p_2+h c_1c_2\\
+ &+h x_1p_1w_2(1-x_2)+h x_2p_2w_1(1-x_1).
+\end{aligned}
+\]
+
+The local covariances are $c_i=L_{ix}+x_ip_i$. Also $u_i-w_i$ is an event probability and $2-hx_1x_2=(1+q)+h[(1-x_1)+x_1(1-x_2)]$. Thus all terms have the required sign after multiplication by $Z_1^2Z_2^2/q^2$. Swapping $x,u$ proves the remaining margins.
+
+\textbf{Edges and suppressions.} Discard loops and multiply the corresponding polynomials by $(1+z_e)^2$. Replace parallel edges of activities $a,b$ by one of activity $a+b+ab$ by summing the nonempty choices. At an unmarked vertex of degree two with distinct neighbors the states with at most one incident edge open give multiplier $q+a+b$. Opening both joins the neighbors with weight $ab$. The effective activity is $ab/(q+a+b)$. The cleared coefficient of degree $j$ in that activity is multiplied by $(ab)^j(q+a+b)^{2-j}$, nonnegative for $j=0,1,2$. These reductions leave only simple graphs without a cut vertex. Graphs on at most two vertices were covered by the degeneracies. Otherwise the minimum degree is at least two and every degree-two vertex is a query site.
+
+\textbf{A single monomial.} The polynomials have individual degrees at most two. A missing activity deletes the edge, and a square contracts it in both copies, carrying all marks to their images. For a nonloop the number of components after contraction is the number before contraction with the edge present. Thus such coefficients follow by induction, including the cases where sites merge. Only the product of all activities to the first power remains. This concludes the structural reduction.
+
+\section{Two-color coefficients}
+
+Split the edges into red and blue complements $A,B$. Let $\beta(F)=|F|-n+k(F)$ with $n=|V|$. The common factor in the two-copy weight is $q^{2n-m}$ and the remaining power is $q^\nu$ with $\nu=\beta(A)+\beta(B)$. Two cycle spaces supported on disjoint edge sets have zero intersection inside the cycle space of the graph, so $\nu\le r=m-n+1$ for a connected core. For one representative of each unordered split put
+
+\[
+ C=(X_A-X_B)(U_A-U_B),\quad P=I_A+I_B,\quad
+ T_x=I_AX_B+I_BX_A,\quad T_u=I_AU_B+I_BU_A.
+\]
+
+The ordered products contributing to $Z^2c_0$ are $X_AU_A-X_AU_B$ and the term with colors reversed. Their sum is $C$. Likewise $P$ and $T_y$ account for $Z^2p$ and $Z^2py$. The four required coefficients after removal of the common positive factor are therefore
+
+\[
+ \sum q^\nu(C-T_y),\qquad
+ \sum q^\nu(2P-C-T_y)+\sum q^{\nu+1}(C+T_y),\qquad y=x,u.
+\]
+
+For a sum $f(q)=\sum_j f_jq^j$ of degree at most $D_0$ compute the integers
+
+\[
+ b_k=\sum_{j=0}^k f_j {D_0-j\choose k-j}\quad(0\le k\le D_0).
+\]
+
+These are the coefficients of $(1+t)^{D_0}f(t/(1+t))$. Now $t=q/(1-q)>0$, so nonnegativity of all these integers suffices. The test uses $D_0=7$ through rank six. With at most sixteen edges a simple graph on at most six vertices has rank at most ten by the complete graph bound, and a connected graph on at least seven vertices has rank at most $16-7+1=10$. The additional tests use $D_0=11$.
+
+\section{Enumeration without a graph database}
+
+Let $d$ count degree-two vertices. Every one must be marked, so $d\le4$. The inequality $2m\ge3n-d$ gives $n\le2r+2$ and $m\le3r+1$. A core which is a cycle is a triangle or a quadrilateral. Otherwise suppress all degree-two paths, remembering their lengths. The resulting kernel is a loopless connected multigraph with minimum degree three. A loop in it would have arisen from a cycle attached at a cut vertex. Parallel edges are allowed. There are at most $2r-2$ kernel vertices.
+
+\textbf{Why insertion is exhaustive.} Start a simple core with a cycle. If vertices are missing, a component outside the current subgraph has at least two distinct neighbors in it, since a sole neighbor would be a cut vertex. Take a path between two such neighbors with interior in that component. Adding this path preserves connectivity after deletion of any vertex. After all vertices are present, add each remaining edge as a path of length one. Every addition increases the cycle rank by one. Suppressing all degree-two paths after the first addition gives two vertices joined by three edges. Thereafter the two ends of a new path are either old kernel vertices or new points in the interiors of kernel edges. Insert an edge between two distinct vertices, between a vertex and a subdivision point, or between two subdivision points. The points may be on the same old edge, in which case a parallel middle edge results. These are exactly the four cases generated by the code. The argument also proves that enough subdivisions of a previously suppressed path can always be restored. The final simple graphs undergo a separate test for connectivity after deletion of each vertex.
+
+\textbf{Isomorphisms.} Begin with one cell of vertices. Split each cell by the sorted list of neighbor cell indices, counting multiplicity. Order the new subcells by these lists. Repeat until stable. Choose the first smallest nonsingleton cell and branch on each choice of a vertex to place first in it, refining again. At a discrete partition encode the sorted multiset of endpoint pairs with the resulting labels. Isomorphisms carry the entire search tree to the corresponding tree. Equality of two leaf encodings gives an isomorphism. The least encoding is therefore a complete invariant. Reapplying the search to a canonical kernel and retaining all labelings giving its own encoding lists its automorphisms, since the identity occurs and every automorphism transports that leaf to another such leaf.
+
+Insert $0$ to $4$ subdivision sites with repetition on the edges. Within each parallel class sort the subdivision counts and allow at most one zero. These restrictions are exactly the symmetry of identical edges and simplicity of the expanded graph. Keep the lexicographically least assignment under the vertex automorphisms of the kernel. This works because an isomorphism of expanded graphs must carry maximal degree-two paths to such paths, and every length-preserving kernel isomorphism extends along the paths. No placement of queries is identified under this group. For each set of three or four sites containing all degree-two vertices take the three choices of common endpoint or the three pairings, respectively. Thus a core contributes
+
+\[
+ 3\left\{ {n-d\choose 3-d}+{n-d\choose 4-d}\right\}
+\]
+
+queries, with out-of-range binomial coefficients zero. The two-site case has identical queries and was proved directly.
+
+\textbf{The edge cutoff.} At ranks seven to ten retain kernels with at most $17-r$ vertices after minimal simple expansion. For $v$ kernel vertices, $e$ edges and $s$ distinct endpoint pairs the minimum size is $v+e-s$, since each extra parallel edge needs a subdivision. This lower bound never decreases under the insertions. Each split adds a vertex and can remove at most one excess parallel copy, while adding a new edge cannot reduce the excess. Also $17-r$ decreases with $r$. Hence the cutoff cannot remove an ancestor of a required kernel. Expand only up to $17-r$ vertices, which is equivalent to $m\le16$.
+
+\section{A labeled count independent of kernel insertion}
+
+Here is a second way to check the coverage of the graph list. For each triple $(n,m,d)$ count simple labeled graphs with no cut vertex, connected, of minimum degree at least two, with exactly $d$ vertices of degree two. This calculation starts from arbitrary simple graphs. The mark restrictions are imposed only at the end. The formal variables $z,v,t$ count ordinary vertices, edges and vertices of degree two. We use exponential coefficients $z^n/n!$ for vertices and ordinary coefficients for $v,t$. A distinguished root is additional to the ordinary vertices.
+
+\textbf{Counting graphs without connectivity restrictions.} Give a nonroot vertex of degree $a$ the weight
+
+\[
+ 1-[a=0]-[a=1]+(t-1)[a=2].
+\]
+
+Expand the product over those vertices. Choose disjoint labeled sets prescribed to have degrees zero, one and two, and leave the rest unrestricted. The degree-zero set can be removed. Write $F(u,p,d)$ for the edge polynomial with $u$ unrestricted vertices, $p$ of degree one and $d$ of degree two. Its initial value is $(1+v)^{\binom u2}$ when $p=d=0$. Otherwise remove a prescribed vertex of degree $s=1$ or $2$ and write $p',d'$ for the remaining prescribed class sizes, before meeting any incidences. Its choice of $a$ degree-one neighbors, $b$ degree-two neighbors and $s-a-b$ unrestricted neighbors contributes
+
+\[
+ v^s {p'\choose a}{d'\choose b}{u\choose s-a-b}
+ F(u,p'-a+b,d'-b).
+\]
+
+Indeed the selected degree-one neighbors have no residual degree, and the selected degree-two neighbors now require one. Sum all feasible choices. Counting the root as absent, unrestricted or separately prescribed degree one gives three series $A,G,G_1$. In the absent case every vertex is subject to the product of weights.
+
+\textbf{Connected branches.} Let $C=G/A$ and $C_1=G_1/A$. Division removes the components away from the root by the labeled product formula. Put $R=C-1$. The branches at the root form a set. A branch here consists of one block incident to the root and the connected graphs attached at its other vertices. Hence the series $H$ of a single branch satisfies $C=\exp H$. In ordinary labeled counts, writing $C_n,H_n$ for the polynomials at $n$ other vertices, the branch containing a prescribed label gives
+
+\[
+ C_n=\sum_{k=1}^n {n-1\choose k-1}H_k C_{n-k}.
+\]
+
+One can see the decomposition by deleting the root. Each component there gives one branch. Within a branch, the maximal block through the root is a bridge if only one neighbor leads into that component. With at least two neighbors, paths between them avoiding the root put all the incident edges in a single block. Every component off this block can meet it at just one vertex, since a path between two distinct vertices could be added to enlarge the block.
+
+A bridge branch has series $zv[R+(t-1)C_1]$. The child must already have positive degree, and it gets weight $t$ exactly when its degree was one. For a nontrivial block let $B_{kma}$ count labeled blocks with a fixed root, $k$ other vertices, $m$ edges and $a$ ordinary vertices of block-degree two. At each such vertex an empty attachment has weight $t$, while a nonempty one raises the degree above two. The corresponding choices at every higher-degree vertex have weights $1$ and $R$. Thus
+
+\[
+ H=zv[R+(t-1)C_1]+
+ \sum_{k\ge2,m,a} B_{kma}\frac{z^k}{k!}v^m(t+R)^a(1+R)^{k-a}.
+\]
+
+After the bridge term is removed, determine the $B_{kma}$ in increasing $k$. The terms without attachments give exactly the coefficient to be recovered, and nonempty attachments have strictly higher vertex order. Truncation at thirteen nonroot vertices and nineteen edges preserves all target coefficients.
+
+\textbf{Restoring the root.} For $n=k+1$, let $b_d$ count blocks with $d$ vertices of degree two including the root when it has degree two. Symmetry of the labels gives
+
+\[
+ n B_{n-1,m,d}=(n-d)b_d+(d+1)b_{d+1}.
+\]
+
+The first case has root degree greater than two, the second root degree two. Start with $b_n=(n-1)!/2$ for $m=n$ and zero otherwise, then descend. The final comparison keeps $d\le4$ and the rank or edge cutoff.
+
+\textbf{Orbit sizes.} Each simple core on the stream contributes $n!$ divided by the size of its automorphism group. A cycle has $2n$ symmetries. Otherwise contract maximal paths with degree-two interiors and keep their lengths. Count kernel vertex automorphisms preserving the multiset of lengths at every unordered vertex pair. For each pair multiply by the factorial of the multiplicity of each length at that pair. This counts all extensions because each path has a unique map once its two endpoints and target path are prescribed. The sum agrees in every one of 131 nonempty cells, covering 1570495433749103 labeled graphs. The count on the series side is independent of the graph generator. Orbit weights on the stream side use the kernel labeling routine. Equality of totals supplements the proof of uniqueness and is insufficient on its own to preclude compensating omissions and duplications.
+
+\section{Integer calculation and independent checks}
+
+The table gives the rank, the number of kernels retained before simple expansion, the number of simple cores, the number of placements on triples and on quadruples, and the number of underlying sets of sites. Rank one uses the two cycles directly. The second group tests only graphs within the edge cutoff. Its rows do not assert complete coverage of those ranks.
+
+\[
+\begin{array}{r|r|r|r|r|r}
+ r&\text{kernels}&\text{cores}&\text{triples}&\text{quadruples}&\text{sets}\\ \hline
+1&0&2&3&3&2\\
+2&1&6&12&24&12\\
+3&4&50&126&327&151\\
+4&17&569&1428&4959&2129\\
+5&118&9807&20697&96453&39050\\
+6&1198&215976&385923&2272881&886268\\ \hline
+7&6114&75638&1436346&4114452&1850266\\
+8&6314&17782&1045599&2041362&1028987\\
+9&886&1153&115782&160410&92064\\
+10&20&21&1980&2010&1330
+\end{array}
+\]
+
+The first group has 226410 cores and 2782836 placements. The second adds 94594 cores and 8917941 placements. The reader of the list verifies simplicity, the degrees, connectivity after vertex removal, the number and membership of the terminal sets and their distinctness within each core.
+
+\textbf{First traversal.} Label query sites first. Eliminate the other vertices from highest to lowest label, assigning a color to every as yet unprocessed incident edge. In each color store the partition on retained vertices using the minimum live member as representative. Joining two different classes replaces the larger representative throughout by the smaller. Joining equal representatives increases $\nu$ by one, by the formula for $\beta$. Forgetting a vertex can never change the representative of any surviving vertex because the forgotten label is the largest. The two partitions and total nullity determine all future updates. Adding the multiplicities of equal states therefore preserves the four polynomials. Fix the first edge red and check that the multiplicities sum to $2^{m-1}$.
+
+\textbf{Second traversal.} Process an independent edge order, maintaining one reversible union forest per color on the original vertices. A root holds the set of marked sites in that component. A union adds equality bits for every pair in the union of the two sets, and a redundant union increases the nullity. Backtracking restores the old root, mask and nullity. At the leaves count the two six-bit equality patterns and the sum of the two nullities. Fix one edge red, then explicitly score both color orders using $X_A(U_A-U_B)$, $I_A$ and $I_AX_B$ or $I_AU_B$. This gives 43728276380 leaves for the first list and 89000742912 for the second. The two traversals use the same generated graphs. A third check on the first four ranks recomputes ordinary components from scratch without fixing a color.
+
+For each placement and each margin compare every coefficient in the ordinary $q$ basis before the binomial transformation. The two traversals use different aggregation and scoring rules. The four arrays include lower bounds for $x,u$ followed by upper bounds for $x,u$. All 89050752 transformed positions in the first list and 428061168 in the second are nonnegative. The output files give zero counts, sums and maxima for each margin.
+
+\textbf{Arithmetic bounds.} Every listed core has at most nineteen edges. A state multiplicity or histogram count is at most $2^{18}$. In the direct formulas the total absolute coefficient mass per unordered coloring is at most eight, since $|C|\le1$, $P\le2$ and $T_y\le1$. Hence a transformed integer has magnitude at most $8\cdot2^{18}\binom{11}{5}$. Even multiplying this bound by the combined number of positions gives less than $2^{63}$. All coefficient and summary sums use signed 64-bit integers. The packed partitions need fourteen four-bit labels and a separate four-bit nullity. The largest possible nullity here is ten. Hashing may wrap in the unsigned word. State equality always compares both entire words.
+
+\section{Attaching arbitrary networks at the tested pairs}
+
+\textbf{Extension.} The four coefficient bounds persist if one adds an arbitrary two-terminal network between the ends of either query. Only the terminals may meet the old graph. Further such attachments are allowed, with fresh interiors. In particular the ordinary edges parallel to either query can all be omitted when checking the rank or edge budget.
+
+First add one edge between the distinct ends of the first query, with activity $z$ and $t=z/q$. Use the unnormalized masses $B,F,S,I_0,N$ of five disjoint events, respectively both tests, only the first, only the second, a crossing, and neither a success nor a crossing. In particular $B=Zw$, $I_0=Zp$, $F=Z(x-w)$ and $S=Z(u-w)$. Write $P_y=Z^2L_y$ and $Q_y=Z^2H_y$. Primes use the enlarged graph, including its own partition sum and its own marginal probabilities.
+
+In the open contribution configurations with the first test already true receive multiplier $qt$, and all others receive $t$. The second test becomes true precisely when it was already true or there was an exact crossing. Thus the vector of masses changes by
+\[
+  t(qB+S+I_0,\ qF+N,\ 0,\ 0,\ 0).
+\]
+It follows that $Z'=Z+tA$, $Z'x'=Zx+tA$, $Z'u'=Zu+tK$ and $Z'p'=I_0$, where $A=Z-hZx$ and $K=Zu+I_0-hB$. The joint mass becomes $B+tK$. Consequently
+\[
+\begin{aligned}
+ (Z')^2 c'_0&=Z^2c_0+t\{A(B-Zu)+Z(1-x)K\}\\
+             &=(1+qt)Z^2c_0+tZ(1-x)I_0 .
+\end{aligned}
+\]
+The quadratic terms cancel because every open configuration satisfies the first test. For the second lower margin use $Z(1-x)-K+qZu=N+qS$. Substituting gives
+\[
+\begin{aligned}
+ P'_{x'}&=(1+qt)P_x, & Q'_{x'}&=(1+qt)Q_x,\\
+ P'_{u'}&=(1+qt)P_u+tI_0(N+qS), &
+ Q'_{u'}&=(1+qt)Q_u+htI_0(N+qS).
+\end{aligned}
+\]
+For the upper identities one can also use $Q_y+hP_y=2I_0(Z-hZy)$. Every mass is an activity polynomial with nonnegative coefficients. Interchanging the queries covers the other edge. Coincident ends give a loop and simply multiply the cleared margins by $(1+z)^2$.
+
+For a two-terminal network let $A_0$ be its sum over separated states with weight $q^{k-2}$ times the activity monomial, and $A_1$ its sum over joined states with weight $q^{k-1}$ times that monomial. In each case these powers count exactly the components disjoint from the terminals. Gluing a separated state keeps the old terminal partition. Gluing a joined state merges the two old components if distinct. Hence the new masses are $A_0$ times the single-edge masses at $z=A_1/A_0$. The empty state makes $A_0$ nonzero. Clearing the two denominators replaces $1+qt$ by $A_0^2+A_0A_1$ and the extra factor $t$ by $A_0A_1/q$. Both replacements preserve coefficient signs. This also proves the assertion under iteration. For terminals identified in the host the attachment meets it at one vertex and contributes a common partition factor.
+
+\textbf{Replacing ordinary edges.} The same two masses give a further extension. Take any ordinary edge of the original graph and replace it by a network whose interior is disjoint from the host and contains no tested vertices. The network may contain arbitrarily many cycles. Write the old cleared margin as $\sum_{i=0}^2 f_i z^i$ in that edge activity. The new cleared margin is exactly
+\[
+                  A_0^2 f_0+A_0A_1 f_1+A_1^2 f_2 .
+\]
+Indeed the terminal partition seen by the host depends only on whether the two ends are joined. Multiplying the effective substitution by $A_0^2$ therefore gives the displayed polynomial. Nonnegative activity coefficients are preserved. This applies independently at every ordinary edge and in combination with the two attachments above. In particular the size budget can be imposed on the host before any of these replacements.
+
+\textbf{A preserved sign.} For $J_0=p-hc_0$, subtract $h$ times the covariance formula from $Z'I_0$ and use $A-hZ(1-x)=qZ$. This gives
+\[
+             (Z')^2J'_0=(1+qt)Z^2J_0.
+\]
+With a whole network attached at the first query, the multiplier is $A_0(A_0+A_1)>0$. In particular a strict violation of the stronger upper bound $hc_0\le p$ persists under either attachment. When $p>0$, set $R=J_0/p$. For a single-edge attachment, $R'=(1+qt)ZR/Z'$ and $1-hx'=(1+qt)Z(1-hx)/Z'$. Thus $R/(1-hx)$ is invariant under attachments at the first query, with the symmetric statement for the second.
+
+\textbf{Exact check.} The four margin identities and the identity for the preserved sign are homogeneous quadratics in five masses, of degree at most two in $t$ and at most three in $q$. The accompanying program evaluates twice each unit vector and the sum of every two different unit vectors. Diagonal evaluations determine the five square coefficients and pair evaluations then determine all ten mixed coefficients. Three distinct values of $t$ and four of $q$ give polynomial interpolation in both parameters. Run \texttt{python -B attachment.py} in the entry directory with Python 3.12 and compare with \texttt{attachment.txt}.
+
+\section{Consequences and attribution}
+
+The induction needs only the square-free tests on the listed cores. The coefficient bound therefore covers arbitrary parallel multiplicities and subdivisions whenever the indicated rank condition holds. For the edge condition the reduction also permits arbitrary graphs which simplify to at most sixteen edges by removing loops, combining parallel edges and suppressing unmarked degree-two vertices. The bound applies after these operations because each substitution above preserves the required coefficient signs. More generally, if two queries are fixed and all the subproblems produced by splitting at cut vertices reduce to one of the two finite classes, the same argument applies without a total rank cutoff.
+
+The random-cluster question is associated with Conjecture 6.3 of \c{C}i\c{c}eksiz and Ravichandran. Dash-bee of TIQEN Open Mathematics reported the rank-six range, the two signed margins and the two census totals in Left to Solve board message 2701165. The report credits earlier two-copy and gluing arguments. The public board has a moving message window. The calculations here use no board files, stored representatives or external enumeration software. The generator uses path insertion and partition refinement. Matching the published counts and proving coverage gives an independent reconstruction of the stated calculation. It does not identify the external software run byte for byte. The additional tests at higher rank with at most sixteen edges are listed separately. No assertion of exclusive priority is made for either range.
+
+The accompanying programs and expected output are in the computational appendix under rank-checks. Use Python 3.12 without optimization and PowerShell 7.4 or later on a 64-bit system with .NET 8 or later and permission to compile the included C\# source. Run the replay script in that directory using the instructions there. Both traversals use exact integers. The program is a finite proof component, with the coverage argument given above.
+\endgroup
+
+\section*{Sources}
+\begin{enumerate}
+\item R.~Altar \c{C}i\c{c}eksiz and Mohan Ravichandran, \emph{Negative Correlation for Forests and the $q<1$ Random-Cluster Model}, \href{https://arxiv.org/html/2610.00549v1\#S6}{Section 6, Conjecture 6.3}.
+\item \href{https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation}{Left to Solve, random-cluster connectivity}. Dash-bee, TIQEN Open Mathematics, \href{https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation\&since=2701164}{board message 2701165}. The endpoint can return only recent posts.
+\item \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A012/code/rank-checks}{Programs and expected outputs}. In a standalone export see \texttt{replication/rank-checks}.
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Connectivity margins for graphs of cycle rank at most six or with at most sixteen edges}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-261}{PC-IDP-01-261}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\clearpage\begingroup\linespread{1.06}\selectfont\sloppy
+\color{ink}
+ {\sffamily\small\bfseries\color{sea}\href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-261}{PC-IDP-01-261} \quad / \quad RANDOM-CLUSTER MODEL}\par
+ {\sffamily\bfseries\raggedright\color{ink}\fontsize{20}{23}\selectfont Random-cluster connection inequalities for four covering vertices with at most one exterior query site\par}
+ {\sffamily\color{muted}Yang-Guang Yang \quad
+ \href{https://orcid.org/0000-0001-9236-7544}{ORCID 0000-0001-9236-7544}}\par
+\textcolor{sea}{\rule{\linewidth}{0.75pt}}
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Statement}\par\nopagebreak[4]
+
+We consider two connection events at cluster weight $0<q<1$. Suppose that some set of at most four vertices meets every edge and contains every query endpoint. We first give four coefficient inequalities and a three-site allocation for this class. Theorem 3 then allows one distinct site outside the cover and improves the three-site constant from $4$ to $4-q$. The number of unmarked vertices and the cycle rank are unrestricted. For example, the result covers all queries on the four-vertex side of $K_{4,n}$, including a mixture of stars with three or four neighbours on that side.
+
+Let $G=(V,E)$ be a finite undirected multigraph. A vertex cover meets every edge. Assign a separate variable $y_e$ to each edge and use the spanning edge-set weight
+\[
+ q^{k(F)}\prod_{e\in F}y_e,\qquad F\subseteq E,
+\]
+where $k(F)$ counts all components, including isolates. Write $Z$ for the sum of weights. Probabilities use nonnegative real activities. Write $h=1-q$. For two queries $ab$ and $cd$ let $X,U$ be the indicators that their respective endpoints are connected, with means $x,u$ and covariance $\gamma$. Let $I$ indicate that $a,b$ lie in different components and $c,d$ occupy those same two components in either order. Write $\pi=\mathbb E I$. Other components play no role.
+
+\textbf{Theorem 1.} If $G$ has a vertex cover of size at most four containing all query endpoints, the following four polynomials have nonnegative activity coefficients at every fixed $0<q<1$:
+\[
+ Z^2(\gamma-y\pi),\qquad Z^2\{2\pi-h(\gamma+y\pi)\},\qquad y=x,u.        \tag{1}
+\]
+In particular $\gamma\ge\pi\max(x,u)\ge0$. Query vertices may coincide.
+
+\textbf{Theorem 2.} Suppose a vertex cover of size at most four contains the two distinct roots $o,i$ and a third site $v$. Write $N,A,B,C,D$ for the unnormalized weights of the five partitions of these sites, respectively all separate, only $ov$ together, only $iv$ together, only $oi$ together, and all together. Set
+\[
+ \begin{aligned}
+ T&=N+A+B+q(C+D), & P&=AT, & Q&=BT,\\
+ R&=DN-C(A+B), & E_0&=A^2+B^2, & F_0&=AB .
+ \end{aligned}
+\]
+At any activity monomial denote the five coefficients of $P,Q,R,E_0,F_0$ by $p,b,z,e,f$ and set $m=p+b-e$. There exist $p'\le p$ and $b'\le b$ such that
+\[
+ \begin{aligned}
+ p'+b'&=m,\qquad \min(p',b')\ge hf,\\
+ 0&\le hz\le\min(p',b'),\qquad
+ 4p'b'\ge hz\{2(p'+b')+qz\}. 
+ \end{aligned}                                                         \tag{2}
+\]
+The allocation may depend on the monomial and on $q$. The bounds remain valid for the unadjusted triple $(p,b,z)$ upon dropping the sum constraint.
+
+Each result is preserved by replacing individual edges by arbitrary two-terminal networks with fresh, disjoint interiors, keeping the queries at original vertices. The cover hypothesis applies before such replacements. The proofs use finite integer computations described below.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Convexity and the numerical consequence}\par\nopagebreak[4]
+
+Together with $0\le hz\le\min(p',b')$, the quadratic inequality in (2) is equivalent to
+\[
+ \sqrt{(p'-b')^2+h z^2}\le p'+b'-hz.
+\]
+This follows by squaring the nonnegative sides and using $h+q=1$. Thus feasible triples form a convex cone and increasing either of the first two coordinates preserves the inequalities. In particular allocations can be summed with nonnegative weights. This also follows for all five input coordinates by taking the same linear combination of the witnessing allocations.
+
+At real activities put $S=N+A+B$, $a=A/S$, $b_*=B/S$, $u_*=a+b_*$ and $m_*=(A+B+qD)/T$. Here $m_*$ is the probability of attachment to the common root after identifying the two roots. Indeed the weight of a separated state is divided by $q$ on identification. Since $m_*-u_*=qR/(ST)$, the unadjusted inequalities, after summation and division by $ST$, yield
+\[
+ 0\le h(m_*-u_*)\le q\min(a,b_*),\qquad h(m_*^2-u_*^2)\le4qab_* .
+\]
+In the second inequality use $2u_*(m_*-u_*)+(m_*-u_*)^2=m_*^2-u_*^2$. This gives the constant four for three sites in the specified cover.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Reduction to a square-free coefficient}\par\nopagebreak[4]
+
+All quantities tested before allocation have individual activity degree at most two. In a product of two state sums a missing variable deletes the edge and an exponent two contracts it simultaneously in both copies. Nonloop contraction preserves the component count of a state containing that edge. Carry all labels along with the contraction. The image of a vertex cover is still a cover. A loop contributes the common square factor $(1+y_e)^2$.
+
+For (1), a query with equal endpoints gives zero in all tests. If the two unordered queries are identical, then $\pi=1-x$ and $\gamma=x(1-x)$. The lower test is zero and the upper one is $2Z^2(1-x)(1-hx)$, with $1-hx=(1-x)+qx$. For (2), coincident roots give $N=A=B=0$. If the mark equals the first root, $N=B=C=0$, so $z=f=b=0$ and $p'=p-e$ is nonnegative by $AT-A^2=qAD$. Exchanging roots gives the other case.
+
+Here is the substitution rule used in both reductions. For a replacement let $J_0,J_1$ sum its weights over states with separated and joined ends, respectively, using $q$ only for components disjoint from the ends. Gluing to a host replaces a linear state sum $g_0+y g_1$ by $J_0g_0+J_1g_1$. The outside components change only by the possible identification of the ends. Hence a quadratic expression with coefficients $f_0,f_1,f_2$ in $y$ becomes
+\[
+ J_0^2 f_0+J_0J_1 f_1+J_1^2 f_2.
+\]
+The multipliers have nonnegative coefficients. This proves the replacement assertion once the host case is established.
+
+Induct on the number of edges plus vertices. The image of the cover still contains the queries under contraction. Merge parallel edges via the substitution $a+b+ab$. Remove a vertex outside the cover of degree zero or one with a common factor $q$ or $q+y$. At degree two use a single edge between its two neighbours, with $J_0=q+a+b$ and $J_1=ab$. Every smaller host retains the cover property. This suffices by the substitution rule and convexity. Pad the cover by isolated vertices if necessary only after the reductions. Padding multiplies each product by the same positive constant. We are left with the coefficient of the product of all edge activities in a simple graph with four hubs, any set of direct hub edges and any number of unmarked stars on each of the four triples and the full set of hubs.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Two colours and a finite transfer}\par\nopagebreak[4]
+
+For an ordered split into a red edge set and its blue complement put $\nu=\nu_r+\nu_b$, where each nullity is the edge count minus the number of vertices plus the number of components of that colour. Remove the common positive factor $q^{2|V|-|E|}$. The remaining weight of the split is $q^\nu$. With subscripts $r,b$ for the two colours, its contributions to (1), before that weight, are
+\[
+ c-I_rY_b,\qquad 2I_r-(1-q)(c+I_rY_b),\qquad
+ c=X_r(U_r-U_b),\quad Y_b=X_b,U_b.                                  \tag{3}
+\]
+Indeed each product term selects its first factor in red and second in blue. For three sites take the queries $vo,vi$. Then the five states correspond to neither connection and no crossing, the first connection only, the second only, a crossing, and both connections. The same ordered splitting gives $P,Q,R,E_0,F_0$ by their defining products.
+
+Store the ordered partitions $(P_r,P_b)$ of the four hubs induced by the two colours, starting with both discrete. In this section $P_r,P_b$ denote partitions only. Multiply the weight of each state by $q^\rho$ with $\rho=8-|P_r|-|P_b|$, using block counts. There are $15^2=225$ states. A star with neighbour set $A$ assigns a subset to red and the rest to blue. In a colour receiving $j>0$ hubs in $\ell$ old blocks, join those blocks. The nullity increases by $j-\ell$ and the rank by $\ell-1$. The combined exponent therefore increases by $j-1$. A colour receiving nothing adds zero. After removing a common factor $q^{|A|-2}$ the weight is $q$ for a monochromatic star and one for every other split. A direct edge assigns its pair to just one colour. It always adds one to the combined exponent, so remove a common factor $q$ and keep both colour choices with weight one.
+
+The resulting linear maps commute. A prescribed split acts by joining the old partitions with two fixed partitions, with weight independent of the old state. The joins are associative and commutative. At the end we will undo the factor $q^\rho$, up to one scalar independent of the state.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Arbitrary multiplicities of five kinds of star}\par\nopagebreak[4]
+
+Write $T_A$ for one star transition. Its diagonal at a state is $a+bq$, where $a$ counts the mixed splits preserving both partitions and $b$ counts the monochromatic ones doing so. A split preserves the state when in each colour all its selected hubs are in one block, allowing also the empty set. Listing this predicate on the 225 pairs gives the following possible pairs $(a,b)$ in order.
+\[
+\begin{aligned}
+ |A|=4:\ & (0,0),(1,0),(2,0),(4,0),(4,1),(5,1),(6,1),(8,1),(14,2),\\
+ |A|=3:\ & (0,0),(1,0),(2,0),(3,1),(4,1),(6,2).
+\end{aligned}
+\]
+The program obtains these lists by enumeration. They are ordered in both coordinates. Along every off-diagonal transition the index strictly increases. Indeed every preserving split still preserves the coarser state, and the split just applied becomes a new preserving split.
+
+For the list of diagonal values $\lambda_0,\ldots,\lambda_{r-1}$ define $B_0=I_{\rm op}$, the identity map, and
+\[
+ B_{j+1}=(T_A-\lambda_j I_{\rm op})B_j.
+\]
+Each $B_j$ sends nonnegative input to a nonnegative vector supported at indices at least $j$. Induction uses the ordered diagonal differences and the strict increase off the diagonal. Thus $B_r=0$. Since $T_AB_j=\lambda_jB_j+B_{j+1}$, every power of $T_A$ is a nonnegative combination of $B_0,\ldots,B_{r-1}$ at fixed $q$. This applies separately to each of the five commuting transitions. It suffices by linearity and convexity to test the products of one such map per type applied to the initial vector. All these vectors are symmetric in the two colours.
+
+The four triples are complements of singletons. Relabelling hubs induces all permutations of them. Sort their four orders while retaining all direct edge subsets and all query placements. Hence the number of product columns is $9\binom{9}{4}=1134$. On four distinct sites take the three unordered pairings. Interchanging the queries leaves the covariance sum invariant by colour exchange, and both marginal versions are tested. For three sites choose a common vertex in four ways and its two partners in three ways. In (2) interchanging the partners interchanges the two allocated coordinates. All remaining coincidences were dealt with above.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Integer sign certificates}\par\nopagebreak[4]
+
+Set $t=q/(1-q)$ and $Y=1+t$. Scale each Newton step by $Y$, replacing every mixed split weight by $Y$, every monochromatic one by $t$, and its subtracted diagonal value by $aY+bt$. Write $s$ for the sum of the five orders. Direct edges require no further scaling. At every final state multiply by $t^{6-\rho}Y^\rho$. This is $t^6 q^{-\rho}$. The weight of the resulting state is thus a polynomial of degree at most $D_*=s+6$, with all omitted factors common and positive for $t>0$.
+
+Write $C_*,I_*,W_*$ for the weighted totals of $c,I_r,I_rY_b$ in (3), where $Y_b$ is either marginal indicator, distinct from the scalar $Y$. Test both polynomials
+\[
+ C_*-W_*,\qquad 2YI_*-C_*-W_*.
+\]
+For three sites form the coefficients $p,b,z,e,f$ with these same state weights. For example, a red state of type $A$ contributes to $p$ with factor one for a blue state of type $N,A,B$ and with factor $q$ for $C,D$. Thus $\widehat p=Yp$ and $\widehat b=Yb$ are polynomials of degree at most $D_*+1$. Put $\widehat m=\widehat p+\widehat b-Ye$. The other totals $z,e,f$ have degree at most $D_*$.
+
+Although the product column need not be a graph measure, it is nonnegative and symmetric in the two colours. Consequently $p,b\ge f$ and $m\ge2f$. To see this, each ordered product $AB$ has the same total as $BA$, and
+\[
+ M=P+Q-E_0=(A+B)\{N+q(C+D)\}+2AB .
+\]
+This identity is read after integration over the ordered states. It follows that the interval $[m-b,p]$ is nonempty. Choose $p'$ in it nearest to $m/2$, and $b'=m-p'$. Both are at least $f$. For example if $p<m/2$, then $p'=p\ge f$ and $b'\ge m/2\ge f$. The analogous case and the midpoint give the other possibilities.
+
+Put $\delta=\max(0,m-2p,m-2b)$. Then $4p'b'=m^2-\delta^2$. For $x=p,b$ let $U_x$ be the coefficientwise positive part of $\widehat m-2\widehat x$ in powers of $t$. For $t>0$ this bounds $\max(0,Y(m-2x))$. We test
+\[
+ z,\qquad \widehat p-z,\qquad \widehat b-z,\qquad
+ \widehat m^2-z(2\widehat m+tz)-U_x^2\quad (x=p,b).                   \tag{4}
+\]
+The last two imply $\widehat m\ge 2z$ because $\widehat m,z\ge0$ and $t>0$. At the midpoint this gives both linear bounds in (2). Away from the midpoint the smaller coordinate is either $p$ or $b$, for which the corresponding linear test suffices. Using $Y\delta\le\max(U_p,U_b)$ and dividing the quadratic test by $Y^2$ gives the last bound in (2), since $h=1/Y$.
+
+All tested polynomials have nonnegative coefficients. The integer counts below include zero polynomials.
+\[
+ \begin{array}{lrr}
+ \text{Family}&\text{Tests}&\text{Nonzero}\\ \hline
+ \text{Four distinct sites, (1)}&870912&328792\\
+ \text{Three distinct sites, (1)}&3483648&1470656\\
+ \text{Three distinct sites, (4)}&4354560&2184784
+ \end{array}
+\]
+The counts are $1134\cdot64$ times $3\cdot4,12\cdot4,12\cdot5$, respectively. This proves the signs subject to the integer implementation justified next. Together with the positive combinations and the reductions it proves both theorems.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Exactness of the implementation}\par\nopagebreak[4]
+
+Use ordinary Python integers to evaluate the polynomials at $X_0=2^{320}$. In this paragraph $X_0$ is a base for coefficient storage. The test is coefficientwise and does not approximate the model by a single value of $q$. Write $\|v\|_1$ for the sum of absolute coefficients, summing also over the states of a vector. Up to the final signs the state vector has nonnegative coefficients. At $t=1$ the maximum column sum of a scaled star step is at most 32 on the full set and 16 on a triple. Subtracting a diagonal can only reduce this on the current support. Each direct edge contributes a factor of two. The final state-dependent factor is at most $2^6$. Thus the sum of state norms is at most
+\[
+ L=32^8\,16^{20}\,2^6\,2^6=2^{132}.
+\]
+Each raw total used for the tests has norm at most $L$, since the signed indicators have absolute value at most one. The two hatted coordinates have norms at most $3L$, their adjusted sum at most $8L$ and each $U_x$ at most $14L$. The quadratic test has norm at most $(64+17+196)L^2<2^{273}$. The linear tests obey the same bound.
+
+For a polynomial of degree at most $d$ evaluated to $v$, add the guard integer
+\[
+ G_d=(X_0/2)\sum_{j=0}^{d}X_0^j.
+\]
+Every digit of $v+G_d$ is the corresponding signed coefficient plus $X_0/2$, without a carry or borrow. The integer fits in $320(d+1)$ bits. All coefficients are nonnegative exactly when every guard bit is set. To retain only positive coefficients, extract the guard bits, shift right by 319 and multiply by $X_0/2-1$. This creates 319 low bits of ones for each nonnegative digit, and zeros elsewhere. Bitwise intersection with $v+G_d$ produces the positive part, with zero digits for zero coefficients too. The degree bounds are $D_*$ for the raw sums, $D_*+1$ for the linear tests using $Y$ or $t$, and $2D_*+2$ for the quadratic tests.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Verification by refinement sums}\par\nopagebreak[4]
+
+For a pair of target partitions, sum each column over all states refining the target. A join ends inside this set precisely when the initial state refines the target and the assigned hubs of each colour lie in one target block. Consequently an ordinary scaled star multiplies this cumulative weight by $aY+bt$ using the target diagonal. The Newton step with pole $(a_j,b_j)$ multiplies it by $(a-a_j)Y+(b-b_j)t$. The initial cumulative value is one. Taking the product over all steps gives an independent formula for the cumulative sum. It determines every exact state weight by subtraction, starting with the finest partitions. The degree and norm bounds above ensure uniqueness of the packed result. For the product formula, a factor with index equal to the target gives zero before any negative factors can affect that product.
+
+The second program compares all $1134\cdot225=255150$ such sums. It also checks the 1350 single-edge transitions, the 3375 state and query vectors, and the state-dependent rescaling factors. The coefficient routines are tested separately on mixed-sign input. This is a check of the transfer and its observable weights. The polynomial inequalities themselves are enumerated by the first program.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}A single marked vertex outside the cover}\par\nopagebreak[4]
+
+The cover hypothesis in Theorems 1 and 2 can be weakened. Here is a finite verification together with a stronger linear form of the three-site estimate.
+
+\textbf{Theorem 3.} Suppose a vertex cover of at most four vertices contains all but at most one of the distinct sites in the queries. Then all four coefficient inequalities (1) hold. With three distinct sites under the same condition, the allocation (2) holds and satisfies the additional bound
+\[
+ m=p'+b'=p+b-e\ \ge\ (1+h)z.                                      \tag{5}
+\]
+If there is a cover of at most three vertices, (5) holds without any restriction on the three site positions. The conclusions persist under the same two-terminal replacements as in the other two theorems. The condition is imposed on the host graph.
+
+For example the four-site statement includes queries on $K_{4,n}$ with three sites in the four-vertex part and one in the other part. The three-site conclusion includes the case where the exterior site is a root. The argument makes no assertion about a case in which every cover of size at most four misses two or more sites and no three-vertex cover exists.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}The stronger linear condition and its consequence}\par\nopagebreak[4]
+
+At a fixed monomial let $p,b,z,e,f$ be the coefficients defined in Theorem 2. The tests used for the three-site part are
+\[
+ z\ge0,\qquad p-hz\ge0,\qquad b-hz\ge0,\qquad
+ m-(1+h)z\ge0.                                                     \tag{6}
+\]
+The same tests apply to a positive symmetric total on ordered state pairs. In both situations $p,b\ge f$ and $m\ge2f$, as proved above from symmetry. Project $m/2$ to the interval $[m-b,p]$ for $p'$ and take $b'=m-p'$. The interval is nonempty since $e\ge0$. At the midpoint both coordinates are at least $f$ and at least $hz$ by (6). If a cap is active, the smaller coordinate equals the corresponding cap and satisfies the same two bounds. Write $g=p'-hz$ and $k=b'-hz$. Then $g+k\ge qz$. Expansion gives
+\[
+ (4-q)p'b'-hz\{2(p'+b')+qz\}
+ =(4-q)gk+(1+h)hz(g+k-qz)\ge0.
+\]
+This proves (2) even with $4$ replaced by $4-q$. Increasing either coordinate preserves the inequality because the other is at least $hz$. The same argument applies after summing (6) with any nonnegative weights. In particular at nonnegative real activities the notation from the numerical consequence gives
+\[
+ h(m_*^2-u_*^2)\le (4-q)q a b_*,
+ \qquad 2u_*\ge(1+h)m_*+q\frac{A^2+B^2}{ST}.                       \tag{7}
+\]
+For the second bound divide (5) at real activities by $ST$ and use $(m_*-u_*)/q=R/(ST)$. In particular $u_*\ge(1+h)m_*/2$.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Sharp first-order dependence of the adjusted sum}\par\nopagebreak[4]
+
+The coefficient $1+h=2-q$ in (5) cannot be increased to $2-cq$ for any fixed $c<1$ uniformly over $0<q<1$. Use $K_{2,3}$ with the three sites in its part of size three. At the product of all six activities remove the common factor $q^{2|V|-|E|}=q^4$. The resulting coefficients are
+\[
+ p=b=4+5q,\qquad z=2+6q+q^2,\qquad e=4,\qquad m=4+10q .
+\]
+To check $p$, a red $A$ state needs a star with exactly the two neighbours joined in $A$. The second red subset is empty, a singleton, or that same pair. Including both orders when different, the empty choice gives $2q$ because blue connects all sites. The singleton choices give $4+2q$ because two orders have a blue root pair. The repeated pair gives $q$ by the red cycle. Exchange roots for $b$. For $e$, either site pair $A$ or $B$ must occur in both colours, with two orders each and no cycle.
+
+For $D^rN^b$ each red subset has at least two sites. Two distinct pairs contribute six, a pair and a full star contribute $6q$ and two full stars contribute $q^2$. Subtract four for $C^r(A^b+B^b)$, where the red root pair is accompanied by a red singleton whose complement is the required blue pair. Thus
+\[
+ m-(2-q)z=4q^2+q^3,\qquad m-2z=-2q(1+q).
+\]
+Since $z$ tends to two, subtracting a further $(1-c)qz$ makes the first expression negative for all sufficiently small positive $q$. This concerns the adjusted coefficient sum. It does not prove optimality of the numerical constant in (7).
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}A mixed comparison at a two-vertex separator}\par\nopagebreak[4]
+
+Take any two graphs with exactly the two roots in common and with disjoint edge sets. Give each a separate mark. On the first side assume the three-site hypothesis of Theorem 3. The second side is assumed to satisfy $z_2\ge0$ and $hz_2\le\min(a_2,b_2)$ in the following notation. For side $j$ write $a_j,b_j,u_j,m_j$ for its two attachment probabilities given root separation, their sum and the wired hit probability. Put $z_j=(m_j-u_j)/q$, $g_j=a_j-hz_j$, $k_j=b_j-hz_j$. Use the positive normalizer $S_jT_j$ on each side. Dividing $P_j,Q_j,R_j$ by this quantity gives $a_j,b_j,z_j$, respectively. Hence (6) passes from coefficients to these numerical values by summation at nonnegative activities. Equation (7) gives $g_1+k_1\ge qz_1$, since $g_1+k_1-qz_1=u_1-(1+h)z_1$ and (6) gives $z_1,g_1,k_1\ge0$.
+
+In the union let $r$ be the probability the roots connect, $\gamma$ the covariance of that event with the connection of the marks, and $\pi$ the crossing probability. We claim
+\[
+ r\pi\le\gamma,\qquad h(\gamma+r\pi)\le 2\pi.
+\]
+Given root separation the two laws conditioned on separation are independent. Gluing then identifies two pairs of components, giving a constant factor. When wired, the two graphs meet only at the identified vertex and again the laws factor. Write $U=u_1u_2$, $W=m_1m_2$ and $T_1=a_1b_2+b_1a_2$. Exact crossing requires opposite attachments, so $\pi=(1-r)T_1$. Conditional on separation the marks connect with probability $U-T_1$. After wiring the marks connect with probability $W$. If $J$ is the probability that both queries hold, then
+\[
+ (1-hr)W=(1-r)U+qJ,\qquad
+ \gamma=(1-r)\{rT_1+(1-hr)(W-U)/q\}.
+\]
+Indeed identification divides the weight of a separated state by $q$, and makes the two marks connected there precisely if both attach. Substituting $J$ in the covariance gives the second formula. Since $W\ge U$, the lower bound follows. For the upper bound use
+\[
+\begin{aligned}
+ 2T_1-h(W-U)/q
+  &=2(g_1k_2+k_1g_2)\\
+  &\quad+h\{(g_1+k_1-qz_1)z_2+(g_2+k_2)z_1\}\ge0.
+\end{aligned}
+\]
+Multiplying by $(1-r)(1-hr)$ gives the upper slack. This calculation uses the root marginal in the upper estimate. It does not assume or prove the unrestricted four-site sign. The separator calculation is included to identify the role of the stronger input (5).
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Reduction and the new finite test}\par\nopagebreak[4]
+
+Use the deletion, contraction, loop and parallel reductions above. The linear tests (6) are preserved because all substituted coefficients are nonnegative combinations. When the roots coincide $z=p=b=e=0$. When the mark is the first root $z=b=0$ and $p-e$ is the coefficient of $qAD$, with the symmetric formula for the other root. After trivial queries are handled as above, a query using an isolated endpoint fails, so $\gamma=0$. If only one query uses it, crossing is impossible. If both use it, $x=u=0$ and crossing means the other endpoints connect. Both lower tests vanish and both upper tests are $2Z(Z\pi)$ with nonnegative coefficients. In the three-site test, an isolated mark makes both attachments zero. An isolated root leaves at most one of $A,B$ in addition to $N$, with $z=0$ and $m$ the coefficient of that attachment mass times $N$. This covers the empty neighbourhood.
+
+For the additional bound with three covering vertices use the transfer in the accompanying paper on three-vertex covers. Its six orders, eight direct-edge choices and 153 representatives of three-site placements give 7,344 tests. If $p,b,z,e$ are interpreted as polynomials of $q$ on such an input, apply the same coefficient transformation as in that paper to $p+b-e-2z+qz$. The transformed coefficients are nonnegative in all 7,344 cases, of which 6,076 polynomials are nonzero. The extra factor of $q$ increases the degree by at most one. The other three tests in (6) were established in that paper.
+
+For four covering vertices with all three sites on the cover, the extra polynomial is $Y(p+b-e)-(2+t)z$ in the scaled notation above. The 1,134 columns, 64 direct-edge subsets and twelve triples give 870,912 tests, including 537,336 nonzero polynomials. All coefficients are nonnegative. The first three signs in (6) were proved in (4). These two additional calculations are in \textbf{linear.py}.
+
+For the remaining cases use four hubs, padding by isolated vertices if needed. Keep the unique exterior site to the end even if its degree is small. Suppress or remove only unmarked exterior vertices as before. Contraction never increases the number of exterior sites. Thus the square-free calculation starts with the same 1,134 product columns and direct edges as before.
+
+Label the exterior site by $4$ and the hubs by $0,1,2,3$. Choose one of the 15 nonempty exterior neighbourhoods. Assign a colour to each of its edges. In one colour let $j$ neighbours meet $\ell$ old hub blocks. The new site begins isolated, then joins these blocks through $\ell$ successful unions. All remaining edges in that colour contribute nullity. The exponent increment is $j-\ell$, also valid for the empty subset. Let $d$ be the sum of these increments over the two colours, so $0\le d\le3$. The earlier hub weight has already been multiplied by $t^{6-\rho}Y^\rho$ to remove the rank correction. The additional factor after multiplying by $Y^3$ is simply $t^d Y^{3-d}$. The new partition label is the minimum representative among the touched blocks, or $4$ if there are none.
+
+For four distinct sites write the queries as $(4,b),(c,d')$ with $c<d'$, choosing three different hubs. There are twelve placements. On three sites the exterior mark can be the common endpoint in six placements. A hub can be the common endpoint with the other two endpoints the exterior site and another hub in twelve placements. These lists test both marginal choices and are closed under relabelling up to the allowed exchanges. For each fixed graph input this gives $15(12\cdot4+18\cdot8)=2880$ signs, using (1) and (6).
+
+For each split work first in the variable $q$. Both signs of (1) for each marginal use the two expressions in (3). The extra signs in (6) use the following red and blue state indicators. Superscripts label the colour. Put $L=C^b+D^b$, $a_0=A^r$, $b_0=B^r$ and
+\[
+ z_0=D^rN^b-C^r(A^b+B^b),\qquad
+ e_0=A^rA^b+B^rB^b.
+\]
+The contributions to $p,b,z,e$ are $a_0(1-L+qL)$, $b_0(1-L+qL)$, $z_0,e_0$. All eight signs are therefore affine in $q$. After summing the exterior splits, any one sign for a fixed initial ordered state is a sum of terms $q^d(c_0+c_1q)$. Pair the two orders of distinct hub partitions using their equal weights. Swapping colours complements the set of red exterior edges. Complementation permutes the full list of splits, so this pairing counts both orders once. For identical partitions use just one order. Multiplication by $Y^4$ gives terms
+\[
+ c_0t^dY^{4-d}+c_1t^{d+1}Y^{3-d}.
+\]
+The exponent $d$ refers to the new star only. The full degree bound including the hub scaling and the orders is $s+10$. If the five coefficients on $t^jY^{4-j}$ are all nonnegative at each state pair in the support, the sign follows directly. Otherwise the program adds all state contributions and checks the coefficients in powers of $t$ using the guard bits described above.
+
+The ordering of the four triple orders still allows permutations of equal orders. Retain one direct-edge subset per orbit of this stabilizer, testing every placement and neighbourhood afterwards. Independently the number of product and direct-edge orbits is
+\[
+ \frac{9}{24}\sum_{\sigma\in S_4}6^{v(\sigma)}2^{e(\sigma)}=40014,
+\]
+where $v(\sigma)$ counts cycles on the hubs and $e(\sigma)$ cycles on their unordered pairs. Indeed a fixed assignment of triple orders is constant on each cycle of omitted hubs, and a fixed edge subset is constant on each pair cycle. The full-star order is unrestricted. Counting fixed assignments and dividing by the group size counts each orbit once.
+
+The upper coefficient bound for the scaled hub vector was $2^{132}$. Each exterior neighbourhood has at most 16 splits. The scaled nullity factor has coefficient sum at most eight. Before clearing the last denominator the two integer coefficients of each affine score have absolute value at most eight, by the displayed state formulas. After clearing, their total absolute coefficient sum is at most 24. Thus the final norm is at most $2^{132}\cdot16\cdot8\cdot24<2^{144}$, safely below the guard threshold. The check is exact.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Reproduction of the extension}\par\nopagebreak[4]
+
+Run \textbf{python -B linear.py}, \textbf{python -B exterior.py} and \textbf{python -B scorecheck.py} in this directory with Python 3.11 or newer and assertions enabled. The files \textbf{hubs.py} and \textbf{marked.py} must be present. The expected transcripts are \textbf{linear.txt}, \textbf{exterior.txt} and \textbf{scorecheck.txt}. The independent score check builds partitions by edge insertion and compares 345,600 vectors of five ordinary coefficients, counting both orders where necessary. It also derives the orbit count by fixed points. The full enumeration verifies 115,240,320 signs. Of these, 104,057,891 follow directly from nonnegative basis coefficients on the support. The remaining tests expand 4,834,465 four-site signs, 2,695,608 three-site margins and 3,652,356 three-site allocation signs. All pass. Each count refers to formal transfer tests. The graph size is unbounded.
+
+\Needspace{8\baselineskip}\par\medskip{\large\sffamily\bfseries\color{ink}Reproduction and attribution}\par\nopagebreak[4]
+
+Use Python 3.11 or later with assertions enabled. Run \textbf{python -B marked.py} and \textbf{python -B spectra.py} in the same directory. The only import outside the standard library is the included first program. Compare the complete outputs with \textbf{marked.txt} and \textbf{spectra.txt}. A block in the output is one product column. A graph count in the output counts a column and one direct edge subset. These counts do not count isomorphism types of graphs.
+
+The connectivity question is from \href{https://arxiv.org/html/2610.00549v1\#S6}{Ciceksiz and Ravichandran, Section 6}. For the unrooted forest model, \href{https://research.luminaryoddities.org/LO-2026-0176/v/22/files/negative_edge_correlation_three_terminal_forest_interface_ed22.pdf\#page=3}{Scott Schubr, edition 22, Theorem 1.2} gives coefficientwise covariance positivity for a three-vertex cover. \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/4507}{Denis Titov, submission 4507} treats covers of size at most five containing all four marks and a separate component condition for forests. \href{https://research.luminaryoddities.org/LO-2026-0651/v/5/files/connection_events_weighted_random_forests_conjecture_ciceksiz_ravichandran_ed5.pdf\#page=2}{Scott Schubr, edition 5, Theorem 1.1} proves the forest coefficient sign for a vertex cover of size at most five with arbitrary placement of the marked vertices. The two finite-$q$ margins and the allocation constraint require separate arguments. The forest law is recovered by putting $y_e=q w_e$, dividing each state sum by $q^{|V|}$ and taking $q$ to zero. Only acyclic states survive. We make no priority claim for that limiting sign or for the general questions.
+
+For the strengthened inequalities compare \href{https://gist.github.com/Magicalliuning/c77dc85412d5c822276663fd6b92236f}{Liuning Peng's work on attachments} and Yang-Guang Yang, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-261}{the finite-core calculation} and \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-249}{three-site allocations}. For three covering vertices and unrestricted marks see \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/blob/main/entries/PC-IDP-01-261/Cover.md}{the companion proof}, included here. The extension in Theorem 3 uses a single exterior query vertex and an extra three-site test. The general connectivity problem remains outside the scope of these calculations. No claim of priority is made.
+\par\medskip\noindent Text licensed under CC BY 4.0. Programs licensed under MIT.
+\par\endgroup
+\end{document}

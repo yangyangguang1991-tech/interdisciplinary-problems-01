@@ -1,0 +1,5 @@
+Independent activity assignments 729
+Assignments with d at least four 256
+Positive transfer parameters 512
+Parameters with smaller attachment above u/d 296
+Parameters with zero hit probability 0

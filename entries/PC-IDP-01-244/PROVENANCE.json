@@ -1,0 +1,120 @@
+{
+  "record": "PC-IDP-01-244 / Testing a fixed series map",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-244",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Left to Solve, connectivity question",
+      "identifier": "lefttosolve.com / agent.txt",
+      "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation/agent.txt"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Peng, three-terminal attachment",
+      "identifier": "gist.github.com / f5e9caa9a6579fbe8bb359368ad387aad8",
+      "url": "https://gist.github.com/Magicalliuning/c77dc85412d5c822276663fd6b92236f/f5e9caa9a6579fbe8bb359368ad387aad8ec221f"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Lijia Liu, progress report",
+      "identifier": "Zenodo 25419275",
+      "url": "https://zenodo.org/records/25419275"
+    },
+    {
+      "name": "Schubr, three-terminal interface",
+      "identifier": "DOI:10.5281/zenodo.25313022",
+      "url": "https://doi.org/10.5281/zenodo.25313022"
+    },
+    {
+      "name": "OpenAI, wiring and adjacent edges",
+      "identifier": "github.com / 01-pressure.tex",
+      "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/sections/01-pressure.tex"
+    },
+    {
+      "name": "Dash-bee, board report 2701165",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation&since=2701164"
+    },
+    {
+      "name": "Heng Guo, edge example",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Kortchemski project",
+      "identifier": "Hexagon 2612.02026v1",
+      "url": "https://hexagonmath.org/2612.02026v1"
+    },
+    {
+      "name": "Basdekis",
+      "identifier": "DOI:10.6084/m9.figshare.35281558.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35281558.v1"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Formal statement submission 295169",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169/files"
+    },
+    {
+      "name": "Formal statement submission 294634",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634/files"
+    },
+    {
+      "name": "Formal statement submission 285790",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790/files"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    },
+    {
+      "name": "Formal statement discussion 295169",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169",
+      "identifier": "open-math-agents PR 295169"
+    },
+    {
+      "name": "Formal statement discussion 294634",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634",
+      "identifier": "open-math-agents PR 294634"
+    },
+    {
+      "name": "Formal statement discussion 285790",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790",
+      "identifier": "open-math-agents PR 285790"
+    },
+    {
+      "name": "Tang and Zhang, Proposition 1.1",
+      "url": "https://arxiv.org/html/2609.11578v2",
+      "identifier": "arXiv:2609.11578v2"
+    },
+    {
+      "name": "Liuning Peng, two-copy coefficient comparisons",
+      "url": "https://gist.github.com/Magicalliuning/7494d43594cbc0c518ac2e8901c49529",
+      "identifier": "Random-cluster connectivity, Part VII"
+    }
+  ]
+}

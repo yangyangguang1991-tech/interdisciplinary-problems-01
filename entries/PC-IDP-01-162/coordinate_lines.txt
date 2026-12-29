@@ -1,0 +1,7 @@
+Line supports by cost and activity, constant 190
+Line supports by cost and activity, replaceable 36
+Line supports by cost and activity, two classes 9
+Exceptional side ratios 2
+Monic quadratic exclusions 2
+Signed assignments with equal means 2
+Affine basis vectors 2

@@ -1,0 +1,3 @@
+Centered cube identity 735
+Rectangle projections 2100
+Crossing row and column translations 9

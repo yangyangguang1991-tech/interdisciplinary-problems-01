@@ -1,0 +1,45 @@
+{
+  "record": "PC-IDP-01-366 / The edge and closure determinants",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-366",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Zhao and Zhou, rank three",
+      "identifier": "arXiv:2611.15512v1#S3",
+      "url": "https://arxiv.org/html/2611.15512v1#S3"
+    },
+    {
+      "name": "Choe and Wagner, binary example",
+      "identifier": "arXiv:math/0307096#page=4",
+      "url": "https://arxiv.org/pdf/math/0307096#page=4"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "van den Berg and Jonasson",
+      "identifier": "arXiv:1105.3862",
+      "url": "https://arxiv.org/abs/1105.3862"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "Zenodo 25149280/files/report_two_port.md",
+      "url": "https://zenodo.org/records/25149280/files/report_two_port.md"
+    },
+    {
+      "name": "Nguyen and Pylyavskyy",
+      "identifier": "arXiv:2507.09520",
+      "url": "https://arxiv.org/abs/2507.09520"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    }
+  ]
+}

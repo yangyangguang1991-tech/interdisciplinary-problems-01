@@ -1,0 +1,102 @@
+{
+  "id": "PC-IDP-01-A006",
+  "title": "Frequency certificates for union-closed families",
+  "type": "Research manuscript",
+  "subjects": [
+    "Extremal set theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "summary": "What can conditional resampling certify about the most frequent element? The numerical targets are benchmarks in an existing method. Stronger public estimates are cited.",
+  "sources": [
+    {
+      "name": "Yaoran Yang and Yutong Zhang, conditional resampling",
+      "identifier": "Hexagon 2612.01413v1",
+      "url": "https://hexagonmath.org/pdf/2612.01413v1"
+    },
+    {
+      "name": "Yang and Zhang, data and multipliers",
+      "identifier": "Hexagon src/2612.01413v1/files",
+      "url": "https://hexagonmath.org/src/2612.01413v1/files"
+    },
+    {
+      "name": "Tomas Correia",
+      "identifier": "Zenodo 25113498",
+      "url": "https://zenodo.org/records/25113498"
+    },
+    {
+      "name": "Christopher D. Long, frequency bound",
+      "identifier": "Hexagon 2612.01607v1",
+      "url": "https://hexagonmath.org/2612.01607v1"
+    },
+    {
+      "name": "Bogdan Dumitru, An improved frequency bound for union-closed families",
+      "identifier": "Hexagon 2612.04815v1",
+      "url": "https://hexagonmath.org/2612.04815v1"
+    },
+    {
+      "name": "Long, ordered certificate data",
+      "identifier": "github.com / ordered",
+      "url": "https://github.com/long-mathematics/frankl-union-closed-sets/tree/0627682bf65b690c6fbf98aa0209867e76c157a8/research/frequency/resampling/mixture/ordered"
+    },
+    {
+      "name": "Weizhi Shao and Yuxuan Zhou, A frequency bound above 0.4042 for union-closed families",
+      "identifier": "aiXiv 2612.04396v1",
+      "url": "https://aixiv.online/html/2612.04396v1"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O006"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F006"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-105",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-105",
+      "note": "In a finite union-closed family with nonempty union some element occurs in strictly more than $2003/5000$ of its members. The stronger $0.4011$ certificate in this study implies at least $\\lfloor2003\\lvert\\mathcal F\\rvert/5000\\rfloor+1$ occurrences. This bound has been surpassed."
+    },
+    {
+      "entry_id": "PC-IDP-01-106",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-106",
+      "note": "A simultaneous shift of all record vectors preserves the pair test after compensating the scalar terms. Expand the shifted inner product and subtract its two linear terms and its constant term through the scalar adjustments."
+    },
+    {
+      "entry_id": "PC-IDP-01-107",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-107",
+      "note": "In a finite union-closed family with nonempty union the maximum element frequency is strictly greater than $0.4011$. The resampling inequality uses the small-entropy argument and all 39 certified bands. The tree and pair checks test complementary parts of the proof. Stronger bounds are public."
+    },
+    {
+      "entry_id": "PC-IDP-01-108",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-108",
+      "note": "For two-point predictors on $0,z$ of mean $m$ with $0\\lt m\\lt z$ and $0.675\\le z\\le0.70$, the deterministic certificate optimum has two branches and is attained on both. The four-constraint upper bound is sharp for the larger means. The other branch also requires the mixed test between the second and third records. Both branches admit one-dimensional record vectors."
+    },
+    {
+      "entry_id": "PC-IDP-01-109",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-109",
+      "note": "At $m=0.5988888,z=0.68792$ the optimum for this two-point law is strictly negative. The exact optimum and bounded logarithm errors rule out the uniform deterministic record inference at the indicated frequency. Realization by a union-closed family is not asserted."
+    },
+    {
+      "entry_id": "PC-IDP-01-110",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-110",
+      "note": "Correia and Long report stronger public bounds. Long reports more than $0.40168055558$ in the cited work. The ordered-table calculation only checks the downstream margin with the stated pointwise estimates as inputs. It does not certify those inputs or establish a new record."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

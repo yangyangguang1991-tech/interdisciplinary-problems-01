@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-118 / One cluster meeting four boxes"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At criticality in the free cubic FK-Ising model a common cluster occupies at least $c\\sqrt{R^3X_R}$ sites in each of four dense sets in a box of diameter $O(R)$ with probability bounded below. The fourth cumulant controls the expected volume product and an eighth-moment estimate gives simultaneous thresholds."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-118"

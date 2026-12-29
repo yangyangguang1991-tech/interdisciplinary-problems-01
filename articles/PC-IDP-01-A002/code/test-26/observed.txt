@@ -1,0 +1,22 @@
+tested s,p,h,total 0 3 6 27
+tested s,p,h,total 0 9 5 153
+tested s,p,h,total 1 3 6 36
+tested s,p,h,total 1 9 5 881
+tested s,p,h,total 2 1 6 36
+tested s,p,h,total 2 3 9 2221
+tested s,p,h,total 2 5 4 1684
+tested s,p,h,total 2 9 3 6142
+tested s,p,h,total 3 1 5 270
+tested s,p,h,total 3 3 3 2618
+tested s,p,h,total 4 1 3 1124
+states 206 live 94 edges 143
+two orders h,cores,all 1 12 12
+two orders h,cores,all 2 22 46
+two orders h,cores,all 3 20 100
+two orders h,cores,all 4 9 163
+two orders h,cores,all 5 4 230
+two orders h,cores,all 6 4 301
+two orders h,cores,all 7 4 376
+two orders h,cores,all 8 4 455
+two orders h,cores,all 9 4 538
+PASS

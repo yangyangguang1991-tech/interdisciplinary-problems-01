@@ -1,0 +1,7 @@
+Binomial slack at degrees 0 to 20: 2904 993168 3142854 100240272 371575512 881044560 1564728924 2198229264 2510133120 2368267968 1865603322 1234008864 685806000 318670704 122475276 38265744 9473976 1788624 241926 20880 864
+Bundles (2, 2, 2, 2) coefficients 4100625 negative 16
+Remaining negative coefficients 0
+Bundles (3, 1, 2, 2) coefficients 3290625 negative 4
+Remaining negative coefficients 0
+Bundles (3, 1, 3, 1) coefficients 2640625 negative 5
+Remaining negative coefficients 0

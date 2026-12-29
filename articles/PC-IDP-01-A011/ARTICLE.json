@@ -1,0 +1,192 @@
+{
+  "id": "PC-IDP-01-A011",
+  "title": "Terminal partitions of random forests",
+  "type": "Research manuscript",
+  "subjects": [
+    "Probabilistic combinatorics"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "summary": "How do terminal partitions constrain edge and connectivity correlations? Edge inclusion and connectivity test different determinants.",
+  "sources": [
+    {
+      "name": "Kevin Purbhoo, Section 8",
+      "identifier": "arXiv:2612.21051v1#S8",
+      "url": "https://arxiv.org/html/2612.21051v1#S8"
+    },
+    {
+      "name": "Kortchemski project",
+      "identifier": "Hexagon 2612.02026v1",
+      "url": "https://hexagonmath.org/2612.02026v1"
+    },
+    {
+      "name": "Basdekis, rooted variant",
+      "identifier": "DOI:10.6084/m9.figshare.35281558.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35281558.v1"
+    },
+    {
+      "name": "Schubr, three terminals",
+      "identifier": "DOI:10.5281/zenodo.25313022",
+      "url": "https://doi.org/10.5281/zenodo.25313022"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Lijia Liu, collected progress report",
+      "identifier": "Zenodo 25419275",
+      "url": "https://zenodo.org/records/25419275"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O011"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F011"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-170",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-170",
+      "note": "The first proposed uniform upper bound is $61/60$ times the product of inclusion probabilities. The subsequent $65/64$ target is strictly smaller. Both still allow positive covariance."
+    },
+    {
+      "entry_id": "PC-IDP-01-171",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-171",
+      "note": "A vector of terminal partition masses can meet the initial local tests and still obstruct a stronger conclusion. The local relaxation forgets constraints on realizable responses. A feasible mass vector need not be induced by a graph."
+    },
+    {
+      "entry_id": "PC-IDP-01-172",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-172",
+      "note": "For the proposed forest response distribution the difference $\\mathbb E[\\bigwedge^k\\Lambda]-\\bigwedge^k(\\mathbb E\\Lambda)$ is positive semidefinite. This is a property of the particular distribution. The exterior power is not generally matrix convex. The top nonzero order yields a tree inequality."
+    },
+    {
+      "entry_id": "PC-IDP-01-173",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-173",
+      "note": "Write $D$ for total weight separating all $m$ terminals, $W_{ij}$ for only the pair $ij$ joined and $C$ for all joined. The proposed bound is $CD^{m-2}\\ge\\sum_\\tau\\prod_{ij\\in\\tau}W_{ij}$ over terminal trees. Divide weights by $D$ and apply the matrix-tree formula to the top reduced minor under the response comparison. The empty forest ensures $D\\gt 0$."
+    },
+    {
+      "entry_id": "PC-IDP-01-174",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-174",
+      "note": "The abstract mass example is reported to violate the second-order response constraint. One negative quadratic form suffices to exclude a vector if the response theorem applies. This test concerns graph realizability."
+    },
+    {
+      "entry_id": "PC-IDP-01-175",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-175",
+      "note": "For arbitrary nonnegative weights the stronger proposed bound is $\\Pr(e,f\\in F)\\le(65/64)\\Pr(e\\in F)\\Pr(f\\in F)$. The rank-one perturbation argument still leaves a gap of $1/64$ to negative correlation. Vanishing marginals are trivial."
+    },
+    {
+      "entry_id": "PC-IDP-01-176",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-176",
+      "note": "The proposed nonnegative covariance concerns the determinant-weighted rooted model raised by Basdekis. Condition on the union of trees with chosen roots and apply conditional covariance decomposition. The law of this union differs from an unrooted forest measure."
+    },
+    {
+      "entry_id": "PC-IDP-01-177",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-177",
+      "note": "The directed variant uses a nonnegative elimination decomposition to characterize strict covariance. If each term is nonnegative, equality requires every term to vanish. A full graph criterion must preserve the orientations of paths and the choices of root."
+    },
+    {
+      "entry_id": "PC-IDP-01-178",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-178",
+      "note": "Nine terminal partitions in the proposed obstruction force a common parameter to be at least one and at most $-1/3$ in the framework of Purbhoo's first version. The incompatible inequalities rule out that particular sufficient condition once derived. The underlying edge conjecture survives."
+    },
+    {
+      "entry_id": "PC-IDP-01-179",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-179",
+      "note": "The proposed bound on the relaxation factor is strictly greater than $1+10^{-8}$. The finite separation uses 64 small forest distributions and congruences. It does not estimate the largest possible correlation ratio."
+    },
+    {
+      "entry_id": "PC-IDP-01-180",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-180",
+      "note": "An obstruction can occur for a mixture even though each deterministic partition passes a separate test. A quadratic test on a convex combination includes mixed terms. Such terms cannot be reconstructed from the diagonal evaluations alone."
+    },
+    {
+      "entry_id": "PC-IDP-01-181",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-181",
+      "note": "The proposed negative correlation holds for disjoint marked edges when each external component is a star or meets at most three terminals. For positive weights the strictness criterion is a common cycle. A component with four contacts and internal edges is outside this reduction."
+    },
+    {
+      "entry_id": "PC-IDP-01-182",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-182",
+      "note": "The targets are $\\Gamma-PY\\succeq0$ and $\\Gamma-RY\\succeq0$ coefficientwise for vertex covers of size at most five with arbitrary marks. Color each copy of a forest separately. Vertices outside the cover may themselves be marked and cannot all be identified with unmarked stars."
+    },
+    {
+      "entry_id": "PC-IDP-01-183",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-183",
+      "note": "The proposed coefficient bounds also hold when a cover of size at most six contains all four terminals. This placement hypothesis is essential to the enumeration. A six-vertex cover need not contain specified vertices."
+    },
+    {
+      "entry_id": "PC-IDP-01-184",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-184",
+      "note": "An auxiliary three-terminal coefficient is reported as $-2$ on a nine-vertex graph of cover size five while the actual Rayleigh coefficient is $2$. This separates the sufficient test from the target. A negative coefficient does not imply a negative evaluation at positive weights."
+    },
+    {
+      "entry_id": "PC-IDP-01-185",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-185",
+      "note": "The proposed substitution accepts restricted branches and networks satisfying the three-terminal interface tests. Identify the attachment vertices and account for cycles formed through the host. Internal marked vertices cannot be discarded as unobserved."
+    },
+    {
+      "entry_id": "PC-IDP-01-186",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-186",
+      "note": "In the specified star and three-terminal class with positive crossing probability and interior marginals, the proposed lower endpoint is the larger marginal. It is attained for unequal marginals only. The upper endpoint one is excluded. The path example realizes the unequal case. The identity with the Rayleigh difference relates the upper endpoint to strictness."
+    },
+    {
+      "entry_id": "PC-IDP-01-187",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-187",
+      "note": "Scale activities as $q w_e$ and let $q$ decrease to zero. The connectivity coefficient bounds pass to the unrooted law on the same graph class. The surviving subgraphs have zero cycle rank. The upper limit gives a factor involving two and the larger marginal, weaker than the edge target."
+    },
+    {
+      "entry_id": "PC-IDP-01-188",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-188",
+      "note": "Subtracting the square of the difference of the two crossing weights from the forest Rayleigh difference can give coefficient $-2$ on a five-edge monomial. Compute the square-free coefficient by pairing each edge subset with its complement and discarding cyclic color classes. This only rejects the strengthened coefficient statement."
+    },
+    {
+      "entry_id": "PC-IDP-01-189",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-189",
+      "note": "We recover the known strictness criterion for the three-terminal defect. A component outside the terminals must touch all three, and this suffices. The boundary condition is read in the positive-weight support. The three-terminal defect and common-bag cases have prior treatments."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

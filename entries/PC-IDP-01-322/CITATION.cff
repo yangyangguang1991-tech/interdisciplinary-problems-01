@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-322 / Subcritical edge decay"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $0<q<1$ and $0<c\\le q$ the proposed uniform limit of $d^2$ times covariance is zero for disjoint edges. At fixed positive $q,c$ the unscaled covariance is $O(d^{-2})$. Each conditional open probability is at most $c/(qd+c)$. The improved little-oh conclusion uses vanishing connectivity after probe deletion."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-322"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-429 / Discrete midpoints by common translation"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Translation invariance upgrades the lattice comparison to an inequality at the two coordinatewise rounded midpoints. Translate one input by one, take meet and join and undo the translation on the second output. The sum is fixed. A coordinate with excess at least two reduces total absolute discrepancy. Repeat with either input first, then take the final meet and join."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-429"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-285 / Overlap with a cycle-rank-six report"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At ten or more vertices after removing both probes the connected core has cycle rank at most six under the edge budget. Board message 2701165 by Dash-bee states a rank-six range for both signs and both orientations. A separate reconstruction in the computational appendix reproduces the counts and signed tests. The ten- and eleven-vertex enumeration uses a different reduction."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-285"

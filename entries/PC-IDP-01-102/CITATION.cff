@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-102 / Local optimality on McLaughlin graph powers"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For each fixed positive integer $d$ the diagonal-unitary orbit of $(I-A/2)^{\\otimes d}$ is a strict local minimizing orbit for the functional of Li among Hermitian fitting matrices of the strong power. The excess nearby is at least $a_d\\sqrt{\\rho}$ for Frobenius distance $\\rho$ to the orbit. The value is $((133+4\\sqrt{33})/5)^d$. The neighborhood spectrum and tensor kernel calculation give a linear lower bound on compression transverse to the orbit. A Schur complement then forces small eigenvalues and square-root growth. Global optimality is a separate problem."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-102"

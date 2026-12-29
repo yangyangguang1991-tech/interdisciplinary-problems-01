@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-101 / Fitting matrices on strong graph products"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For walk-regular graphs with at least one edge per graph the minimum of Li's expression on the real multilinear adjacency span with unit diagonal is $\\prod_j n_j c_j^2$, with $c_j=\\min_u\\mathbb E\\sqrt{\\lvert1+uZ_j\\rvert}$ and uniform eigenvalue $Z_j$ counted with multiplicity. The conditional one-variable minimum tensors by homogeneity. This optimizes an upper bound and supplies no lower bound on capacity."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-101"

@@ -1,0 +1,12 @@
+Initial interval boundaries 65534
+Four-bit functions 65536 order 3 maximizers 8
+Four-bit functions 65536 order 19 maximizers 48
+Dimension 5 first strict integer wins, interval and two-bit 194 214
+Dimension 6 first strict integer wins, interval and two-bit 194 214
+Dimension 7 first strict integer wins, interval and two-bit 192 214
+Dimension 8 first strict integer wins, interval and two-bit 192 214
+All optimal boundary orbits 1 3 4
+All optimal boundary orbits 2 5 14
+All optimal boundary orbits 3 9 96
+All optimal boundary orbits 4 17 1050
+Dyadic boundary profile points 5466

@@ -1,0 +1,56 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Uniqueness by a second moment}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-362 / Probability theory}{Uniqueness by a second moment}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
+
+\textbf{Assessment.} Proposed proof / Partially Resolved / Proof Proposed
+
+\textbf{Statement.} If the total macroscopic mass tends to $\theta$ and its sum of squared fractions tends to $\theta^2$, it concentrates in one component for $\theta>0$.
+
+\textbf{Argument and limits.} The sum of squares is at most the largest fraction times their sum. The missing step in applying this criterion is convergence of the two statistics.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\begingroup\sloppy
+\section{From a second moment to a single giant}
+
+For a finite list of nonnegative fractions $s_i$, let $T=\sum_i s_i$, $U=\sum_i s_i^2$ and $s_*=\max_i s_i$, taking zero for the empty list. Then $U\le Ts_*\le T^2$. Whenever $T>0$ we have $0\le T-s_*\le(T^2-U)/T$. Consequently convergence in probability of $T$ to $\theta>0$ and of $U$ to $\theta^2$ forces $s_*\to\theta$ and the sum of the remaining fractions to vanish. At zero use $s_*\le T$.
+
+A weaker hypothesis also suffices. Let $s_i$ now count fractions above a fixed size cutoff $K$ and let $H$ be the sum of squared fractions over all components. In two classes of equal size $m$ one may instead take $H=\sum_C |C_L||C_R|/m^2$, bounded by that square sum by the arithmetic-geometric mean inequality. With $n$ the total population we have $H\le K/n+s_*T$. Suppose $\mathbb E H\to\theta^2$ and for every fixed $\epsilon>0$ one can take $K$ large enough that $T\le\theta+\epsilon$ with high probability. Let $s_1$ denote the largest fraction without a cutoff. If $s_1\le\theta-\delta$ with probability at least $b>0$ along a subsequence, boundedness would give $\limsup\mathbb E H\le(\theta+\epsilon)^2-b\delta(\theta+\epsilon)$ for every sufficiently small fixed $\epsilon$. This is impossible. The matching upper bound follows from $s_1\le T+K/n$. In the two-class case upper bounds $\theta+o_{\Pr}(1)$ for each side separately also give the matching side lower bounds, since their average for the largest component tends to $\theta$.
+\par\endgroup
+
+\medskip\noindent Related study \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A015}{PC-IDP-01-A015}.
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1007/BF01213683}{Bollobas, Grimmett and Janson} \quad {\small\color{muted}\nolinkurl{DOI:10.1007/BF01213683}}
+\item \href{https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf}{Complete-graph benchmark} \quad {\small\color{muted}\nolinkurl{www.statslab.cam.ac.uk} / \nolinkurl{USmeanf.pdf}}
+\item \href{https://arxiv.org/abs/2201.05485}{Large deviations for the mean-field law} \quad {\small\color{muted}\nolinkurl{arXiv:2201.05485}}
+\item \href{https://arxiv.org/abs/2612.19358}{Fixed-degree local convergence} \quad {\small\color{muted}\nolinkurl{arXiv:2612.19358}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Uniqueness by a second moment}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-362}{PC-IDP-01-362}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

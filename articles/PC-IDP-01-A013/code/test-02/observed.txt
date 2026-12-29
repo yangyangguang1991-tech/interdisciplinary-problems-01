@@ -1,0 +1,2 @@
+partition recurrence: 4140 partitions per input; signs and endpoints OK
+uniform connected counts verified 2745995003438988821 48532505376895461077 350363554127435316515 6192298626368348601635

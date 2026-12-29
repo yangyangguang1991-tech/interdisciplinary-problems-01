@@ -1,0 +1,23 @@
+(350000, 450000) records 132 pairs 8778 cumulative 8778 refined 0 unverified 0
+(450000, 490000) records 142 pairs 10153 cumulative 18931 refined 0 unverified 0
+(490000, 510000) records 169 pairs 14365 cumulative 33296 refined 0 unverified 0
+(510000, 522000) records 188 pairs 17766 cumulative 51062 refined 0 unverified 0
+(522000, 531000) records 192 pairs 18528 cumulative 69590 refined 0 unverified 0
+(531000, 537000) records 187 pairs 17578 cumulative 87168 refined 0 unverified 0
+(537000, 543000) records 193 pairs 18721 cumulative 105889 refined 0 unverified 0
+(543000, 549000) records 182 pairs 16653 cumulative 122542 refined 0 unverified 0
+(549000, 556000) records 171 pairs 14706 cumulative 137248 refined 0 unverified 0
+(556000, 565000) records 170 pairs 14535 cumulative 151783 refined 0 unverified 0
+(565000, 585000) records 145 pairs 10585 cumulative 162368 refined 0 unverified 0
+(585000, 610000) records 110 pairs 6105 cumulative 168473 refined 0 unverified 0
+(610000, 700000) records 115 pairs 6670 cumulative 175143 refined 0 unverified 0
+low 0 records 100 pairs 5050 cumulative 180193 refined 0 unverified 0
+low 1 records 103 pairs 5356 cumulative 185549 refined 0 unverified 0
+low 2 records 123 pairs 7626 cumulative 193175 refined 0 unverified 0
+low 3 records 127 pairs 8128 cumulative 201303 refined 0 unverified 0
+low 4 records 131 pairs 8646 cumulative 209949 refined 0 unverified 0
+low 5 records 119 pairs 7140 cumulative 217089 refined 0 unverified 0
+low 6 records 104 pairs 5460 cumulative 222549 refined 0 unverified 0
+low 7 records 109 pairs 5995 cumulative 228544 refined 0 unverified 0
+low 8 records 85 pairs 3655 cumulative 232199 refined 0 unverified 0
+PAIR CERTIFICATE PASSED 232199

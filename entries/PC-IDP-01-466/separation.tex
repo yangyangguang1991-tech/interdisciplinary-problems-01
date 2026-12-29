@@ -1,0 +1,135 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Separated events in finite product spaces}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-466 / Probability theory}{Separated events in finite product spaces and a final matching comparison}
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-466}{Interdisciplinary Problems, Volume I}
+
+\textbf{Abstract.} We bound the probabilities of two events separated by at least two coordinate changes. A secant estimate on sections reduces the problem to an inequality for two adjacent binomial tails. A bound for a conditional mean of a beta law proves this inequality for every finite number of coordinates. For a sampled matching without a gain from a single addition, the result controls the final pair of gain thresholds.
+
+\sloppy
+\section{Separated events in every finite dimension}
+
+Let $A,B$ be events on a product of $d\ge2$ independent finite probability spaces. Suppose every point of $A$ differs from every point of $B$ in at least two coordinates. Write $R_d(p)$ and $U_d(p)$ for the upper tails at $d$ and $d-1$ of a binomial variable with $2d-2$ trials and success probability $p$. Then
+\[
+       \Pr(A)=R_d(p)\quad\Longrightarrow\quad
+       \Pr(B)\le R_d(1-p)=1-U_d(p).
+\]
+We give a direct proof without a finite cutoff. The earlier rational interval calculations provide independent checks in small dimensions.
+
+\paragraph{Changing the trial budget.}
+Write $T_{n,i}(s)=\Pr(\operatorname{Bin}(n,s)\ge i)$. For $n\ge i\ge2$ consider the curve $(A,B)=(T_{n,i-1}(s),T_{n,i}(s))$. At fixed $B$, increasing $n$ can only decrease $A$. Indeed at the same parameter $s$ the point for $n+1$ differs from the old point by $s$ times the vector of masses at $i-2,i-1$ under $n$ trials. The slope of this displacement is $(n-i+2)s/((i-1)(1-s))$, also the derivative ratio for the new curve by differentiating the two tails. This slope increases with $s$ and the first coordinate increases, so the new curve is convex and the old point lies on its tangent. At fixed $A$ the new $B$ is therefore at least the old value, proving the assertion by monotonicity. Endpoints follow by continuity.
+
+\paragraph{Relation to vertex isoperimetry.}
+Replace each atom of a coordinate by an interval of the same probability in a partition of the unit interval, assigning endpoints consistently. The inverse images in the cube preserve both probabilities and differ in at least two coordinates across the two events. This is the axis-disjoint setting of Fernandez, Section 4, which discusses Harper's Hamming graph results and their grid hypotheses. In particular, a reduction to a weighted Hamming ball would give a different route to the bound. If a ball of the same mass has the form of at least $i$ successes out of $d$ at parameter $s$, its closed one-coordinate neighborhood requires at least $i-1$ successes. The corresponding upper bounds on the two masses are then the tails at $i$ for $s$ and $d-i+2$ for $1-s$. For $i=1$ the second event must be null. Otherwise append $d-i$ trials at the first threshold after exchanging the roles of success and failure, and $i-2$ trials at the complementary threshold, matching the fixed tail each time. The neighboring-tail monotonicity in the trial budget enlarges the allowed region. The two thresholds become $d,d$ with $2d-2$ trials. We make no priority claim for this consequence. The following proof uses neither an extremal classification nor a reduction to a particular grid.
+
+\paragraph{The scalar target.}
+Write $j=k+1$, $k\ge1$, $w(t)=t(1-t)$, $C_k=\binom{2k}{k}$ and $f_k(t)=kC_kw(t)^{k-1}$. Differentiating the binomial tails and cancelling successive terms gives
+\[
+ R_j'(t)=t f_k(t),\qquad U_j'(t)=(1-t) f_k(t),\qquad
+ U_j(t)-R_j(t)=C_kw(t)^k.
+\]
+Let $0<u\le1/2$ and $R_j(x)=U_j(y)=u$. Then $y<x$ and $y\le1-x$, the latter by $U_j(1-x)=1-u$. In particular $w(y)\le w(x)$. Define
+\[
+        \lambda=\frac{w(x)^k}{w(y)^k},\qquad p=\frac1{1+\lambda}.
+\]
+The integrals of $t f_k(t)$ and $(1-t)f_k(t)$ from $y$ to $x$ are respectively $C_k w(y)^k$ and $C_k w(x)^k$. Thus $p$ is the mean on that interval with density proportional to $f_k$, so $y<p<x$ and $p\le1/2$. We shall prove
+\[
+       u-\lambda R_j(y)\ge U_{j+1}(p)-\lambda R_{j+1}(p).
+\]
+
+\paragraph{A bound on the right endpoint.}
+We first show $x\le p+w(p)/k$. For $0<a\le1/2$ put $b=1-a$, $c=b-a$, $v=ab$ and
+\[
+     X=a+v/k,\qquad w(Y)=w(X)(a/b)^{1/k},\qquad 0<Y<1/2.
+\]
+This smaller root exists because the multiplier is strictly below one for $a<1/2$ and $X>1/2$ at $a=1/2$. We claim $R_j(X)\ge U_j(Y)$. Both sides tend to zero at the left endpoint. Comparing their derivatives with respect to $a$ reduces to
+\[
+     \frac ba\frac{Y}{1-X}\frac{dX}{da}\ge\frac{dY}{da}
+\]
+by $w(X)^k/w(Y)^k=b/a$. Logarithmic differentiation gives
+\[
+ \frac{1-2Y}{Y(1-Y)}\frac{dY}{da}
+  =\frac{1-2X}{X(1-X)}\frac{dX}{da}+\frac{1}{kv}.
+\]
+Since $dX/da=(k+c)/k$, the required inequality is precisely
+\[
+ \frac{1-2Y}{1-Y}\ge A,\qquad
+ A=\frac ab\left(\frac{1-X}{(k+c)v}+\frac{1-2X}{X}\right).
+\]
+
+\paragraph{Comparison with the smaller root.}
+Set $C=k+c$, $V=k-a$, $J=k+b$, $K=kC$, $N=a(KV+b)$ and $D=bKJ$. Substituting $X=aJ/k$ and $1-X=bV/k$ gives
+\[
+        1-A=N/D,\qquad D+N=kC^2+v .
+\]
+As $N,D>0$, the derivative comparison is equivalent to $Y\le Y_0=N/(D+N)$. Convexity of $\operatorname{arctanh}$ on $[0,1)$ and its value zero at zero give
+\[
+     (a/b)^{1/k}=\exp(-2\operatorname{arctanh}(c)/k)
+              \le\frac{k-c}{k+c}.
+\]
+For the remaining rational comparison use
+\[
+\begin{aligned}
+ &\frac{k^2 C(D+N)^2}{vJ}\left(w(Y_0)-w(X)\frac{k-c}{C}\right)\\
+ &\quad=(KV+b)k^3C^2-V(k-c)(kC^2+v)^2\\
+ &\quad=Vk^2C^3c^2+kC^2b\bigl(k^2-2aV(k-c)\bigr)-V(k-c)v^2 .
+\end{aligned}
+\]
+Indeed the first equality follows by clearing the two denominators and the second uses $k^2-(k-c)C=c^2$. Now
+\[
+ k^2-2aV(k-c)=ck^2+2a(bk-ac)\ge3ak/4
+\]
+since $b\ge1/2$, $ac=a(1-2a)\le1/8$ and $k\ge1$. The positive middle term is at least $3vk^2C^2/4$ while the subtracted term is at most $k^2v^2$ with $v\le1/4$. Thus $w(Y_0)\ge w(Y)$, implying $Y\le Y_0$ since $Y$ lies on the increasing half. Integration proves the claimed comparison along the curve.
+
+At $a=1/2$ we have $Y=1-X$, so $R_j(X)\ge1/2$. Since $X$ increases continuously from zero, we may choose $a$ with $X=x$. Then $U_j(y)=R_j(x)\ge U_j(Y)$, giving $y\ge Y$. Both are at most $1/2$, so $p/(1-p)=w(y)^k/w(x)^k\ge a/b$ and $p\ge a$. Monotonicity of $a+w(a)/k$ on $[0,1/2]$ proves the endpoint estimate.
+
+\paragraph{The integral remainder.}
+After multiplication by $p$, the scalar target compares $\int_0^y(p-t)f_k(t)\,dt$ with $\int_0^p(p-t)f_{k+1}(t)\,dt$. Direct differentiation and $C_{k+1}/C_k=2(2k+1)/(k+1)$ give
+\[
+ f_k(t)-f_{k+1}(t)=\frac{C_k}{k+1}\frac{d^2}{dt^2}w(t)^{k+1}.
+\]
+Integration against $p-t$ from zero to $p$ gives $C_k w(p)^{k+1}/(k+1)$ because both the power and its first derivative vanish at zero. The omitted integral on $[y,p]$ equals $\int_p^x(t-p)f_k(t)\,dt$ by the mean identity. Write $t=p+w(p)z$. The endpoint estimate gives $z\le1/k$ and $w(t)\le w(p)(1+z)$. Hence the omitted part is at most
+\[
+    kC_k w(p)^{k+1}\int_0^{1/k}z(1+z)^{k-1}\,dz
+      =\frac{C_k}{k+1}w(p)^{k+1}.
+\]
+An antiderivative is $(kz-1)(1+z)^k/(k(k+1))$. This proves the scalar target.
+
+\paragraph{Induction.}
+In two coordinates the projections onto each factor are disjoint between the two events. If the projection masses for the first event are $r,s$, the sum of square roots of the event probabilities is at most $\sqrt{rs}+\sqrt{(1-r)(1-s)}\le1$. In passing from $j$ to $j+1$ coordinates, deleting the first leaves disjoint projections. Interchange the events if necessary so the first projection has mass $u\le1/2$. This is legitimate because the conclusion is equivalent to $R_d^{-1}(\Pr(A))+R_d^{-1}(\Pr(B))\le1$. For $u=0$ it is immediate.
+
+On each section at a fixed first coordinate write the probabilities as $\alpha,\beta$. By induction $\beta\le1-U_j(R_j^{-1}(\alpha))$. The function on the right is convex since its slope at $R_j(t)$ is $-(1-t)/t$. Also $\alpha\le u$ and $\beta\le1-u$. The secant from $R_j(y)$ to $R_j(x)$ has slope $-\lambda$ and left value $1-u$, so its extension bounds all sections including the region to the left. Averaging gives
+\[
+           \Pr(B)+\lambda\Pr(A)\le1-u+\lambda R_j(y).
+\]
+The scalar target bounds the right side by the minimum of $1-U_{j+1}(t)+\lambda R_{j+1}(t)$, attained at $t=p$ by differentiation. Evaluate at the parameter fitted to $\Pr(A)$ to finish the induction.
+
+\paragraph{Application to a fixed matching.}
+Take deterministic edges of maximum matching size $d\ge2$ and $m$ independently sampled edges, no one of which alone increases that size. The symmetric difference of a fixed maximum matching and a maximum sampled matching has at least as many disjoint augmenting paths as the gain. Each path uses a matched edge, since a direct edge between uncovered vertices is impossible. It uses at least two sampled edges by the single-addition hypothesis. A gain of $d$ therefore needs $d$ paths, each using exactly one matched edge. Assign every bit incident to an uncovered vertex to the block of the matched edge at its covered end. Assign the other bits arbitrarily. Changing one block leaves at least $d-1$ disjoint augmentations. Thus gain $d$ and gain at most $d-2$ meet the separation hypothesis. Setting $R_d(p)$ equal to the probability of gain $d$ gives probability at least $U_d(p)$ for gain at least $d-1$. This is the last gain comparison with $2d-2$ trials, hence also with $m$ trials if $m\ge2d$ by neighboring-tail monotonicity. For fewer bits the upper event is empty. The argument does not settle all lower thresholds or the unrestricted flow problem.
+
+\section*{Related literature}
+\begin{enumerate}
+\item \href{https://www.sciencedirect.com/science/article/pii/S0166218X99000827}{L. H. Harper, On an isoperimetric problem for Hamming graphs} \quad {\small\color{muted}\textnormal{Discrete Applied Mathematics 95, 285--309}}
+\item \href{https://link.springer.com/article/10.1007/s00454-025-00742-5}{V. Manuel Fernandez, On the l0 Isoperimetric Coefficient for Measurable Sets, Section 4} \quad {\small\color{muted}\textnormal{DOI 10.1007/s00454-025-00742-5}}
+\end{enumerate}
+\textbf{Citation.} Yang-Guang Yang, \emph{Separated events in finite product spaces and a final matching comparison}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-466}{PC-IDP-01-466}, version 1.0.0. Text and data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

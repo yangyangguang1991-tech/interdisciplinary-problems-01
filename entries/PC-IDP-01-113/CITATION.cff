@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-113 / Growth of box susceptibility"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At criticality the cubic box susceptibility satisfies $X_R\\ge cR^{3/2+\\xi}$ for a fixed $\\xi>0$, implying the lower bound with power $4/3$. A reverse block estimate and a fourth-cumulant lower bound compare the truncated bubble with $X_R^2/R^3$. The outer shell supplies a fixed fraction of the bubble."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-113"

@@ -1,0 +1,5 @@
+center 14 coefficients, signs -+++++++++0000
+relative radius 10 strictly increasing on [0,1]
+relative radius 25 strictly increasing on [0,1]
+uniform bracket 11207554721383137 11207554721383138 denominator 1000000000000000000000
+PASS unrestricted coordinates in the stated boxes

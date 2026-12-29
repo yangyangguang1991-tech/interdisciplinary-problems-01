@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-321 / Sparse positive edge covariance"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For fixed $0\\lt q\\lt 1$ and $c\\gt q$ the proposed construction at activity $c/d$ gives a limit for $d^2$ times covariance proportional to $c^2\\theta^4$ times the base determinant. The thinning factor is fourth order for four different endpoints. The prescribed positive edge distance must be maintained in the embedding."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-321"

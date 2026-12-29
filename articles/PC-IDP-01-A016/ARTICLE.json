@@ -1,0 +1,373 @@
+{
+  "id": "PC-IDP-01-A016",
+  "title": "Closure and inclusion in weighted matroids",
+  "type": "Research manuscript",
+  "subjects": [
+    "Matroid theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "summary": "How do rank, dual rank and extreme activities control closure and inclusion covariance? We give a direct determinant expansion and examine the hypotheses of rank-dependent estimates.",
+  "sources": [
+    {
+      "name": "Zhao and Zhou, rank three",
+      "identifier": "arXiv:2611.15512v1#S3",
+      "url": "https://arxiv.org/html/2611.15512v1#S3"
+    },
+    {
+      "name": "Choe and Wagner, binary example",
+      "identifier": "arXiv:math/0307096#page=4",
+      "url": "https://arxiv.org/pdf/math/0307096#page=4"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "van den Berg and Jonasson",
+      "identifier": "arXiv:1105.3862",
+      "url": "https://arxiv.org/abs/1105.3862"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "Zenodo 25149280/files/report_two_port.md",
+      "url": "https://zenodo.org/records/25149280/files/report_two_port.md"
+    },
+    {
+      "name": "Nguyen and Pylyavskyy",
+      "identifier": "arXiv:2507.09520",
+      "url": "https://arxiv.org/abs/2507.09520"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O016"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F016"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-366",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-366",
+      "note": "In the nullity-weighted law the inclusion covariance after adding probes is $-h w_e w_f(P-hN)/Z_+^2$. The two-probe insertion table below separates the parallel nonloop event from the closure covariance."
+    },
+    {
+      "entry_id": "PC-IDP-01-367",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-367",
+      "note": "For $m$ ordinary elements the proposed corner condition is $\\min(w_i,1/w_i)\\le q^{2m}/(6\\cdot4^m)$ everywhere. Under this condition the closure covariance is proposed nonnegative and the inclusion covariance nonpositive. Weak and strong elements may occur together."
+    },
+    {
+      "entry_id": "PC-IDP-01-368",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-368",
+      "note": "At such a corner strict inclusion negativity is proposed to require and follow from a common circuit. Strict closure positivity also requires both probes spanned by the ordinary set. Without a common circuit the components factorize. An unspanned probe has identically zero closure indicator."
+    },
+    {
+      "entry_id": "PC-IDP-01-369",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-369",
+      "note": "The proposed support reduction deletes unretained weak elements and contracts unretained strong elements. After variable inversion every remaining support of a nonzero monomial must contain a minimal witness for the corresponding polynomial. Establish this separately for $N,P,D$."
+    },
+    {
+      "entry_id": "PC-IDP-01-370",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-370",
+      "note": "For a minimal weak crossing witness the retained elements and probes form a circuit. The reduced square-free coefficients of $P,D$ are proposed to equal one. A parallel nonloop pair after contraction comes from a circuit contained in the contracted set and the two probes. Minimality excludes extraneous elements."
+    },
+    {
+      "entry_id": "PC-IDP-01-371",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-371",
+      "note": "The proposed minimal witness for reachable closure consists of an independent set covered by two overlapping fundamental circuit supports. The two supports must meet. If they were disjoint, the dependence of the tests would split. The reduced target coefficient is one."
+    },
+    {
+      "entry_id": "PC-IDP-01-372",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-372",
+      "note": "In a proposed minimal mixed witness adjoining each surviving strong element to all weak elements gives a basis. The two probes together with the weak elements must supply the unique common circuit under this reduction. Minimality is used for both deletion and contraction."
+    },
+    {
+      "entry_id": "PC-IDP-01-373",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-373",
+      "note": "The proposed mixed-witness reduction orders the spoke supports by inclusion. Contract all but one of the relevant weak elements and inspect the rank-two minor. Incomparable supports would leave a common circuit after a forbidden contraction."
+    },
+    {
+      "entry_id": "PC-IDP-01-374",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-374",
+      "note": "Nested supports are represented by prefixes of a path and spokes from one hub. To certify a matroid representation one must check ranks on all subsets. The argument is local to a reduced witness and does not assume graphic representability of the parent."
+    },
+    {
+      "entry_id": "PC-IDP-01-375",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-375",
+      "note": "With $b$ retained strong elements of rank $k$ in the reduced minor the proposed square-free coefficient of the normalized crossing polynomial is $q^{b-k}$. The crossing sample uses the path and avoids every spoke. Keep the normalization from contracting the complementary elements."
+    },
+    {
+      "entry_id": "PC-IDP-01-376",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-376",
+      "note": "For strong spokes at $k$ distinct positions the proposed limiting ratio $1-(1-q)C/p$ is $q^k$. Here $C$ is closure covariance and $p$ is parallel-nonloop probability. Distinct positions, rather than the total spoke multiplicity, determine this exponent."
+    },
+    {
+      "entry_id": "PC-IDP-01-377",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-377",
+      "note": "The proposed relative remainder bound is $3\\cdot4^m\\epsilon/q^{2m}$ after inversion of strong variables. Assign each nonminimal term to one contained minimal monomial. Extract one additional factor at most $\\epsilon$ without comparing different small coordinates."
+    },
+    {
+      "entry_id": "PC-IDP-01-378",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-378",
+      "note": "The proposed vertex rule puts exponent two on discarded strong elements, one on retained witnesses and zero elsewhere. The supports come from minimal witnesses in every sign orthant. The reverse direction requires an exposing functional for each proposed vertex."
+    },
+    {
+      "entry_id": "PC-IDP-01-379",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-379",
+      "note": "In the all-weak case the proposed initial closure supports are minimal trees whose two probe paths share an edge. In the all-strong connected case they are minimal cuts separating both pairs. The graph interpretation uses paths for closure and the two complementary exponent conventions. A minimal edge set need not have least cardinality."
+    },
+    {
+      "entry_id": "PC-IDP-01-380",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-380",
+      "note": "Under the mixed-activity and free-rank hypotheses in this study, the joint law of the span indicators dominates the product law of the same marginals on supermodular tests. The sign theorem persists in the minors used for single-element conditioning. The two marginal vectors are ordered. The multilinear expectation is convex on their connecting segment by its mixed second derivatives."
+    },
+    {
+      "entry_id": "PC-IDP-01-381",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-381",
+      "note": "When the strong set is independent the proposed closure coefficient estimate is uniform down to $q=0$. A zero-nullity sample has no power loss. This is a closure comparison for independent sets and forests and does not supply every edge sign at arbitrary weights."
+    },
+    {
+      "entry_id": "PC-IDP-01-382",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-382",
+      "note": "The recorded rational test covers 6096 corners, 65684 minimal coefficients and 32784 witnesses retaining strong elements. Expansion uses two samples at each of two rational cluster weights. Agreement checks those instances only."
+    },
+    {
+      "entry_id": "PC-IDP-01-383",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-383",
+      "note": "For rank $r\\ge1$ put $K=6\\cdot14^r r!$. The proposed bound $0\\lt 1-q\\le1/(2\\sqrt{rK})$ gives $D\\succeq P/4$ coefficientwise. The constant depends on the rank rather than the ground-set size. The coloring estimate is the main unverified input to the implication below."
+    },
+    {
+      "entry_id": "PC-IDP-01-384",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-384",
+      "note": "The analogous sufficient interval may use the dual rank by complementing both probe indicators. The joint determinant retains its sign. The ordinary exponents in the quadratic expression change from $j$ to $2-j$ along with positive rescalings."
+    },
+    {
+      "entry_id": "PC-IDP-01-385",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-385",
+      "note": "For an $n$-vertex graph the proposed sufficient range is $0\\lt 1-q\\le1/(2\\cdot8^{n-1}\\sqrt{n-1})$ for $n\\ge2$. The graph coloring bound uses $64^r$ and $r\\le n-1$. Parallel classes require a separate restoration after simplification."
+    },
+    {
+      "entry_id": "PC-IDP-01-386",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-386",
+      "note": "After deleting exponent-zero elements and contracting doubled elements, every remaining ordinary element is in exactly one of the two samples. The sum of nullities fixes the weight of a coloring. A positive parallel count is equivalent to a common circuit in the reduced problem."
+    },
+    {
+      "entry_id": "PC-IDP-01-387",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-387",
+      "note": "There is a unique largest ordinary flat spanned by both its red and its blue elements. Start with the whole ordinary set. Intersect the two internal closures at each step. Monotonicity prevents removal of a qualifying flat and finiteness gives a fixed point."
+    },
+    {
+      "entry_id": "PC-IDP-01-388",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-388",
+      "note": "With the maximal flat and its coloring fixed, the quotient has no nonempty doubly spanned flat. Lift a putative quotient flat to obtain a larger one. Both colors already span the contracted set, so each rank splits by the contraction identity."
+    },
+    {
+      "entry_id": "PC-IDP-01-389",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-389",
+      "note": "When the reduced probes are in different direct summands, exchanging the colors on the second summand cancels the signed contribution at each rank sum. The first indicator is unchanged and the second difference reverses sign. The sum of ranks is invariant under the exchange."
+    },
+    {
+      "entry_id": "PC-IDP-01-390",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-390",
+      "note": "The proposed number of nonparallel elements whose contraction destroys every common circuit is at most the current rank. The proposed proof uses a common circuit basis and a nested chain of distinct nonempty supports. Such a strict chain has length at most the basis size."
+    },
+    {
+      "entry_id": "PC-IDP-01-391",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-391",
+      "note": "A reduced coloring on a nonempty ordinary restriction has a color that fails to span. Otherwise the whole restriction is doubly spanned. Descending through a hyperplane containing the deficient color gives a monochromatic outer layer."
+    },
+    {
+      "entry_id": "PC-IDP-01-392",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-392",
+      "note": "The proposed encoding contracts safe representatives and records the parallel class of each blocking representative. Decoding must recover the hyperplane avoiding the probes and the original coloring. A flag count without this recovery can undercount preimages."
+    },
+    {
+      "entry_id": "PC-IDP-01-393",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-393",
+      "note": "The proposed bound for rank $k$ and $d$ missing elements in the fixed hyperplane is $\\binom{d+k}{k}$. Scan in a fixed order and store decisions only when rank could rise. Every accepted rise consumes one of the $k$ places. A skipped candidate consumes a missing element."
+    },
+    {
+      "entry_id": "PC-IDP-01-394",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-394",
+      "note": "The proposed number of retained colorings is at most $6\\cdot14^r r!$ times the crossing count. The estimate sums over hyperplanes using a negative-binomial series and requires a lower count of crossing colorings for a fixed basis."
+    },
+    {
+      "entry_id": "PC-IDP-01-395",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-395",
+      "note": "Allow either pairing and minimize total length among disjoint crossing path pairs. Each path is induced and an outside vertex has at most three neighbors on it. A chord or two neighbors more than two steps apart allow a shortcut that leaves the other path untouched."
+    },
+    {
+      "entry_id": "PC-IDP-01-396",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-396",
+      "note": "The proposed count of ordinary edge classes touching the paths is at most $6r$. Two crossing edges in reverse order allow a tail exchange. Minimality bounds the total separation of their positions by two before counting the classes."
+    },
+    {
+      "entry_id": "PC-IDP-01-397",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-397",
+      "note": "The proposed graph preimage count is at most $64^r$ for each selected crossing coloring. Color the two paths red and other incident edges blue. If the touched classes number at most $6r$ and the outside data are recovered, there are at most $2^{6r}$ choices."
+    },
+    {
+      "entry_id": "PC-IDP-01-398",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-398",
+      "note": "The proposed signed coloring sum at $q=1$ lies between zero and $2^{r-1}J$ where $J$ counts crossings. Use disjoint witnesses for separated nonspanning events and group the remaining colorings by the first hyperplane avoiding both probes. Reimer's inequality applies to the product measure."
+    },
+    {
+      "entry_id": "PC-IDP-01-399",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-399",
+      "note": "The proposed coefficient ratio in absolute value is bounded by $2^{r-1}+(q^{-r}-1)K$. Subtract the smallest sample weight, apply the independent estimate to its constant part and bound the difference by the retained coloring count."
+    },
+    {
+      "entry_id": "PC-IDP-01-400",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-400",
+      "note": "For the rank or dual-rank condition imposed on the enlarged matroid the proposed comparison holds for any finite list of closure indicators. The rank condition must be preserved at every deletion and contraction in the conditional induction. Marginals remain those of the given indicators."
+    },
+    {
+      "entry_id": "PC-IDP-01-401",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-401",
+      "note": "In the proposed interval strict positivity is equivalent to a common circuit together with ordinary span of both tests. For the positive direction the suggested construction extends the ordinary part of a common circuit to a basis and seeks a simultaneous pivotal element."
+    },
+    {
+      "entry_id": "PC-IDP-01-402",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-402",
+      "note": "The proposed comparison persists along arbitrary finite two-sums when every block including its virtual element satisfies the all-weight edge sign. For probes on one side eliminate the remote network. For separated probes multiply the two determinants with the interface normalization."
+    },
+    {
+      "entry_id": "PC-IDP-01-403",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-403",
+      "note": "In a seven-vertex example the proposed coefficient bound has left side 9 and right side 6. The eight ordinary edges and three probes are specified below. A direct enumeration of all 256 subsets refutes the termwise strengthening."
+    },
+    {
+      "entry_id": "PC-IDP-01-404",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-404",
+      "note": "The reported computation covers 61749 coefficients, 390272 sample pairs and 195059 encodings on seven instances. The reconstruction, blocking classes and rank-wise cancellation are tested on that input family. The general preimage estimate needs an argument beyond enumeration."
+    },
+    {
+      "entry_id": "PC-IDP-01-405",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-405",
+      "note": "Set $c_0=q^5/4$, $\\lambda=c_0^{m+1}q^{4m}/(6\\cdot8^m)$ and iterate $\\delta\\mapsto\\lambda\\delta^{5m}$ from one for $m+1$ steps. Ordinary coordinates with $\\min(w,1/w)$ above the final threshold form the free set. The recursion admits evaluation in logarithms."
+    },
+    {
+      "entry_id": "PC-IDP-01-406",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-406",
+      "note": "For arbitrary $0\\lt q\\lt 1$ the proposed mixed-boundary result gives nonpositive inclusion covariance if the free set has rank at most three. Essential operations reduce to smaller minors across two-separations. The free-set rank bound passes to the local interiors. The rank-three base uses the sum of squares of Zhao and Zhou after simplification."
+    },
+    {
+      "entry_id": "PC-IDP-01-407",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-407",
+      "note": "For free rank at most $d\\ge4$ the proposed condition adds $1-q\\le1/(2\\sqrt{6d\\,14^d d!})$. The rank bound counts both probes on the terminal minor. The essential-operation argument brings the rank of this minor within the free-rank budget. A uniform positive leading contribution then dominates all terms involving further boundary variables."
+    },
+    {
+      "entry_id": "PC-IDP-01-408",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-408",
+      "note": "If every weak deletion and every strong contraction destroys all common circuits, every crossing sample contains all weak and no strong elements. An omitted weak element would allow deletion without affecting the crossing. A selected strong element could be contracted first. Either contradicts necessity."
+    },
+    {
+      "entry_id": "PC-IDP-01-409",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-409",
+      "note": "The proposed virtual-element description subtracts the product of the two interface-span indicators from the sum of the local ranks. The interface has connectivity one. The local dependence must be realized by an actual minor when a free-rank hypothesis is used."
+    },
+    {
+      "entry_id": "PC-IDP-01-410",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-410",
+      "note": "Across a two-separation put $K=1-(1-q)v_Lu_R$ for interface probabilities. The proposed crossing probability and the ratio $D/P$ each compose by product divided by $K$. The ratio requires positive crossing probability. Essential operations must be inherited by the corresponding local test."
+    },
+    {
+      "entry_id": "PC-IDP-01-411",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-411",
+      "note": "The effective virtual weight is $\\alpha/(1-\\alpha)$ for remote span probability $\\alpha\\lt 1$. A necessary weak or strong operation forces the corresponding virtual behavior. If all remote elements are free the minor realization must preserve the rank bound."
+    },
+    {
+      "entry_id": "PC-IDP-01-412",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-412",
+      "note": "The proposed induction gives $D/P\\ge(q^5/4)^m$ when a common circuit exists and every external operation is essential. The base case requires a quantitative rank-three inequality. In a larger inseparable block no external operation may remain essential."
+    },
+    {
+      "entry_id": "PC-IDP-01-413",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-413",
+      "note": "For a simple matroid of rank three, distinct probes, positive ordinary weights and $0<q<1$, the decomposition of Zhao and Zhou implies $D\\ge q^5P$. If $P>0$, this gives $D/P\\ge q^5$. The argument compares the residual polynomial of degree at most two in $q$ with its value at one and tracks the scaling of the variables."
+    },
+    {
+      "entry_id": "PC-IDP-01-414",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-414",
+      "note": "Use binary columns $1,2,4,8,3,5,9,14$ and test columns $1,14$. With $q=t^2$ and all weights $1/t$ the probes have positive inclusion covariance for sufficiently small $t\\gt 0$. The six ordinary columns have rank four. The example is the classical binary matroid $S_8$, so it cannot be used to disprove a graph connectivity statement."
+    },
+    {
+      "entry_id": "PC-IDP-01-415",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-415",
+      "note": "The transition occurs at the square of a number strictly between $0.34809158$ and $0.34809159$. The quintic factor below is strictly decreasing for $t\\gt 0$ and has opposite signs at the two rational endpoints. The determinant orientation is joint minus product."
+    },
+    {
+      "entry_id": "PC-IDP-01-416",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-416",
+      "note": "The proposed multivariate closure comparison uses rank preservation after moving a coordinate into the probe list and applying further minors. With the conditioning hypotheses verified this would transfer the two-probe sign by induction. It is not a general all-weight statement."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

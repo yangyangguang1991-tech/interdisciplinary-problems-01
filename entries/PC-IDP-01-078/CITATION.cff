@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-078 / Half-density in even groups"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a finite abelian group of order $2m$ any sum-dominant set has size at most $m$. At half density, pass to the quotient by the period subgroup and choose one point from each involution pair there, subject to the sum tests. For a missing difference $d$, $A$ and $A+d$ must be disjoint. At equality $A+2d=A$. The quotient by periods must be handled before counting directions."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-078"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-452 / The tangent obtained by adding one trial"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The line through the two successive points of the $n$-trial sequence at a fixed success probability strictly between zero and one is tangent to the adjacent-tail curve for $n+1$ trials. Successive binomial masses give the slope. Conditioning the added trial on its outcome gives a convex combination of the two points with exactly that slope at the point of contact."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-452"

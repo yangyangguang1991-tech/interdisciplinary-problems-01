@@ -1,0 +1,47 @@
+{
+  "id": "PC-IDP-01-166",
+  "title": "A strip bound for the period difference",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Mathematical physics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For the stated pair in the specified normalization, $P_+-P_-\\gt 2^{-295}$. The strip from $-26$ to $65/32$ gives weights $161/897$ and $736/897$ at $-3$. Raising to the power 897 and using the strict lower bound at this point yields the exponent 295. The rational computations check the finite steps of the argument.",
+  "sources": [
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O009"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F009"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

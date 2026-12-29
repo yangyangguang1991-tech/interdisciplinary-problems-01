@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-464 / Enumeration of binary distance laws"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The exact tests cover 4096 labelled digraphs on four vertices, 1024 undirected graphs on five and 108 additional networks with a prescribed path. One weight vector is used per graph. The three batches contain 631418 edge states altogether. A dyadic lower bound on the matching parameter gives 1897 nontrivial integer comparisons. A separate exploration checks 20631 internal nodes in 1573 trees."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-464"

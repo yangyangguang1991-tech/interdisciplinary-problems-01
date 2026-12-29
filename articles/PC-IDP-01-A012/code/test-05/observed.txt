@@ -1,0 +1,2 @@
+bases 924 full rank 494 feasible vertices 28
+oriented 116 endpoints 23 41 transitions 623 320

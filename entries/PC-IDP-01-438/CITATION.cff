@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-438 / Why the boundary order matters"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The multi-terminal lattice inequality fails for an arbitrary prescribed order of the terminals. In the order $0,1,2,3$ use only unit edges $02,13$. Heights $1100$ and $0110$ give feasible demands. Their meet and join violate conservation on the pair $02$. A zero-capacity connecting edge makes the graph connected without changing feasibility. The two-terminal question survives this test."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-438"

@@ -1,0 +1,5 @@
+i 1 connected, two forests 8 8
+i 2 connected, two forests 8 8
+rank upper bound 7979151437161191787500 < 2^73
+max at 2 strip: lower > 2^-102, left < 2^184, gap > 2^-300 given analytic inputs
+PASS finite checks only

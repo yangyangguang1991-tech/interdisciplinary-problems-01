@@ -1,0 +1,10 @@
+d c rows columns u left right compatible
+1 1 MSS SSM 0 6 6 0
+1 1 SSM MSS 0 6 6 0
+1 1 SSS SSS 0 9 9 3
+First-layer profiles: 60
+Surviving pairs before common scaling: 3
+Common representative in LUVF order:
+VULF UVFL LUVF/LVUF
+FLUV LUVF/LVUF UVFL
+LUVF/LVUF FLUV LFVU

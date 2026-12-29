@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-300 / Tuning the edge from six to two"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Vary only the activity of $62$. The proposed optimized threshold satisfies $11207554721208725\\lt 10^{21}q_*\\lt 11207554721208726$. The determinant is quadratic in that activity. Below the threshold positive covariance lies between two positive independence roots. The coalescence test must also check positivity of the double root."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-300"

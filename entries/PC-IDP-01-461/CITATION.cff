@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-461 / The sharp uniform binomial budget"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For reachable graphs with $m\\ge1$ independent binary edge lengths, the smallest universal number of trials is exactly $m$ at every threshold $1\\le k\\le m$. The zero child of a query cannot be a strict improvement if it is a miss leaf. The remaining asymmetric case uses a tangent at the binomial contact point or at the smaller child mean. Interpolating again at the inherited record proves the internal-node induction. Equal-parameter chains force sharpness."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-461"

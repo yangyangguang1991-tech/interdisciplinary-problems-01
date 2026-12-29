@@ -1,0 +1,4 @@
+Terminal laws 3044
+Ordered cases with positive smaller attachment 1240
+Cases certified by the tree bound 1122
+Certified cases with strictly positive wiring gain 1122

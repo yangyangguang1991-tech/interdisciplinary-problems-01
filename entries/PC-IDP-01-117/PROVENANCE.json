@@ -1,0 +1,125 @@
+{
+  "record": "PC-IDP-01-117 / One arm and large clusters",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-117",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Huang, fourth cumulants",
+      "identifier": "Hexagon 2612.01421v1",
+      "url": "https://hexagonmath.org/2612.01421v1"
+    },
+    {
+      "name": "Huang, formalization scope",
+      "identifier": "github.com / 96841832012377d913a7efc64ff3b40469",
+      "url": "https://github.com/tzu-chen/ising-fourth-cumulant/tree/96841832012377d913a7efc64ff3b40469050c57"
+    },
+    {
+      "name": "Duminil-Copin and Panis",
+      "identifier": "arXiv:2404.05700#page=5",
+      "url": "https://arxiv.org/pdf/2404.05700#page=5"
+    },
+    {
+      "name": "Qiu, rotational estimates",
+      "identifier": "arXiv:2611.35889v1",
+      "url": "https://arxiv.org/abs/2611.35889v1"
+    },
+    {
+      "name": "Pei, arm probabilities",
+      "identifier": "arXiv:2612.12311",
+      "url": "https://arxiv.org/pdf/2612.12311"
+    },
+    {
+      "name": "Aizenman and Duminil-Copin",
+      "identifier": "arXiv:1912.07973",
+      "url": "https://arxiv.org/pdf/1912.07973"
+    },
+    {
+      "name": "Jiang and Newman",
+      "identifier": "arXiv:2210.03602#page=6",
+      "url": "https://arxiv.org/pdf/2210.03602#page=6"
+    },
+    {
+      "name": "Camia, Jiang and Newman, correction",
+      "identifier": "arXiv:2611.09151",
+      "url": "https://arxiv.org/abs/2611.09151"
+    },
+    {
+      "name": "Nihilist Narwhal, all-scale comparison",
+      "identifier": "Hexagon 2612.01832v1",
+      "url": "https://hexagonmath.org/2612.01832v1"
+    },
+    {
+      "name": "Goel, external fields",
+      "identifier": "Hexagon 2612.03270v1",
+      "url": "https://hexagonmath.org/2612.03270v1"
+    },
+    {
+      "name": "Zero-field construction",
+      "identifier": "Hexagon 2612.02399v1",
+      "url": "https://hexagonmath.org/2612.02399v1"
+    },
+    {
+      "name": "Relative bubble growth",
+      "identifier": "Hexagon 2612.02410v1",
+      "url": "https://hexagonmath.org/2612.02410v1"
+    },
+    {
+      "name": "Branden, Theorem 5.6",
+      "url": "https://arxiv.org/abs/math/0605678",
+      "identifier": "arXiv:math/0605678"
+    },
+    {
+      "name": "Wagner and Wei, A criterion for the half-plane property",
+      "url": "https://arxiv.org/abs/0709.1269",
+      "identifier": "arXiv:0709.1269"
+    },
+    {
+      "name": "Lee and Yang, multivariate disk theorem, exposition by Sinclair",
+      "url": "https://people.eecs.berkeley.edu/~sinclair/cs294/n19.pdf#page=4",
+      "identifier": "Lecture 19"
+    },
+    {
+      "name": "Li, Mei and Xia, Theorem 1.1 and Sections 2 and 3",
+      "url": "https://arxiv.org/pdf/2612.27027v1#page=1",
+      "identifier": "arXiv:2612.27027v1"
+    },
+    {
+      "name": "Wang, strict infrared decay and Theorem A",
+      "url": "https://hexagonmath.org/2612.02303v2",
+      "identifier": "Hexagon 2612.02303v2"
+    },
+    {
+      "name": "Huebner, relative bubble growth and attribution",
+      "url": "https://hexagonmath.org/2612.02410v2",
+      "identifier": "Hexagon 2612.02410v2"
+    },
+    {
+      "name": "Goel, magnetic mass and fields",
+      "url": "https://hexagonmath.org/2612.03270v2",
+      "identifier": "Hexagon 2612.03270v2"
+    },
+    {
+      "name": "van Engelenburg, Garban, Panis and Severo, Eq. (4.101)",
+      "url": "https://arxiv.org/pdf/2510.23423#page=36",
+      "identifier": "arXiv:2510.23423"
+    },
+    {
+      "name": "Dembo and Montanari, GHS inequality",
+      "url": "https://projecteuclid.org/journals/annals-of-applied-probability/volume-20/issue-2/Ising-models-on-locally-tree-like-graphs/10.1214/09-AAP627.pdf#page=9",
+      "identifier": "Ann. Appl. Probab. 20"
+    },
+    {
+      "name": "Huang, zero field and critical powers",
+      "url": "https://hexagonmath.org/2612.02399v2",
+      "identifier": "Hexagon 2612.02399v2"
+    },
+    {
+      "name": "Goel, magnetic field and assumptions",
+      "url": "https://hexagonmath.org/2612.03270v3",
+      "identifier": "Hexagon 2612.03270v3"
+    }
+  ]
+}

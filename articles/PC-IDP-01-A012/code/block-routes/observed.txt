@@ -1,0 +1,2 @@
+Direct insertions 36 shared routes 16
+PASS exact identities on the indicated weighted examples

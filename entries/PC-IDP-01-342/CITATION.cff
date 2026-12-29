@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-342 / A small-graph limit near independence"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Writing $z=n/(1+v)^{d/2}$ the proposed total variation error is $O(z^2)$ as $z$ tends to zero, uniformly for bounded nonnegative cluster weight. A reliability estimate must control the cluster-weight tilt as well as the disconnection probability, especially above one."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-342"

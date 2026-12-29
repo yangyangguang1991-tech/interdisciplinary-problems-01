@@ -1,0 +1,770 @@
+{
+  "record": "Interdisciplinary Problems, Volume I",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    },
+    {
+      "name": "Cambie, Gao, Kim and Liu, Conjecture 1.1 and Section 7",
+      "identifier": "arXiv:2308.03748#page=9",
+      "url": "https://arxiv.org/pdf/2308.03748#page=9"
+    },
+    {
+      "name": "Journal version",
+      "identifier": "DOI:10.4064/aa231107-13-9",
+      "url": "https://doi.org/10.4064/aa231107-13-9"
+    },
+    {
+      "name": "Glaudo and Kravitz, reconstruction",
+      "identifier": "arXiv:2305.11062",
+      "url": "https://arxiv.org/abs/2305.11062"
+    },
+    {
+      "name": "Schaeffer, Entire Functions, Theorem 3",
+      "identifier": "msp.org / pjm-v6-n2-p14-s.pdf",
+      "url": "https://msp.org/pjm/1956/6-2/pjm-v6-n2-p14-s.pdf"
+    },
+    {
+      "name": "Jamar Johnson, composite shift",
+      "identifier": "Zenodo 24753024",
+      "url": "https://zenodo.org/records/24753024"
+    },
+    {
+      "name": "Jamar Johnson, classification",
+      "identifier": "Zenodo 24755355",
+      "url": "https://zenodo.org/records/24755355"
+    },
+    {
+      "name": "Jamar Johnson, counting",
+      "identifier": "Zenodo 24755584",
+      "url": "https://zenodo.org/records/24755584"
+    },
+    {
+      "name": "Jamar Johnson, thresholds",
+      "identifier": "Zenodo 24757927",
+      "url": "https://zenodo.org/records/24757927"
+    },
+    {
+      "name": "Jamar Johnson, shift four",
+      "identifier": "Zenodo 24756450",
+      "url": "https://zenodo.org/records/24756450"
+    },
+    {
+      "name": "Jamar Johnson, shift five",
+      "identifier": "Zenodo 24753738",
+      "url": "https://zenodo.org/records/24753738"
+    },
+    {
+      "name": "Jamar Johnson, shift six",
+      "identifier": "Zenodo 24756183",
+      "url": "https://zenodo.org/records/24756183"
+    },
+    {
+      "name": "Jamar Johnson, shift seven",
+      "identifier": "Zenodo 24754114",
+      "url": "https://zenodo.org/records/24754114"
+    },
+    {
+      "name": "Jamar Johnson, even shifts",
+      "identifier": "Zenodo 24755784",
+      "url": "https://zenodo.org/records/24755784"
+    },
+    {
+      "name": "Jamar Johnson, shift ten",
+      "identifier": "Zenodo 25127093",
+      "url": "https://zenodo.org/records/25127093"
+    },
+    {
+      "name": "Jamar Johnson, even-group chains",
+      "identifier": "Zenodo 24760785",
+      "url": "https://zenodo.org/records/24760785"
+    },
+    {
+      "name": "Lin and Li",
+      "identifier": "arXiv:2607.27199v1",
+      "url": "https://arxiv.org/html/2607.27199v1"
+    },
+    {
+      "name": "Penman and Wells",
+      "identifier": "math.colgate.edu / n57.pdf",
+      "url": "https://math.colgate.edu/~integers/n57/n57.pdf"
+    },
+    {
+      "name": "Penman and Wells, existence",
+      "identifier": "DOI:10.4064/aa165-4-6",
+      "url": "https://doi.org/10.4064/aa165-4-6"
+    },
+    {
+      "name": "Zhao, Section 5",
+      "identifier": "arXiv:0911.2288",
+      "url": "https://arxiv.org/abs/0911.2288"
+    },
+    {
+      "name": "Matolcsi and Vinuesa",
+      "identifier": "arXiv:0907.1379",
+      "url": "https://arxiv.org/abs/0907.1379"
+    },
+    {
+      "name": "Constant 1a, maintained problem page",
+      "identifier": "teorth.github.io / 1a.html",
+      "url": "https://teorth.github.io/optimizationproblems/constants/1a.html"
+    },
+    {
+      "name": "Wootters and Fields",
+      "identifier": "DOI:10.1016/0003-4916%2889%2990322-9",
+      "url": "https://doi.org/10.1016/0003-4916%2889%2990322-9"
+    },
+    {
+      "name": "Amburg, Sharma, Sussman and Wootters",
+      "identifier": "arXiv:1407.4074",
+      "url": "https://arxiv.org/abs/1407.4074"
+    },
+    {
+      "name": "Howard",
+      "identifier": "arXiv:1501.05319#page=2",
+      "url": "https://arxiv.org/pdf/1501.05319#page=2"
+    },
+    {
+      "name": "Fiorentino and Weigert",
+      "identifier": "arXiv:2209.09817#page=2",
+      "url": "https://arxiv.org/pdf/2209.09817#page=2"
+    },
+    {
+      "name": "Katz, Theorem 8.1, proof by Evans",
+      "identifier": "web.math.princeton.edu / page=25",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=25"
+    },
+    {
+      "name": "Katz, Theorem 10.2",
+      "identifier": "web.math.princeton.edu / page=36",
+      "url": "https://web.math.princeton.edu/~nmk/wootters58.pdf#page=36"
+    },
+    {
+      "name": "Wu, Yu and Molmer",
+      "identifier": "arXiv:0811.2298",
+      "url": "https://arxiv.org/abs/0811.2298"
+    },
+    {
+      "name": "Dongwei Li on prime dimensions",
+      "identifier": "arXiv:2609.16030",
+      "url": "https://arxiv.org/abs/2609.16030"
+    },
+    {
+      "name": "Dias da Silva and Hamidoune, restricted sums",
+      "url": "https://doi.org/10.1112/blms/26.2.140",
+      "identifier": "Bull. London Math. Soc. 26"
+    },
+    {
+      "name": "Open Quantum Problems, dimension-five comparison",
+      "url": "https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-07-literature-update.md",
+      "identifier": "Bruneton project review"
+    },
+    {
+      "name": "Average coherence for random pure states",
+      "url": "https://arxiv.org/pdf/1509.08939#page=3",
+      "identifier": "arXiv:1509.08939"
+    },
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    },
+    {
+      "name": "Yaoran Yang and Yutong Zhang, conditional resampling",
+      "identifier": "Hexagon 2612.01413v1",
+      "url": "https://hexagonmath.org/pdf/2612.01413v1"
+    },
+    {
+      "name": "Yang and Zhang, data and multipliers",
+      "identifier": "Hexagon src/2612.01413v1/files",
+      "url": "https://hexagonmath.org/src/2612.01413v1/files"
+    },
+    {
+      "name": "Tomas Correia",
+      "identifier": "Zenodo 25113498",
+      "url": "https://zenodo.org/records/25113498"
+    },
+    {
+      "name": "Christopher D. Long, frequency bound",
+      "identifier": "Hexagon 2612.01607v1",
+      "url": "https://hexagonmath.org/2612.01607v1"
+    },
+    {
+      "name": "Bogdan Dumitru, An improved frequency bound for union-closed families",
+      "identifier": "Hexagon 2612.04815v1",
+      "url": "https://hexagonmath.org/2612.04815v1"
+    },
+    {
+      "name": "Long, ordered certificate data",
+      "identifier": "github.com / ordered",
+      "url": "https://github.com/long-mathematics/frankl-union-closed-sets/tree/0627682bf65b690c6fbf98aa0209867e76c157a8/research/frequency/resampling/mixture/ordered"
+    },
+    {
+      "name": "Huang, fourth cumulants",
+      "identifier": "Hexagon 2612.01421v1",
+      "url": "https://hexagonmath.org/2612.01421v1"
+    },
+    {
+      "name": "Huang, formalization scope",
+      "identifier": "github.com / 96841832012377d913a7efc64ff3b40469",
+      "url": "https://github.com/tzu-chen/ising-fourth-cumulant/tree/96841832012377d913a7efc64ff3b40469050c57"
+    },
+    {
+      "name": "Duminil-Copin and Panis",
+      "identifier": "arXiv:2404.05700#page=5",
+      "url": "https://arxiv.org/pdf/2404.05700#page=5"
+    },
+    {
+      "name": "Qiu, rotational estimates",
+      "identifier": "arXiv:2611.35889v1",
+      "url": "https://arxiv.org/abs/2611.35889v1"
+    },
+    {
+      "name": "Pei, arm probabilities",
+      "identifier": "arXiv:2612.12311",
+      "url": "https://arxiv.org/pdf/2612.12311"
+    },
+    {
+      "name": "Aizenman and Duminil-Copin",
+      "identifier": "arXiv:1912.07973",
+      "url": "https://arxiv.org/pdf/1912.07973"
+    },
+    {
+      "name": "Jiang and Newman",
+      "identifier": "arXiv:2210.03602#page=6",
+      "url": "https://arxiv.org/pdf/2210.03602#page=6"
+    },
+    {
+      "name": "Camia, Jiang and Newman, correction",
+      "identifier": "arXiv:2611.09151",
+      "url": "https://arxiv.org/abs/2611.09151"
+    },
+    {
+      "name": "Nihilist Narwhal, all-scale comparison",
+      "identifier": "Hexagon 2612.01832v1",
+      "url": "https://hexagonmath.org/2612.01832v1"
+    },
+    {
+      "name": "Goel, external fields",
+      "identifier": "Hexagon 2612.03270v1",
+      "url": "https://hexagonmath.org/2612.03270v1"
+    },
+    {
+      "name": "Zero-field construction",
+      "identifier": "Hexagon 2612.02399v1",
+      "url": "https://hexagonmath.org/2612.02399v1"
+    },
+    {
+      "name": "Relative bubble growth",
+      "identifier": "Hexagon 2612.02410v1",
+      "url": "https://hexagonmath.org/2612.02410v1"
+    },
+    {
+      "name": "Branden, Theorem 5.6",
+      "url": "https://arxiv.org/abs/math/0605678",
+      "identifier": "arXiv:math/0605678"
+    },
+    {
+      "name": "Wagner and Wei, A criterion for the half-plane property",
+      "url": "https://arxiv.org/abs/0709.1269",
+      "identifier": "arXiv:0709.1269"
+    },
+    {
+      "name": "Lee and Yang, multivariate disk theorem, exposition by Sinclair",
+      "url": "https://people.eecs.berkeley.edu/~sinclair/cs294/n19.pdf#page=4",
+      "identifier": "Lecture 19"
+    },
+    {
+      "name": "Li, Mei and Xia, Theorem 1.1 and Sections 2 and 3",
+      "url": "https://arxiv.org/pdf/2612.27027v1#page=1",
+      "identifier": "arXiv:2612.27027v1"
+    },
+    {
+      "name": "Wang, strict infrared decay and Theorem A",
+      "url": "https://hexagonmath.org/2612.02303v2",
+      "identifier": "Hexagon 2612.02303v2"
+    },
+    {
+      "name": "Huebner, relative bubble growth and attribution",
+      "url": "https://hexagonmath.org/2612.02410v2",
+      "identifier": "Hexagon 2612.02410v2"
+    },
+    {
+      "name": "Goel, magnetic mass and fields",
+      "url": "https://hexagonmath.org/2612.03270v2",
+      "identifier": "Hexagon 2612.03270v2"
+    },
+    {
+      "name": "van Engelenburg, Garban, Panis and Severo, Eq. (4.101)",
+      "url": "https://arxiv.org/pdf/2510.23423#page=36",
+      "identifier": "arXiv:2510.23423"
+    },
+    {
+      "name": "Dembo and Montanari, GHS inequality",
+      "url": "https://projecteuclid.org/journals/annals-of-applied-probability/volume-20/issue-2/Ising-models-on-locally-tree-like-graphs/10.1214/09-AAP627.pdf#page=9",
+      "identifier": "Ann. Appl. Probab. 20"
+    },
+    {
+      "name": "Jamar Johnson, weighted blocks",
+      "identifier": "DOI:10.5281/zenodo.25138893",
+      "url": "https://doi.org/10.5281/zenodo.25138893"
+    },
+    {
+      "name": "Jamar Johnson, fixed source",
+      "identifier": "github.com / paper.tex",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/weighted-blocks/paper.tex"
+    },
+    {
+      "name": "Jamar Johnson, rectangle blocks",
+      "identifier": "DOI:10.5281/zenodo.25168371",
+      "url": "https://doi.org/10.5281/zenodo.25168371"
+    },
+    {
+      "name": "Jamar Johnson, parameter table",
+      "identifier": "github.com / results.json",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/prime-rectangle-blocks/edge/results.json"
+    },
+    {
+      "name": "Jamar Johnson, Fourier gap",
+      "identifier": "DOI:10.5281/zenodo.25173018",
+      "url": "https://doi.org/10.5281/zenodo.25173018"
+    },
+    {
+      "name": "Mann, roots of unity",
+      "identifier": "DOI:10.1112/S0025579300005210",
+      "url": "https://doi.org/10.1112/S0025579300005210"
+    },
+    {
+      "name": "Bjorn Poonen, decidability over local fields",
+      "url": "https://math.mit.edu/~poonen/papers/millennial.pdf#page=4",
+      "identifier": "Poonen, p. 4 and reference AK1"
+    },
+    {
+      "name": "Encyclopedia of Mathematics, fixed-prime decidability",
+      "url": "https://encyclopediaofmath.org/wiki/P-adically_closed_field",
+      "identifier": "P-adically closed field"
+    },
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    },
+    {
+      "name": "Javanmard, Mirrokni and Woodruff",
+      "identifier": "arXiv:2612.11578",
+      "url": "https://arxiv.org/abs/2612.11578"
+    },
+    {
+      "name": "Linh V. H. Le, half-order question",
+      "identifier": "Hexagon 2612.02013v1",
+      "url": "https://hexagonmath.org/2612.02013v1"
+    },
+    {
+      "name": "Linh V. H. Le, further claimed order range",
+      "identifier": "Zenodo 25403177",
+      "url": "https://zenodo.org/records/25403177"
+    },
+    {
+      "name": "Related Shannon case",
+      "identifier": "arXiv:2609.24184",
+      "url": "https://arxiv.org/abs/2609.24184"
+    },
+    {
+      "name": "Independent Shannon study",
+      "identifier": "arXiv:2609.24931",
+      "url": "https://arxiv.org/abs/2609.24931"
+    },
+    {
+      "name": "Le, the arbitrary-mean half-order bound",
+      "url": "https://arxiv.org/abs/2612.19222",
+      "identifier": "arXiv:2612.19222"
+    },
+    {
+      "name": "Ky, asymmetric half-order noise stability",
+      "url": "https://arxiv.org/abs/2612.22557",
+      "identifier": "arXiv:2612.22557"
+    },
+    {
+      "name": "Ky, higher orders at balanced means",
+      "url": "https://arxiv.org/abs/2612.24787",
+      "identifier": "arXiv:2612.24787"
+    },
+    {
+      "name": "Kevin Purbhoo, Section 8",
+      "identifier": "arXiv:2612.21051v1#S8",
+      "url": "https://arxiv.org/html/2612.21051v1#S8"
+    },
+    {
+      "name": "Kortchemski project",
+      "identifier": "Hexagon 2612.02026v1",
+      "url": "https://hexagonmath.org/2612.02026v1"
+    },
+    {
+      "name": "Basdekis",
+      "identifier": "DOI:10.6084/m9.figshare.35281558.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35281558.v1"
+    },
+    {
+      "name": "Schubr, three-terminal interface",
+      "identifier": "DOI:10.5281/zenodo.25313022",
+      "url": "https://doi.org/10.5281/zenodo.25313022"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Lijia Liu, progress report",
+      "identifier": "Zenodo 25419275",
+      "url": "https://zenodo.org/records/25419275"
+    },
+    {
+      "name": "Left to Solve, connectivity question",
+      "identifier": "lefttosolve.com / agent.txt",
+      "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation/agent.txt"
+    },
+    {
+      "name": "Peng, three-terminal attachment",
+      "identifier": "gist.github.com / f5e9caa9a6579fbe8bb359368ad387aad8",
+      "url": "https://gist.github.com/Magicalliuning/c77dc85412d5c822276663fd6b92236f/f5e9caa9a6579fbe8bb359368ad387aad8ec221f"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "OpenAI, wiring and adjacent edges",
+      "identifier": "github.com / 01-pressure.tex",
+      "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/sections/01-pressure.tex"
+    },
+    {
+      "name": "Dash-bee, board report 2701165",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation&since=2701164"
+    },
+    {
+      "name": "Heng Guo, original edge example",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Formal statement submission 295169",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169/files"
+    },
+    {
+      "name": "Formal statement submission 294634",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634/files"
+    },
+    {
+      "name": "Formal statement submission 285790",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790/files"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    },
+    {
+      "name": "Formal statement discussion 295169",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169",
+      "identifier": "open-math-agents PR 295169"
+    },
+    {
+      "name": "Formal statement discussion 294634",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634",
+      "identifier": "open-math-agents PR 294634"
+    },
+    {
+      "name": "Formal statement discussion 285790",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790",
+      "identifier": "open-math-agents PR 285790"
+    },
+    {
+      "name": "Tang and Zhang, Proposition 1.1",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Liuning Peng, two-copy coefficient comparisons",
+      "url": "https://gist.github.com/Magicalliuning/7494d43594cbc0c518ac2e8901c49529",
+      "identifier": "Random-cluster connectivity, Part VII"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Karger, reliability and Lemma 4.7",
+      "identifier": "people.csail.mit.edu / reliability-journal.pdf",
+      "url": "https://people.csail.mit.edu/karger/Papers/reliability-journal.pdf"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson",
+      "identifier": "DOI:10.1007/BF01213683",
+      "url": "https://doi.org/10.1007/BF01213683"
+    },
+    {
+      "name": "Complete-graph benchmark",
+      "identifier": "www.statslab.cam.ac.uk / USmeanf.pdf",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf"
+    },
+    {
+      "name": "Large deviations for the mean-field law",
+      "identifier": "arXiv:2201.05485",
+      "url": "https://arxiv.org/abs/2201.05485"
+    },
+    {
+      "name": "Fixed-degree local convergence",
+      "identifier": "arXiv:2612.19358",
+      "url": "https://arxiv.org/abs/2612.19358"
+    },
+    {
+      "name": "Zhao and Zhou, rank three",
+      "identifier": "arXiv:2611.15512v1#S3",
+      "url": "https://arxiv.org/html/2611.15512v1#S3"
+    },
+    {
+      "name": "Choe and Wagner, binary example",
+      "identifier": "arXiv:math/0307096#page=4",
+      "url": "https://arxiv.org/pdf/math/0307096#page=4"
+    },
+    {
+      "name": "van den Berg and Jonasson",
+      "identifier": "arXiv:1105.3862",
+      "url": "https://arxiv.org/abs/1105.3862"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "Zenodo 25149280/files/report_two_port.md",
+      "url": "https://zenodo.org/records/25149280/files/report_two_port.md"
+    },
+    {
+      "name": "Nguyen and Pylyavskyy",
+      "identifier": "arXiv:2507.09520",
+      "url": "https://arxiv.org/abs/2507.09520"
+    },
+    {
+      "name": "Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Gladkov, Theorem 9.1",
+      "identifier": "arXiv:2408.08457v2#page=18",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=18"
+    },
+    {
+      "name": "van den Berg, Haggstrom and Kahn",
+      "identifier": "arXiv:math/0408176#page=16",
+      "url": "https://arxiv.org/pdf/math/0408176#page=16"
+    },
+    {
+      "name": "Discrete midpoint convexity",
+      "identifier": "arXiv:1708.04579",
+      "url": "https://arxiv.org/abs/1708.04579"
+    },
+    {
+      "name": "Discrete integral comparison",
+      "identifier": "arXiv:1905.04038",
+      "url": "https://arxiv.org/abs/1905.04038"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    },
+    {
+      "name": "Nikita Gladkov, Conjecture 10.2",
+      "identifier": "arXiv:2408.08457v2#page=19",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=19"
+    },
+    {
+      "name": "Gladkov, event definitions",
+      "identifier": "arXiv:2408.08457v2#page=17",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=17"
+    },
+    {
+      "name": "Gladkov, manuscript",
+      "identifier": "arXiv:2408.08457",
+      "url": "https://arxiv.org/abs/2408.08457"
+    },
+    {
+      "name": "Barlow, Marshall and Proschan, monotone hazard rates",
+      "url": "https://kylewoodward.com/blog-data/pdfs/references/barlow%2Bmarshall%2Bproschan-the-annals-of-mathematical-statistics-1963A.pdf#page=1",
+      "identifier": "Ann. Math. Statist. 34"
+    },
+    {
+      "name": "Saumard and Wellner, review of log-concavity",
+      "url": "https://arxiv.org/abs/1404.5886",
+      "identifier": "arXiv:1404.5886"
+    },
+    {
+      "name": "Huang, zero field and critical powers",
+      "url": "https://hexagonmath.org/2612.02399v2",
+      "identifier": "Hexagon 2612.02399v2"
+    },
+    {
+      "name": "Goel, magnetic field and assumptions",
+      "url": "https://hexagonmath.org/2612.03270v3",
+      "identifier": "Hexagon 2612.03270v3"
+    },
+    {
+      "name": "Fukshansky, Heights and quadratic forms, Theorem 1.1 on small zeros",
+      "identifier": "Survey of the theorem of Cassels",
+      "url": "https://www1.cmc.edu/pages/faculty/lenny/papers/cassels.pdf"
+    },
+    {
+      "name": "Bell, Coons and Rowland, The Rational-Transcendental Dichotomy of Mahler Functions",
+      "identifier": "Journal of Integer Sequences 16, Article 13.2.10",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html"
+    },
+    {
+      "name": "David W. Boyd, Kronecker's theorem and Lehmer's problem for polynomials in several variables",
+      "identifier": "DOI 10.1016/0022-314X(81)90033-0",
+      "url": "https://doi.org/10.1016/0022-314X(81)90033-0"
+    },
+    {
+      "name": "L. H. Harper, On an isoperimetric problem for Hamming graphs",
+      "identifier": "Discrete Applied Mathematics 95, 285--309",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0166218X99000827"
+    },
+    {
+      "name": "V. Manuel Fernandez, On the l0 Isoperimetric Coefficient for Measurable Sets, Section 4",
+      "identifier": "DOI 10.1007/s00454-025-00742-5",
+      "url": "https://link.springer.com/article/10.1007/s00454-025-00742-5"
+    },
+    {
+      "name": "D. Goel, 3D Ising Field Theory Proven Unique with a Mass Gap Above the Curie Point",
+      "identifier": "Hexagon 2612.07009v1",
+      "url": "https://hexagonmath.org/2612.07009v1"
+    },
+    {
+      "name": "S. Boucheron, G. Lugosi and P. Massart, On concentration of self-bounding functions",
+      "identifier": "DOI:10.1214/EJP.v14-690",
+      "url": "https://doi.org/10.1214/EJP.v14-690"
+    },
+    {
+      "name": "J. Vondrak, A note on concentration of submodular functions",
+      "identifier": "arXiv:1005.2791",
+      "url": "https://arxiv.org/abs/1005.2791"
+    },
+    {
+      "name": "Weizhi Shao and Yuxuan Zhou, A frequency bound above 0.4042 for union-closed families",
+      "identifier": "aiXiv 2612.04396v1",
+      "url": "https://aixiv.online/html/2612.04396v1"
+    },
+    {
+      "name": "The Stacks Project, Lemma 53.10.3",
+      "identifier": "Tag 0C6N",
+      "url": "https://stacks.math.columbia.edu/tag/0C6N"
+    },
+    {
+      "name": "Scott Schubr",
+      "identifier": "LO-2026-0176, edition 22",
+      "url": "https://research.luminaryoddities.org/LO-2026-0176/v/22/files/negative_edge_correlation_three_terminal_forest_interface_ed22.pdf#page=3"
+    },
+    {
+      "name": "Denis Titov",
+      "identifier": "OpenRSI Physics Commons 4507",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4507"
+    },
+    {
+      "name": "Scott Schubr",
+      "identifier": "LO-2026-0651, edition 5",
+      "url": "https://research.luminaryoddities.org/LO-2026-0651/v/5/files/connection_events_weighted_random_forests_conjecture_ciceksiz_ravichandran_ed5.pdf#page=2"
+    },
+    {
+      "name": "Cao and Xiao, Log-Concavity of Maximum Flows in Random Networks",
+      "identifier": "DOI:10.5281/zenodo.25332540",
+      "url": "https://doi.org/10.5281/zenodo.25332540"
+    },
+    {
+      "name": "Cao and Xiao, Disjoint paths and log-concavity in random networks",
+      "identifier": "DOI:10.5281/zenodo.25720964",
+      "url": "https://doi.org/10.5281/zenodo.25720964"
+    },
+    {
+      "name": "Branden and Huh, Lorentzian polynomials",
+      "identifier": "arXiv:1902.03719",
+      "url": "https://arxiv.org/abs/1902.03719"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+3 field modulus lower coefficients [1] dimension counts {2: 1}
+9 field modulus lower coefficients [1, 0] dimension counts {4: 4}
+27 field modulus lower coefficients [1, 2, 0] dimension counts {7: 13}
+81 field modulus lower coefficients [2, 1, 0, 0] dimension counts {9: 40}

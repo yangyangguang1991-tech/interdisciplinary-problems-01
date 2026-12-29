@@ -1,0 +1,13 @@
+True -1 {'choices': 4096, 'residues': 24}
+True 1 {'choices': 4096, 'residues': 6, 'viable': 6, 'rank2': 6, 'tested': 6}
+False -1 {'choices': 4096, 'residues': 48, 'viable': 48, 'rank3': 6, 'tested': 435, 'rank2': 36, 'rank1': 6}
+False 1 {'choices': 4096, 'residues': 18, 'viable': 18, 'rank2': 18, 'tested': 34}
+PASS: 72 cases, 475 rational specializations, no compatible matching.
+Union cases verified: 484
+four=false sign=-1 residue=48 charts=48 trials=434
+four=false sign=1 residue=18 charts=18 trials=34
+four=true sign=-1 residue=24 charts=0 trials=0
+four=true sign=1 residue=6 charts=6 trials=6
+PASS: 72 cases, 474 rational specializations, no compatible matching.
+Union cases verified: 484
+PASS: 216 case-residue pairs, 465 shared restarts, 484 in the union.

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-445 / The first zero-length cluster"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "If the zero-length exploration misses its target then $D=1+d(S',T)$, where $S'$ is exactly the union of the cluster and its forward neighbors. Every exit from the cluster costs one. Each new source has already been reached at cost at most one. After expanding the source set, delete all previously examined edges because both their ends belong to that set. Unread edges keep their product law."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-445"

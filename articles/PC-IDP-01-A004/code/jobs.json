@@ -1,0 +1,50 @@
+{
+  "test-01": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-02": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-03": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-04": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-05": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-06": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-07": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  },
+  "test-08": {
+    "script": "check.py",
+    "args": [],
+    "stdin": null,
+    "result": "Completed locally"
+  }
+}

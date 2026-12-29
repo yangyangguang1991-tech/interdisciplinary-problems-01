@@ -1,0 +1,6 @@
+network 1 (256, 32640, 8431, 13476)
+network 2 (256, 32640, 15118, 21659)
+network 3 (256, 32640, 15166, 22143)
+network 4 (125, 7750, 2931, 4737)
+vectors, pairs, strict lattice, strict midpoint (893, 105670, 41646, 62015)
+non-IFR failure: tails 1, 1/2, 1/2

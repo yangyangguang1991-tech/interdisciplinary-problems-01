@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-006 / The slowest stabilization in a dyadic interval"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $r\\ge2$ the sharp maximum of the stabilization index over $2^{r-1}\\lt h\\le2^r$ is $2r$, attained at $2^r$. The first missing pair sum controls the cost of every later displacement. A modular cosine bound then peels two more weights. At the endpoint, negating the binary weight one quarter of the dyadic bound modulo the bound plus one gives an extra set after appending the stated tail. The smallest dimensions are counted separately."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-006"

@@ -1,0 +1,3 @@
+independent SHA256 1583ca09c402f7e2c155e46254a1252d12018cadee34e4e6c321d4483cae5718
+exact determinant: bits 3847 mod 1000000007 344329064
+PASS 169 leading principal minors

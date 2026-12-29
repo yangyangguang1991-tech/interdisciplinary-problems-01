@@ -1,0 +1,4 @@
+Triangle blocks 26 vacuum triples 27 passed
+Path blocks 80 vacuum triples 64 passed
+Disconnected blocks 80 vacuum triples 64 passed
+Tetrahedron blocks 80 vacuum triples 64 passed

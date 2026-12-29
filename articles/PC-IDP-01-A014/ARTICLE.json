@@ -1,0 +1,226 @@
+{
+  "id": "PC-IDP-01-A014",
+  "title": "Regular graphs with prescribed edge observables",
+  "type": "Research manuscript",
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "summary": "Can a finite edge law be realized with large girth, degree and vertex connectivity? We separate exact network identities from large-degree realization requirements.",
+  "sources": [
+    {
+      "name": "Tang and Zhang, Proposition 1.1",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Karger, reliability and Lemma 4.7",
+      "identifier": "people.csail.mit.edu / reliability-journal.pdf",
+      "url": "https://people.csail.mit.edu/karger/Papers/reliability-journal.pdf"
+    },
+    {
+      "name": "Heng Guo, original edge example",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    },
+    {
+      "name": "Left to Solve, connectivity question",
+      "identifier": "lefttosolve.com / agent.txt",
+      "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation/agent.txt"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O014"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F014"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-326",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-326",
+      "note": "The proposed construction approximates the edge law of a finite connected loopless multigraph in simple bipartite $d$-regular, $d$-vertex-connected graphs with prescribed girth. The proof builds separated ports in expanding bipartite blocks, balances them around a cycle, verifies connectivity after vertex deletions and bounds strip activity by counting erasures. It preserves the chosen spanning tree distances."
+    },
+    {
+      "entry_id": "PC-IDP-01-327",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-327",
+      "note": "For a fixed positive covariance margin below that of a witness and girth $o(d/\\log d)$, the proposed size exponent is $\\log(1+v)/2$. The component-count bound gives the lower exponent. The regular realization with a spanning tree containing the two probes and a shortest connector gives the upper exponent. The finite witness must have a strict margin."
+    },
+    {
+      "entry_id": "PC-IDP-01-328",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-328",
+      "note": "For any fixed common activity $v\\gt 0$ there are regular bipartite hosts of any required girth with a uniform positive two-edge covariance margin throughout $0\\le q\\le0.0000112075$. The grouped sign certificate and the series of parallel bundles give one compact-interval witness. Applying the port construction to the witness preserves its margin up to a vanishing error. Its two edges can keep the same distance."
+    },
+    {
+      "entry_id": "PC-IDP-01-329",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-329",
+      "note": "Tang and Zhang preserve edge laws by degree completion at cut vertices. The proposed strip argument instead aims at vertex connectivity $d$. The size lower bound uses the reliability comparison of Lomonosov and Polesskii as presented by Karger. These inputs have distinct roles."
+    },
+    {
+      "entry_id": "PC-IDP-01-330",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-330",
+      "note": "The proposed auxiliary bipartite block superposes $d$ independent perfect matchings. For a fixed set on one side its partners in one matching are a sample without replacement. Union bounds must cover all subset sizes before asserting expansion."
+    },
+    {
+      "entry_id": "PC-IDP-01-331",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-331",
+      "note": "Switch one edge of each isolated short cycle with a distant edge on the same bipartition. A switch preserves degrees. To preserve the expansion estimate no vertex may lose more than the budgeted number of incident old edges."
+    },
+    {
+      "entry_id": "PC-IDP-01-332",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-332",
+      "note": "Delete selected edges to make room for interblock connections, with proposed boundary coefficient $d/40$. Separate ordinary ports by distance at least $h-2$ in each block while allowing a designated tree center to host several edges. Here $h$ is the girth goal."
+    },
+    {
+      "entry_id": "PC-IDP-01-333",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-333",
+      "note": "Prefix imbalances in the oriented block order are used to assign the remaining ports. The proposed section widths are $\\lceil d/2\\rceil$ or one more. The tree-edge orientations must respect the bipartition."
+    },
+    {
+      "entry_id": "PC-IDP-01-334",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-334",
+      "note": "Only a spanning tree of the target graph shares actual endpoints at centers. For disjoint measured edges include a shortest connector in the tree. Every alternative passage through distant ports must be at least as long."
+    },
+    {
+      "entry_id": "PC-IDP-01-335",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-335",
+      "note": "The proposed local argument reduces a separated small component to a singleton after fewer than $d$ deletions. Use expansion first. With no four-cycle any two vertices have at most one common neighbor, sharpening the estimate before applying the minimum degree bound."
+    },
+    {
+      "entry_id": "PC-IDP-01-336",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-336",
+      "note": "After removal of at most $d-1$ vertices the proposed ring still joins the main components. Each section consists of matching edges, and cutting two disjoint sections costs at least $d$ vertices under the port-disjointness condition. Isolated ports require a separate check."
+    },
+    {
+      "entry_id": "PC-IDP-01-337",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-337",
+      "note": "The proposed failure estimate is exponentially small in $d$ independently of the whole block size. Count connected separating sets containing a specified port. Requiring every vertex in a very large block to be connected would be a stronger event."
+    },
+    {
+      "entry_id": "PC-IDP-01-338",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-338",
+      "note": "Remove terminal component factors separately from the connected and separated network masses. The reduced ratio avoids division by zero in the connected limit. One must take the limit of the reduced expression before setting $q=0$."
+    },
+    {
+      "entry_id": "PC-IDP-01-339",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-339",
+      "note": "The proposed effective activity of a strip of length $L$ is bounded by a constant times $1/L$. The constant can depend on degree and strip width. Use good neighboring sections and erase all their open crossing edges. The unique empty section is needed for inverse counting."
+    },
+    {
+      "entry_id": "PC-IDP-01-340",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-340",
+      "note": "Condition on good interfaces in the finitely many main blocks and eliminate the long strips. The influence of additional edges is bounded using a spanning tree of the original graph. Higher inverse-polynomial accuracy costs a polynomial factor in size."
+    },
+    {
+      "entry_id": "PC-IDP-01-341",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-341",
+      "note": "For minimum cut at least $d$, a component-merger process bounds the number of surviving components. When there are $k\\ge2$ components at least $kd/2$ edges cross between components. The bound counts each cut edge twice and works for odd $d$."
+    },
+    {
+      "entry_id": "PC-IDP-01-342",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-342",
+      "note": "Writing $z=n/(1+v)^{d/2}$ the proposed total variation error is $O(z^2)$ as $z$ tends to zero, uniformly for bounded nonnegative cluster weight. A reliability estimate must control the cluster-weight tilt as well as the disconnection probability, especially above one."
+    },
+    {
+      "entry_id": "PC-IDP-01-343",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-343",
+      "note": "The recorded 96- and 112-vertex examples use 4272 and 5824 vertex-capacity flow tests. The rational check includes 36 strips and nine stars. Split each vertex into entry and exit with unit internal capacity except at the two tested vertices. Small graph tests do not give existence at arbitrary girth."
+    },
+    {
+      "entry_id": "PC-IDP-01-344",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-344",
+      "note": "Fix $q\\ge0$, $q\\ne1$, $v\\gt 0$ and integer edge distance $r\\ge1$. Let $\\delta_d\\gt 0$ tend to zero with $d^{-1}\\log(1/\\delta_d)\\to\\lambda$. For girth demand $g_d=o(d/\\log d)$ the minimum host size for absolute covariance at least $\\delta_d$ has exponential rate $(\\log(1+v)-\\lambda)_+/2$ in the regular bipartite class specified here. The lower bound follows from the tilted component-count tail. In a cycle of blocks an improved port estimate makes the failure error smaller than the two-missing-link term. An exact determinant gives sign $q-1$. A prescribed positive sign below one remains a separate question."
+    },
+    {
+      "entry_id": "PC-IDP-01-345",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-345",
+      "note": "The proposed connected-law transfer gives positive inclusion covariance for dual independent sets weighted by $x^{\\lvert I\\rvert}$ at any $x\\gt 0$. Apply the uniform construction at zero with common activity $1/x$. The complement identifies the connected law with the independent-set law of the cographic matroid. Its circuits are bonds, so its girth equals the host edge connectivity."
+    },
+    {
+      "entry_id": "PC-IDP-01-346",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-346",
+      "note": "For the sparse bipartite construction the proposed switching step preserves a sublinear weighted cut error. Every changed edge contributes at most its weight to any given directed cut up to the two orientations. A uniform bound follows from total changed weight."
+    },
+    {
+      "entry_id": "PC-IDP-01-347",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-347",
+      "note": "Among ordinary interblock edges the proposed fraction with both ends in their giant components tends to $\\theta^2$. Select $O(d)$ ports in batches. Transfer estimates to the deleted-edge law by conditioning on all selected edges being closed, an event of positive limiting lower probability."
+    },
+    {
+      "entry_id": "PC-IDP-01-348",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-348",
+      "note": "After port preparation select typical measured vertices on prescribed sides and restore degrees by bounded cross-block changes. Under independent block laws their giant-membership indicators are independent. The bounded changes must preserve the approximation."
+    },
+    {
+      "entry_id": "PC-IDP-01-349",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-349",
+      "note": "Each auxiliary section has width at least $d$. The proposed activity tends to zero after first taking degree to infinity and then increasing the number of sections. A bound proved for each fixed path length need not be uniform in a growing number of blocks. A diagonal sequence can be chosen after the two estimates."
+    },
+    {
+      "entry_id": "PC-IDP-01-350",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-350",
+      "note": "The proposed sparse realization retains $d$-regularity, $d$-vertex connectivity and the specified tree distances. Check that every isolated survivor inside a damaged block has a surviving external neighbor. A ring argument about main components alone is insufficient."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

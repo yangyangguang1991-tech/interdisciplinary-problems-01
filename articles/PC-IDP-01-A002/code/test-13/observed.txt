@@ -1,0 +1,37 @@
+isolated torsion triples and Gram determinants [
+  [ { order: 30, vals: [Array] }, 57 ],
+  [ { order: 10, vals: [Array] }, 14 ],
+  [ { order: 7, vals: [Array] }, 36 ],
+  [ { order: 12, vals: [Array] }, 20 ],
+  [ { order: 30, vals: [Array] }, 91 ],
+  [ { order: 20, vals: [Array] }, 56 ]
+]
+integer enumeration 1055240 882025 126399 [
+  [ 1, 2, 3 ],
+  [ 1, 2, 4 ],
+  [ 1, 3, 5 ],
+  [ 1, 4, 5 ],
+  [ 2, 3, 6 ],
+  [ 4, 5, 6 ],
+  [ 4, 5, 8 ],
+  [ 3, 8, 9 ],
+  [ 6, 9, 10 ]
+]
+direct 1 9 2 8
+direct 2 11 2 40
+direct 3 15 7 184
+direct 4 23 5 880
+direct 5 39 8 3072
+direct 6 71 7 15680
+direct 7 135 7 32256
+norm 6 71 187 9 extra [ '1,8,29', '1,11,23' ] primes [ 569, 853, 1279 ]
+certified 6 71 classes 7 total 15680 min orbit 35
+norm 7 135 1295 7 extra [] primes [ 271, 541, 811 ]
+certified 7 135 classes 7 total 32256 min orbit 9
+norm 8 263 2795 9 extra [ '1,43,87', '1,52,78' ] primes [ 1579, 5261, 11047 ]
+certified 8 263 classes 7 total 234752 min orbit 131
+norm 9 519 16111 9 extra [ '1,51,207', '1,103,105' ] primes [ 1039, 4153, 6229 ]
+certified 9 519 classes 7 total 616448 min orbit 86
+norm 10 1031 43947 9 extra [ '1,104,413', '1,171,343' ] primes [ 2063, 12373, 30931 ]
+certified 10 1031 classes 7 total 3691520 min orbit 515
+All  exact checks passed.

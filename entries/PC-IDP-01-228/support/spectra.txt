@@ -1,0 +1,9 @@
+state and query comparisons 3375
+edge and state comparisons 1350
+mask 15 diagonal [(0, 0), (1, 0), (2, 0), (4, 0), (4, 1), (5, 1), (6, 1), (8, 1), (14, 2)]
+mask 7 diagonal [(0, 0), (1, 0), (2, 0), (3, 1), (4, 1), (6, 2)]
+mask 11 diagonal [(0, 0), (1, 0), (2, 0), (3, 1), (4, 1), (6, 2)]
+mask 13 diagonal [(0, 0), (1, 0), (2, 0), (3, 1), (4, 1), (6, 2)]
+mask 14 diagonal [(0, 0), (1, 0), (2, 0), (3, 1), (4, 1), (6, 2)]
+columns 1134 cumulative polynomial comparisons 255150
+signed digit comparisons 2592

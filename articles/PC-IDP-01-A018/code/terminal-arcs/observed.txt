@@ -1,0 +1,8 @@
+Branch bounds at or above and below the matching tail 1593 213
+Three-capacity comparisons with a common internal tail 9600
+Clipped bundle comparisons 372
+Bipartite forests and comparisons 328 1206
+Directed networks 512
+Distinct rank tables 62
+Exact tail comparisons 1116
+Matching gain examples, states, comparisons 19 86784 199

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-022 / Descents and records under contribution weighting"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The proposed exceptional fraction is $O(h^{-0.0007})$ for the simultaneous lower bounds $10^{-5}\\log h$ descents and $0.15\\log h$ record highs. The decreasing-letter event is controlled by blocks starting at records. Summing the legal upper weights over all block lengths gives a uniform bound. Tilting the number of blocks or the number containing a descent proves the exceptional-fraction estimate. A descent implies failure, while the converse need not hold."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-022"

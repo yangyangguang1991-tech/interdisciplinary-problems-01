@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-098 / Reflection counts in dimension 729"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Suppose each pair of distinct reflections belongs to exactly one block of five reflections. A total between two and ten inclusive must then equal five. When every pair lies in exactly one five-element block, a fixed reflection is paired in groups of four. The divisibility of the total number of pairs by ten then eliminates nine."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-098"

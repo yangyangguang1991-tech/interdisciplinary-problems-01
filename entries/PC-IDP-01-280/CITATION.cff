@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-280 / Essential operations and a quantitative margin"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "With positive crossing mass and all external operations essential under the finite core hypotheses of at most fifteen interior edges or at most nine interior endpoints, the proposed ratio is bounded in modulus by $1-h\\max(x,u)$. For positive crossing probability this gives $1-\\lvert R\\rvert\\ge h\\max(x,u)$. A quantitative reachability bound therefore yields slack."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-280"

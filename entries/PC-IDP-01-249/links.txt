@@ -1,0 +1,4 @@
+Relaxed updates: 7525
+Sharpness checks included: 215
+Independent four-vertex graph updates: 1280
+All exact comparisons passed.

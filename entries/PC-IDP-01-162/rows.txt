@@ -1,0 +1,5 @@
+six-label coincidences 3
+progression factorizations 6145
+unrestricted collision (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11)
+moment comparisons 7560
+asymmetric exceptional projections 336

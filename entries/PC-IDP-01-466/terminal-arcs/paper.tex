@@ -1,0 +1,381 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=24mm,bottom=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor,fancyhdr,needspace}
+\usepackage[colorlinks=true,urlcolor=blue!52!black,linkcolor=blue!52!black,citecolor=blue!52!black]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Binomial tail comparisons for integer functions with bounded increments}}
+\pagestyle{fancy}\fancyhf{}
+\setlength{\headheight}{15pt}
+\definecolor{ink}{HTML}{143957}
+\definecolor{teal}{HTML}{136960}
+\fancyhead[L]{\small\color{ink}Binomial tail comparisons}
+\fancyhead[R]{\small\color{ink}Yang-Guang Yang}
+\fancyfoot[L]{\footnotesize\color{teal}PC-IDP-01-466\quad / \quad Research manuscript\quad / \quad v1.0.0}
+\fancyfoot[R]{\thepage}
+\setlength{\emergencystretch}{1em}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\Pois}{\operatorname{Pois}}
+\newcommand{\N}{\mathbb Z_{\ge0}}
+\newcommand{\tails}{\mathcal T}
+\newcommand{\ind}{\mathbf 1}
+\raggedbottom
+\allowdisplaybreaks[1]
+\begin{document}
+{\noindent\small\bfseries\color{teal}PROBABILITY \quad / \quad STOCHASTIC NETWORKS\par}
+\vspace{6pt}
+{\noindent\LARGE\bfseries\color{ink}Binomial tail comparisons for integer\\[3pt] functions with bounded increments\par}
+\vspace{9pt}
+{\noindent\large Yang-Guang Yang\quad \small\href{https://orcid.org/0000-0001-9236-7544}{ORCID 0000-0001-9236-7544}\par}
+\vspace{10pt}
+\noindent\textbf{Abstract.}
+Match each survival probability of an integer random variable to a binomial with a prescribed trial count. We give a sufficient condition for the fitted success probabilities to decrease weakly with the threshold after applying a function to independent inputs with this property. On every integer subbox where the function varies, at least one single step at its lower corner must increase it. This condition, with increments in $\{0,1\}$, includes rank functions with diminishing increments. We prove the corresponding statement for fitted Poisson means. Applications include random capacities on directed arcs with a common tail or head and independent element sampling in a matroid. A separate argument covers forests and also all graphs of matching number at most six, allowing arbitrary fixed edges in the latter class. The case of matching number six uses a finite certificate over polynomial coefficients.
+
+\section{Question and result}
+
+For $Z\in\N$ write $S_k(Z)=\Pr(Z\ge k)$. Set
+\[
+ T_{n,k}(p)=S_k(\Bin(n,p)),\qquad
+ g_{n,k}(x)=T_{n,k+1}(T_{n,k}^{-1}(x))\quad (1\le k\le n).
+\]
+In particular $g_{n,n}=0$. Say $Z$ has the $n$-trial comparison if $Z\le n$ almost surely and $S_{k+1}(Z)\le g_{n,k}(S_k(Z))$ for every such $k$. The zero-trial law is the point mass at zero. This definition says precisely that the unique fitted parameters $p_i$ satisfying $S_i(Z)=T_{n,i}(p_i)$ are nonincreasing. Conversely any such list in $[0,1]$ gives a law, since the resulting tails are ordered. Replacing $T_{n,k}$ by the Poisson tail defines the Poisson comparison, with fitted means in $[0,\infty]$ and thresholds $k\ge1$.
+
+Gladkov \cite[Conjecture 10.2]{gladkov} asks for the latter monotonicity for the number of edge-disjoint open paths joining two terminals. We study closure of the comparisons and obtain special cases of that question. Log-concavity of the survival sequence in \cite[Conjecture 1.4]{gladkov} is a separate assertion. We do not infer it here.
+
+\begin{thm}\label{thm}
+Let $D=\prod_{i=1}^l\{0,\ldots,m_i\}$, $N=\sum_i m_i$, and $f:D\to\N$ have all its forward differences in $\{0,1\}$. Suppose that on every integer subbox $[a,b]$ where $f$ varies there exists $i$ with $a_i<b_i$ and
+\[
+                           f(a+e_i)=f(a)+1 .
+\]
+If $X_i$ are independent and have the $m_i$-trial comparisons, then $f(X)-f(0)$ has the $N$-trial comparison. The value $f(X)$ has the $(N+f(0))$-trial comparison.
+
+For $f$ on $\N^l$ satisfying the same hypotheses on every finite box, independent inputs with the Poisson comparison give an output with the Poisson comparison.
+\end{thm}
+
+Coordinates of a subbox may be fixed. The hypothesis holds if each forward difference is nonincreasing in the coordinatewise order wherever defined. Indeed some step on an increasing path between the corners raises the value. Diminishing increments allow the same direction at the lower corner. For $f(x)=\sum_i x_i$ the result gives closure under independent addition with the sum of the budgets, without a condition on successive point masses. The bound is attained for sums of independent binomials with a common parameter.
+
+\section{Two comparisons between trial counts}
+
+By differentiation of the binomial sum,
+\[
+ T'_{n,k}(p)=n\binom{n-1}{k-1}p^{k-1}(1-p)^{n-k},
+ \quad g'_{n,k}(T_{n,k}(p))=\frac{n-k}{k}\frac p{1-p}
+                          \quad(0<p<1).
+\]
+Thus $g_{n,k}$ is convex. We will need both inequalities
+\[
+             g_{n,k}\le g_{n+1,k},\qquad
+             g_{n,k-1}\le g_{n+1,k}\quad (2\le k\le n).             \tag{1}
+\]
+The first also holds at $k=1$. To prove it take $H\sim\Bin(n,p)$, $0<p<1$, and let $a=S_k(H)$, $b_*=S_{k-1}(H)$. In the plane of consecutive tails the line through
+\[
+                 (a,g_{n,k}(a))\quad\hbox{and}\quad (b_*,a)
+\]
+has slope $\Pr(H=k)/\Pr(H=k-1)=(n-k+1)p/(k(1-p))$. At the convex combination with weights $1-p,p$ we obtain consecutive tails of $\Bin(n+1,p)$ by conditioning on the last trial. The derivative formula makes this line tangent to $g_{n+1,k}$. At $a$ its ordinate is therefore at most $g_{n+1,k}(a)$. Endpoints follow by continuity.
+
+For the second inequality compare $R\sim\Bin(n+1,u)$ and $W\sim\Bin(n,v)$ counting failures with $\Pr(R\ge h)=\Pr(W\ge h)=1-x$, $h=n-k+2$, $0<x<1$. Thus $0<u<v<1$. On the common support the ratio of masses equals
+\[
+           \frac{c}{n+1-j}\left(\frac{u(1-v)}{v(1-u)}\right)^j
+                  \qquad(0\le j\le n)
+\]
+for a positive $c$. Its logarithm is convex. The extra mass at $n+1$ forces a ratio below one somewhere in $[h,n]$. A ratio above one at $h-1$ would then force all preceding ratios above one by convexity, contradicting equality of the masses below $h$. Thus $\Pr(R=h-1)\le\Pr(W=h-1)$. Subtract these two masses from the equal lower probabilities $x$ to obtain $g_{n+1,k}(x)\ge g_{n,k-1}(x)$, as desired.
+
+Consequently adding sure failures or sure successes one at a time preserves the comparison with the enlarged budget. For a sure success the first threshold is automatic, including the one-trial case. Also, replacing a count in $[0,n]$ by its projection onto any integer interval in $[0,n]$ preserves the $n$-trial comparison. The two adjacent tails are unchanged except where the first is one or the second is zero, and the last threshold uses the support bound.
+
+\paragraph{Relation to log-concavity hypotheses.}
+Liggett's convolution theorem, as stated by Yu \cite[Theorem 2]{yu}, preserves ultra log-concavity with addition of trial counts. For a mass function $w_j$ with interval support, log-concavity of $w_j/\binom nj$ implies the $n$-trial comparison. In fact match an interior survival probability at $k$ by a binomial of masses $b_j$. The ratios $w_j/b_j$ are log-concave, since the extra factor is geometric. On each side of the split $j<k$ and $j\ge k$ some ratio must be at least one by equality of the two sums on that side. Thus $w_k\ge b_k$, which bounds the next tail from above. Boundary probabilities are immediate.
+
+For the converse consider $Z=\max(1,\Bin(3,1/8))$. Its positive masses in units of $1/512$ are $490,21,1$. It has the three-trial comparison by clipping. Yet $21^2<490$ and $22^2<512$, so neither the masses nor the survival sequence are log-concave. Even the fitted Poisson comparison therefore does not imply survival log-concavity for arbitrary laws. No realization of this law by a percolation network is assumed.
+
+\section{A mixture with two different branch laws}
+
+\begin{lem}\label{mix}
+Suppose $Y_0,Y_1$ have the $n$-trial comparison and can be coupled with
+$Y_0\le1+Y_1\le1+Y_0$. Return $Y_0$ with probability $1-r$ and $1+Y_1$ otherwise, independently of this coupling. The output has the $(n+1)$-trial comparison.
+\end{lem}
+\begin{proof}
+We can assume $0<r<1$, $n\ge1$ and $1\le k\le n$ by (1) and the support bound. Put $a=S_k(Y_0)$, $b=S_{k-1}(Y_1)$ and $s=(1-r)a+rb$. The coupling gives $a\le b$ and $S_k(Y_1)\le a$. If $a=0$ both next tails vanish. If $a=1$, then $s=1$, for which the desired bound is one.
+
+Take the tangent above determined by $S_k(H)=a$, and denote its ordinate by $L$. For $b\ge b_*$ the two next tails are bounded by $L(a)$ and $a=L(b_*)\le L(b)$. Averaging gives the required upper bound $L(s)\le g_{n+1,k}(s)$. This includes $k=1$, where $b=b_*=1$.
+
+Now $k\ge2$ and $b<b_*$. Hold the output tail $s$ fixed and set $x(y)=(s-ry)/(1-r)$. The next output tail is at most $V(b)$, where
+\[
+               V(y)=(1-r)g_{n,k}(x(y))+r g_{n,k-1}(y).
+\]
+There is a unique $y_0\in[s,\min(1,s/r)]$ such that $x(y_0)=g_{n,k-1}(y_0)$. At $s$ the left side is at least the right, and at the other endpoint either $x=0$ or the right side is one. Moreover $x$ strictly decreases and $g_{n,k-1}$ strictly increases. Since $g_{n,k-1}(b)<g_{n,k-1}(b_*)=a$, we have $s\le b<y_0$. Convexity reduces the upper bound for $V$ to two endpoints. At $s$, (1) gives $V(s)\le g_{n+1,k}(s)$. At $y_0$ the adjacent probabilities $x(y_0),y_0$ are matched by one binomial, so the preceding tangent bound gives $V(y_0)\le g_{n+1,k}(s)$ as well.
+\end{proof}
+
+\section{The extremal input distributions}
+
+The next reduction exploits independence but needs only monotonicity of the output function. A clipped binomial means $\min(B,\max(b,H))$ with $0\le b\le B\le n$ and $H\sim\Bin(n,p)$.
+
+\begin{lem}\label{extreme}
+At any fixed $1\le k<N$, if a negative slack in the comparison for $f(X)-f(0)$ occurs, then a negative minimum occurs with each input either a constant or a clipped binomial of its own trial count.
+\end{lem}
+\begin{proof}
+Normalize $f(0)=0$ and write $F_Z(j)=\Pr(Z<j)$ and $U(x)=1-g_{N,k}(1-x)$. Minimize
+\[
+                  D=F_{f(X)}(k+1)-U(F_{f(X)}(k))
+\]
+over the fitted profiles of all the inputs. This is a continuous function on a product of compact ordered cubes. At a negative minimum the first left tail is strictly between zero and one, since the two left tails are ordered and $U(0)=0$, $U(1)=1$. Write $r=U'(F_{f(X)}(k))>0$. Among minimizers choose one with the fewest distinct interior parameter levels summed over the profiles.
+
+Fix one input of budget $n$ with profile $\alpha_1,\ldots,\alpha_n$. Write $f_j$ for the output with this coordinate fixed to $j$ and with the remaining independent inputs unchanged. At threshold $h$ we have
+\[
+ F_{f(X)}(h)=\Pr(f_n<h)+
+      \sum_{j=1}^n \big(1-T_{n,j}(\alpha_j)\big)\Pr(f_{j-1}<h\le f_j).
+\]
+Indeed telescope the indicator of the threshold failure downward from $n$, using monotonicity and independence. Denote the nonnegative coefficients at $k,k+1$ by $u_j,v_j$, respectively. Let $G_j=v_j-r u_j$.
+
+On an interior constant block $I=[s,t]$ of the profile at level $a$, maximal by inclusion, put $w_j=T'_{n,j}(a)>0$. Move the entire block in either direction, and then raise any proper prefix of this block. Feasibility for small displacements and the first derivative of $D$ give
+\[
+            \sum_{j\in I} w_jG_j=0,\qquad
+            \sum_{j=s}^{h} w_jG_j\le0\quad (s\le h<t).
+\]
+We must have $c_I=\sum_{j\in I}w_ju_j>0$. Otherwise all $u_j$ and then all $v_j$ in the block vanish. Moving to a neighboring level or endpoint would remove a level without changing either left tail.
+
+If two interior blocks $I,J$ occur in that order, give them velocities $d_I=c_J$, $d_J=-c_I$ in a straight-line variation of their levels. This keeps the first left tail stationary to first order. The second derivative of $D$ is therefore
+\[
+  -\sum_{H\in\{I,J\}}d_H^2\sum_{j\in H}
+    \left(\frac{j-1}{a_H}-\frac{n-j}{1-a_H}\right)w_jG_j ,
+\]
+where $a_H$ is the respective block level. The term involving $U''$ vanishes because the first derivative of its argument is zero. The expression in parentheses is $w'_j/w_j$ at that level. On each block summation by parts gives the inner sum as $-1/(a_H(1-a_H))$ times the sum of its proper weighted prefix sums. Thus the second derivative is nonpositive. Minimality forces it to vanish, hence all prefix sums vanish and $G_j=0$ in both blocks.
+
+Finally increase the first level and decrease the second, stopping each at its next outside neighbor or the appropriate endpoint. This separates even adjacent blocks. The contributions of the two blocks to the first left tail are continuous and strictly decreasing in their own levels throughout the interiors because some $u_j>0$ on each. Match the smaller available absolute change by an opposite change in the other block. One level disappears. Both left tails are unchanged since $v_j=r u_j$ term by term on the moving blocks and the coefficients are independent of this profile. This is a contradiction.
+
+With at most one interior level each profile consists of an initial run of ones, a possible constant interior run and final zeros. Reading off its survival function gives exactly the claimed laws.
+\end{proof}
+
+\section{Proof of Theorem \ref{thm}}
+
+Subtract $f(0)$ and induct on $N$. The support lies in $[0,N]$ by the increment bound. The cases $N=0$, $k=N$ and constant $f$ are immediate. Remove zero budgets. If the result fails, use Lemma \ref{extreme}. For an input fixed to $c$ the new minimum $d'$ lies between zero and $c$. Restricting to this slice preserves the hypotheses. Use induction for the other inputs after subtracting $d'$, add $d'$ sure successes and $m_i-d'$ sure failures. This contradicts a negative slack.
+
+Thus all the selected laws are nonconstant clipped binomials. Choose $i$ with $f(e_i)=1$. Write $m=m_i$ and take the lower and upper cutoffs $0\le b<B\le m$ and the fitted interior parameter $p$ of this input. With $J\sim\Bin(m-1,p)$ independent of the other inputs set
+\[
+ Z_0=\min(B,\max(b,J)),\qquad
+ Z_1=\min(B-1,\max(0,b-1,J)).
+\]
+Conditioning on one of the $m$ trials gives input $Z_0$ on failure and $1+Z_1$ on success. Both $Z_0,Z_1$ have the $(m-1)$-trial comparison by clipping, since $b\le m-1$ and the first upper cutoff can be reduced to $m-1$ if necessary. This includes $b=0$ and $m=1$.
+
+On the box with upper endpoint in coordinate $i$ shortened by one, use $f(x)$ and $f(x+e_i)-1$. Both have minimum zero, since the second minimum is $f(e_i)-1$, and all their subboxes have the required property. By induction the two outputs $Y_0,Y_1$ with inputs $Z_0,Z_1$, respectively, have the $(N-1)$-trial comparison. Using the same $J$ and the same other inputs,
+\[
+              Z_0\le1+Z_1\le Z_0+1,\qquad
+              Y_0\le1+Y_1\le Y_0+1 .
+\]
+The first inequalities hold by clipping the two successive binomial counts and the second by the increment hypothesis. Lemma \ref{mix} contradicts the negative slack. This proves the finite result, including restoration of the original minimum by sure successes. The argument normalizes each function on its entire domain. A positive lower cutoff can leave the minima on the two random supports equal, which is harmless.
+
+For the limit, if $0<x<1$ and $T_{n,k}(p_n)=x$, then $np_n\to\lambda$ where $S_k(\Pois(\lambda))=x$. Indeed bracket $p_n$ by $(\lambda\pm\epsilon)/n$ using the binomial limit for fixed $k$. The next binomial tail then tends to $S_{k+1}(\Pois(\lambda))$. By (1) every finite comparison implies its Poisson counterpart. The endpoints are immediate. For each input in the infinite-domain theorem with fitted means $\lambda_i$ at successive thresholds use the finite profile $\min(1,\lambda_i/m)$, $1\le i\le m$. Tails at each fixed index converge by the same limit, with the convention that infinity gives one. The laws converge in total variation by first retaining a finite set of limiting mass above $1-\epsilon$. Finite independent products and their images under $f$ converge in total variation as well. The approximating outputs have the Poisson comparison just proved. Continuity of the next-tail map, with limits zero and one at the endpoints, finishes the proof.
+
+\section{Ranks, networks and a leaf recursion}
+
+\begin{cor}
+The rank of an independent random subset of an $m$-element matroid, with arbitrary inclusion probabilities, has the $m$-trial comparison.
+\end{cor}
+\begin{proof}
+The rank increments are in $\{0,1\}$ and decrease weakly on enlarging the base set by the submodular inequality for matroid rank. Apply Theorem \ref{thm} with unit budgets.
+\end{proof}
+
+\begin{cor}
+Consider a finite two-terminal directed network. Let the random arcs all have one common tail, or all have one common head. Let the remaining capacities be fixed nonnegative integers. If the independent random capacities have their respective trial comparisons, then the maximum flow has the comparison with the sum of the budgets plus the flow with all random arcs set to zero. The Poisson analogue holds. For undirected networks one may take all random edges incident to one terminal.
+\end{cor}
+\begin{proof}
+First let all random arcs leave the source. On a finite box replace each by parallel unit arcs. For a subset $A$ of available units, max-flow min-cut \cite{ff} gives
+\[
+       F(A)=\min_U\big(c(U)+\#\{e\in A:\operatorname{head}(e)\notin U\}\big),
+\]
+where $U$ runs over source sides of cuts and $c$ counts the fixed capacities. Each increment is zero or one. For minimizing sides $U,V$ for $A,B$ use $U\cup V$ and $U\cap V$ for $A\cup B$ and $A\cap B$. A unit present in both sets contributes the same total to these new tests. A unit in just one contributes at most its former amount. For a fixed arc its cut indicator on the union plus the intersection is at most its sum on $U,V$, by checking whether its tail lies in neither, one or both sides. Hence
+\[
+                      F(A\cup B)+F(A\cap B)\le F(A)+F(B).
+\]
+Represent $x_i$ units by the first $x_i$ copies. For $x\le y$ compare increments using a common unused copy, possible by symmetry whenever the larger increment is defined. Submodularity now gives diminishing increments even in one coordinate. Undirected edges incident to a terminal have the same cut expression.
+
+If instead the common tail is an internal vertex $v$, cuts excluding $v$ from the source side have constant minimum $C$ independent of the inputs. For the other cuts identify $v$ with the source. The resulting minimum $h(x)$ has diminishing increments by the preceding proof. The flow is $\min(C,h(x))$. A unit increase of this function requires an increase of $h$ with starting value below $C$, both preserved on decreasing the input. A common tail at the sink has no effect. Reverse the network and interchange the terminals for a common head. The conclusions follow from Theorem \ref{thm}.
+\end{proof}
+
+In particular, on unit undirected graphs the claim concerns the number of edge-disjoint open paths by integrality. Two randomly open edges in series already give a nonconstant function without a rise at the lower corner. This does not contradict the comparison, since the resulting count is Bernoulli. It illustrates why the theorem does not resolve arbitrary placements.
+
+\begin{cor}
+In a finite forest with $m$ independently sampled edges, the maximum matching size of the sampled graph has the $m$-trial comparison.
+\end{cor}
+\begin{proof}
+Induct from the empty forest. For a leaf edge $uv$ with leaf $u$, failure gives deletion. On success some optimum uses $uv$. Otherwise $u$ is unmatched, and an edge at $v$ can be replaced by $uv$, or $uv$ can be added. The size on success is one plus the matching number after removing $u,v$. Using the same other sampled edges, deleting $v$ from the failure graph lowers the matching number by at most one, since $u$ is isolated. Apply Lemma \ref{mix}, padding with sure failures when needed.
+\end{proof}
+
+\section{Sampled matchings through matching number five}
+
+\paragraph{Statement.}
+Let $G$ be a finite loopless graph of matching number at most five. Some edges are fixed present and the other $m$ edges are sampled independently with arbitrary probabilities. Let $d$ be the matching number of the fixed graph and $\nu$ that of the sampled graph including the fixed edges. Then $\nu-d$ satisfies the $m$-trial comparisons. Consequently $\nu$ has the $(m+d)$-trial comparison and the fitted Poisson comparison. The graph need not be bipartite or acyclic.
+
+In a bipartite graph give each edge the direction from the left side to the right side. Attach a source by unit arcs to the left vertices, and the right vertices by unit arcs to a sink. Each graph edge has unit capacity when present. Integral flow selects edges without common endpoints, and any matching gives a flow of its size. Thus the conclusion covers a random intermediate layer, in particular any subgraph of a complete bipartite graph with five vertices on one side. Both the fixed and sampled edges of the layer are allowed. This application is to directed networks.
+
+\paragraph{Querying an edge.}
+Induct on $m$ with the case $m=0$ immediate. If some sampled edge increases the fixed matching number when inserted alone, query it. Both restricted graphs satisfy the size hypothesis. Their fixed matching numbers are $d$ and $d+1$. With all other edges coupled identically, adding the queried edge raises the matching number by zero or one, since removing that edge from a matching loses at most one. The two normalized counts therefore satisfy the hypotheses of Lemma \ref{mix}. This settles the induction step whenever such an edge exists. Fixed graphs may contain many edges beyond a single matching.
+
+\paragraph{When no single edge suffices.}
+Fix a maximum matching $M$ of the fixed graph. An augmenting path starts and ends at distinct vertices uncovered by $M$, and alternates between edges outside and inside $M$, starting and ending outside. The gain $Y=\nu-d$ equals the largest number of vertex-disjoint augmenting paths for $M$. Flipping any family gives the lower bound. Conversely, delete common edges of $M$ and a final maximum matching, and decompose their symmetric difference into alternating paths and even cycles by the degree bound two. Each component with positive gain is an augmenting path and contributes one. This proves the reverse bound.
+
+Every such path uses at least two sampled edges, since otherwise the fixed graph alone or with one edge already admits an improvement. In particular each path uses at least one edge of $M$. Thus
+\[
+                   Y\le\min(d,5-d,\lfloor m/2\rfloor).
+\]
+If $Y\le1$ on every realization, the result follows by padding a Bernoulli law. In the remaining case $d=2$ or $3$, $m\ge4$, and $Y\le2$. Only the comparison at the first index needs proof.
+
+\paragraph{Independent events and the remaining paths.}
+Number the edges of $M$. Let $D_i$ be the event that some augmenting path uses just edge $i$ of $M$. Such a path has length three. The event uses only the sampled edges from the two endpoints of edge $i$ to vertices uncovered by $M$. These sets of sampled edges are disjoint for different $i$. The events are therefore independent even if their possible paths share uncovered vertices. No simultaneous choice of these paths is assumed.
+
+If $\Pr(Y=0)=0$ the first comparison holds immediately. Otherwise write $a_i=\Pr(D_i)<1$, $r_i=a_i/(1-a_i)$, $P=\prod_i(1-a_i)$. Conditional on no $D_i$, let $c$ be the probability of an augmenting path. Then $p_0=\Pr(Y=0)=P(1-c)>0$. Under that conditioning a positive gain is exactly one, since two disjoint paths without a direct path would require at least four matched edges.
+
+Let $E_i$ denote existence of an augmenting path avoiding both endpoints of matched edge $i$. The event $E_i$ and all $D_j$ with $j\ne i$ are jointly independent of the bit block defining $D_i$, in the sense that their entire vector is independent of that block. Indeed no sampled edge in the block can belong to a path avoiding those endpoints. Therefore, conditional on just $D_i$ occurring among the direct events, the probability of $E_i$ equals its probability given none of the direct events, at most $c$. A null conditioning event has weight zero and may be skipped. If $Y=2$ with just $D_i$ occurring, two disjoint augmenting paths must include one using just one matched edge, since $d\le3$. That edge must be $i$, so $E_i$ is necessary. It need not be sufficient.
+
+Counting the cases of no direct event and of exactly one gives
+\[
+ p_1=\Pr(Y=1)\ge P c +P(1-c)\sum_i r_i,\qquad
+ \frac{p_1}{p_0}\ge\frac c{1-c}+\sum_i r_i .
+\]
+The $d+1$ numbers $1/(1-c)$ and $1+r_i$ have product $1/p_0$. The arithmetic-geometric mean inequality gives
+\[
+                p_1\ge (d+1)\big(p_0^{\,d/(d+1)}-p_0\big).
+\]
+This is the mass at one of the binomial with $d+1$ trials and mass $p_0$ at zero. It bounds the second survival probability in the required direction. Since $d+1\le4\le m$, padding completes the proof.
+
+\paragraph{Boundary of the argument.}
+With four fixed disjoint edges, two disjoint alternating paths of length five can already increase the matching size to six without any direct event. Take two disjoint paths on six vertices each, fix the second and fourth edges of each, and sample the rest. At the other boundary, three fixed edges can permit three disjoint direct augmentations and hence require a second-index comparison. Three disjoint paths of length three with their middle edges fixed give an example. These examples identify failures of the reductions above. Neither is a counterexample to the comparisons themselves. No general survival log-concavity claim is needed.
+
+\section{Two estimates on finite product spaces}
+
+The extension to matching number six uses two different comparisons. All spaces in this section have finite support. A coordinate can itself be a block of random variables. There is no ordering assumption on its states.
+
+\begin{lem}\label{three}
+Let $A,B$ be events on three independent coordinates. No element of $A$ agrees in two coordinates with an element of $B$. Put $a=\Pr(A)$, $b=\Pr(B)$. If $S_3(\Bin(4,p))=a$, then
+\[
+                       b\le\Pr(\Bin(4,p)\le1).
+\]
+\end{lem}
+\begin{proof}
+Let $u$ be the measure of the projection of $A$ onto the last two coordinates. The projection of $B$ avoids it. The cases $u=0,1$ are immediate. In each first-coordinate section let the two conditional measures be $a_i,b_i$. Then $a_i\le u$, $b_i\le1-u$. Within the section their projections onto either of the last two coordinates are disjoint. Bounding both measures by the products of the corresponding projection measures, then applying Cauchy--Schwarz, gives $\sqrt{a_i}+\sqrt{b_i}\le1$.
+
+Put $x=\sqrt u$, $y=\sqrt{1-u}$, $s=(1-y)^2$. The convex function $(1-\sqrt z)^2$ on $[s,u]$ lies below its secant. To the left of $s$ the extended secant is at least $1-u$. Hence, including the case of an empty section,
+\[
+ b+\lambda a\le y^2+\lambda(1-y)^2,\qquad
+ \lambda=\frac{x(1-x)}{y(1-y)} .
+\]
+Here we have averaged the affine bounds using the weights of the sections.
+
+Write $a(p)=4p^3-3p^4$, $b(p)=(1-p)^3(1+3p)$. The derivative of $b(p)+\lambda a(p)$ is $12p(1-p)(\lambda p-(1-p))$. It suffices to compare its minimum at $p=1/(1+\lambda)$ with the preceding right hand side. Parametrize $x=2t/(1+t^2)$, $y=(1-t^2)/(1+t^2)$ with $0<t<1$, and set $t=v/(1+v)$. Then
+\[
+ U=1+v,\quad V=v(1+2v),\quad T=1+2v+2v^2,\quad
+ \lambda=U/V,\quad y=(1+2v)/T .
+\]
+On multiplying $b(p)+\lambda a(p)-y^2-\lambda(1-y)^2$ at the minimum by $VT^2(2U+2V)^4$, expansion gives
+\[
+  v^3(32+272v+1120v^2+2848v^3+4864v^4+
+                5696v^5+4480v^6+2176v^7+512v^8).
+\]
+All coefficients are positive. This proves the comparison, including $a=0,1$ by the same bound.
+\end{proof}
+
+\begin{lem}\label{four}
+Let $X_0,\ldots,X_3$ be independent. For each of the six unordered pairs of indices, an event is determined by those two coordinates alone. Let $Q$ be the probability that none occurs and $W$ the probability that two events on disjoint pairs occur. Then
+\[
+                        W\le 1-4Q^{3/4}+3Q .
+\]
+\end{lem}
+\begin{proof}
+The following proof includes a finite polynomial certificate. The source \texttt{six.py} and its expected output accompany this paper. We give the reductions, the enumeration rule and the nonnegativity test explicitly.
+
+\paragraph{Reduction to bits.}
+Fix the events and all the marginal laws but one. Both $Q$ and $W$ are linear in the remaining vector of masses. Preserve its total mass and $Q$ while maximizing $W$. An extreme maximizer has at most two positive masses. Indeed any three positive positions have a nonzero perturbation preserving the two equations, and both small signs are feasible. Repeat for each coordinate. Earlier supports do not increase, $Q$ is unchanged and $W$ can only increase. A constant coordinate can be represented by two copies of one state. Thus it suffices to treat bits with arbitrary biases.
+
+Let $S\subseteq\{0,1\}^4$ be the set where none occurs. Each pair event is contained in the set of patterns absent from the projection of $S$ to its pair. Enlarge every event to this latter set. No point of $S$ is removed and every point outside $S$ remains covered. This proves also that $S$ is the intersection of the six inverse images of its pair projections. We can suppose $S$ is nonempty.
+
+If a coordinate is constant on $S$, declare a violation whenever that coordinate has its other value. Use one more violation for failure of the joint restriction on the remaining free coordinates. These flags are independent, with probability $Q$ of no flags. An absent pattern touching a constant coordinate requires a flag on a constant coordinate of its pair, since every free coordinate takes both values on $S$. At most one of two disjoint pairs can lie entirely among the at most three free coordinates. Thus $W$ requires at least two flags. There are at most four flags after discarding an empty restriction. For independent flags with probability $Q>0$ of none, pad to four and apply the arithmetic-geometric mean inequality to the reciprocals of their individual failure probabilities. The probability of exactly one flag is at least $4(Q^{3/4}-Q)$. This proves the result in this case. The bound at $Q=0$ is immediate.
+
+\paragraph{Enumeration.}
+Represent a point by $i=\sum_j 2^j X_j$, and a set by the integer $\sum_{i\in S}2^i$. For every integer from 1 to 65535, retain the masks with both values in each coordinate that equal the intersection just described. For each point test whether its two patterns are both absent for any of the three partitions into two pairs. Let $D$ be the resulting set of points, so the enlarged $W$ is $\Pr(D)$. Ignore empty $D$. Under coordinate permutations and separate bit flips, take the smallest integer in each orbit.
+
+If one fixed partition works throughout $D$, use the two independent absent-pattern flags for that partition. Their probability of no flags is at least $Q$. The same arithmetic-geometric mean bound applies, since $1-4Q^{3/4}+3Q$ is decreasing on $[0,1]$.
+
+For representative 399 the sets are $S=\{0,1,2,3,7,8\}$ and $D=\{13,14\}$ in point notation. With the four bit probabilities $p,r,c,d$ in order, put $a=1-pr$, $b=1-(1-p)(1-r)$. Then
+\[
+ W=cd(a+b-1)\le ca\,db,\qquad Q=1-ca-db+W .
+\]
+Hence $Q\le(1-\sqrt W)^2$, so $W\le(1-\sqrt Q)^2$. This is the two-flag bound with both failure probabilities equal to $\sqrt Q$.
+
+\paragraph{Polynomial check for all other representatives.}
+Introduce the odds $z_j$ of a bit being one and write $z^i=\prod_{j:i_j=1} z_j$ for a point $i$. Put
+\[
+ T=\prod_j(1+z_j),\qquad A=\sum_{i\in S} z^i,\qquad B=\sum_{i\in D} z^i .
+\]
+Since $T-B+3A\ge0$, the desired inequality is equivalent to
+\[
+                 (T-B+3A)^4-256A^3T\ge0 .
+\]
+Its degree in each variable is at most four. For any subset of the four variables invert them and clear the denominator by their fourth powers. It suffices on each such chart to take $z_j\le1$. Substitute $z_j=w_j/(1+w_j)$ and multiply by $\prod_j(1+w_j)^4$. Test all orders of the $w_j$ by replacing the smallest with $t_0$, the next with $t_0+t_1$, and so on, with $t_i\ge0$. Boundary cases follow by continuity of the original probabilities.
+
+There are 2,692 retained masks in 22 symmetry classes. Thirteen classes admit one fixed partition, and 399 was handled separately. The polynomial representatives are
+\[
+          281,\ 283,\ 303,\ 384,\ 385,\ 386,\ 387,\ 395 .
+\]
+There are $8\cdot16\cdot24=3072$ choices of representative, inversion and order. In 2,352 cases the coefficients suffice before ordering, and in 686 more they suffice after ordering. The remaining 34 cases use 246 square subtractions in all.
+
+The checker expands in integer arithmetic. For nonnegative coefficients the test ends immediately. Otherwise, at a negative monomial with exponent vector $e$ it finds two available positive monomials with exponents $u,v$ and $u+v=2e$. With $h,\rho$ positive rationals it deducts $h\rho$ and $h/\rho$ from the two coefficients and adds $2h$ at $e$. Each such step subtracts the nonnegative expression
+\[
+               h\left(\sqrt{\rho\,t^u}-\sqrt{t^v/\rho}\right)^2 .
+\]
+It checks coordinatewise exponent equality and nonnegative final coefficients. Choices of pairs and rational weights affect success of the test but never its validity. The total degree never exceeds sixteen, so base seventeen stores each exponent without carry. No grid of real probabilities is used.
+\end{proof}
+
+\section{Sampled matchings through matching number six}
+
+\begin{thm}\label{six}
+For a finite loopless graph of matching number at most six with arbitrary fixed edges and $m$ independently sampled edges, let $d$ be the matching number of the fixed graph. Let $\nu$ be the matching number after sampling. Then $Y=\nu-d$ has the $m$-trial comparison. In particular $\nu$ has the $(m+d)$-trial and the Poisson comparisons.
+\end{thm}
+
+\begin{proof}
+Induct on $m$ as in the preceding matching argument, using Lemma~\ref{mix} when an improving singleton exists. With no such edge, fix a maximum fixed matching $M$. As proved above,
+\[
+                   Y\le\min(d,6-d,\lfloor m/2\rfloor).
+\]
+Each augmenting path uses at least two sampled edges and at least one edge of $M$. We can assume $2\le d\le4$ and $m\ge4$, since otherwise $Y$ is at most one. Only $d=3$ can require a comparison at the second index.
+
+\paragraph{The second index.}
+If $d=3$ and $Y=3$, three disjoint augmenting paths use just one matched edge each. Each path is determined by edges from that matched edge to uncovered vertices. Take these three independent blocks of random bits, assigning other bits arbitrarily to one of the blocks. If any single block is changed, the other two disjoint paths remain. Thus the events $\{Y=3\}$ and $\{Y\le1\}$ satisfy Lemma~\ref{three}. It follows that $S_2(Y)$ is at least the second binomial tail with four trials fitted to $S_3(Y)$. Equivalently $S_3(Y)\le g_{4,2}(S_2(Y))$. Padding to $m$ is valid by the trial monotonicity proved above.
+
+\paragraph{The first index.}
+Use the independent direct events $D_i$ of the preceding proof. If $p_0=\Pr(Y=0)=0$ the first comparison is automatic. Otherwise write $a_i=\Pr(D_i)<1$, $P=\prod_i(1-a_i)$, and let $k$ count the positive $a_i$. Condition on the event $F$ that none occurs. Denote $\Pr(Y=0\mid F)$ by $q_0$, so $p_0=Pq_0$. We claim that for an integer $l$ with $1\le l\le m-k$,
+\[
+                \Pr(Y=1\mid F)\ \ge\ l q_0(q_0^{-1/l}-1).
+\]
+If the conditional gain is at most one almost surely, take $l=1$. Indeed $2k\le m$, since a direct path needs two sampled edges and the blocks are disjoint.
+
+Otherwise two disjoint augmenting paths under $F$ use at least two matched edges each. Thus $d=4$, both paths have length five and the conditional gain is at most two. On this positive-probability event at least four sampled edges are present, and at least one sampled edge from each of the $k$ blocks is absent. For the last assertion, every positive-probability direct event has a possible path which would be present if all sampled edges in its block were present. Hence $m\ge4+k$.
+
+The four blocks of edges to uncovered vertices remain mutually independent under $F$, because each restriction concerns just one block. Assign each sampled edge joining different matched edges to the block of the smaller index. Such edges are independent of the conditioning and one another. For $i<j$ the event that an augmenting path uses exactly matched edges $i,j$ now depends only on the two enlarged blocks. Its middle edge joins the two matched edges. Ignore all other random bits when checking these pair events. A gain of two under $F$ implies two events on disjoint pairs. The converse is unnecessary because paths can compete for uncovered vertices. The probability $Q$ of none of these pair events, under $F$, is at least $q_0$, since a longer path could also increase the matching number. Lemma~\ref{four} and monotonicity imply
+\[
+       \Pr(Y=2\mid F)\le 1-4Q^{3/4}+3Q\le1-4q_0^{3/4}+3q_0.
+\]
+This proves the claim with $l=4$.
+
+For a realization with just $D_i$ among the direct events, gain at least two implies some augmenting path avoiding both ends of edge $i$ of $M$. Indeed a matched vertex on an augmenting path forces the use of its matched edge, so at most one of two disjoint paths can touch either end. Existence of an avoiding path is independent of the entire $i$th direct-event block jointly with all other direct events. Hence its conditional probability given just $D_i$ is at most $1-q_0$, as it is under $F$. Counting the cases of no direct event and exactly one now yields
+\[
+       \frac{\Pr(Y=1)}{p_0}
+       \ge l(q_0^{-1/l}-1)+\sum_{i:a_i>0}\big((1-a_i)^{-1}-1\big).
+\]
+There are $l+k$ reciprocal factors, using $l$ copies of $q_0^{-1/l}$, with product $1/p_0$. Pad by ones to $m$ and apply the arithmetic-geometric mean inequality. The resulting lower bound $m(p_0^{-1/m}-1)$ is exactly the first-index comparison in odds form. All larger indices have either been treated or have zero upper tail. The deterministic shift and Poisson conclusions follow as before.
+\end{proof}
+
+The directed bipartite application now permits six vertices on the smaller side. At matching number seven and $d=4$, a gain of three can use two direct paths and one longer path. The proof above supplies no general choice of three predetermined blocks in this case. No unrestricted statement on random networks follows.
+
+\section*{Reproduction and scope}
+
+The accompanying \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018/code/terminal-arcs}{program and reference output} check the two mixture regimes, directed cut minima on three internal vertices, three simultaneous capacity laws, forests in a labeled three-by-three bipartite graph, and sampled matching gains on graphs with up to ten vertices. A dyadic separator $p$ is accepted only after integer checks of both $T_{n,k}(p)\le S_k$ and $T_{n,k+1}(p)\ge S_{k+1}$. Exact matches and trivial tails are handled directly. These examples are independent of the proofs. The separate file \texttt{six.py} in the same directory is part of the proof of Lemma~\ref{four}. Run it with Python 3.10 or later and assertions enabled. Its output should match \texttt{six.txt}. It also verifies the expansion in Lemma~\ref{three}.
+
+This manuscript accompanies \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-466}{entry PC-IDP-01-466} of \emph{Interdisciplinary Problems, Volume I}. It uses the input-profile variation from the \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018/code/trial-closure}{companion paper on sums} in the same release. No priority or resolution of the unrestricted network conjectures is asserted. Original text and data are available under CC BY 4.0 and original software under the MIT license.
+
+\begin{thebibliography}{9}
+\bibitem{gladkov} N. Gladkov. \href{https://arxiv.org/abs/2408.08457v2}{Percolation inequalities and decision trees}. arXiv:2408.08457v2, Conjectures 1.4 and 10.2.
+\bibitem{ff} L. R. Ford, Jr. and D. R. Fulkerson. \href{https://doi.org/10.4153/CJM-1956-045-5}{Maximal flow through a network}. Canadian Journal of Mathematics 8 (1956), 399--404.
+\bibitem{yu} Y. Yu. \href{https://arxiv.org/abs/1010.2043}{Relative log-concavity and a pair of triangle inequalities}. Theorem 2, attributed there to T. M. Liggett, \href{https://doi.org/10.1006/jcta.1997.2790}{Ultra logconcave sequences and negative dependence}.
+\end{thebibliography}
+\end{document}

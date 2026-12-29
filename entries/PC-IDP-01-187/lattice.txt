@@ -1,0 +1,5 @@
+Cycle coefficients -2 3 1
+Marks 3 representatives 153 arrays 58752
+Coefficient SHA-256 6d5e0753e05f1c3d591e7f2b3b509f0d71691c7deba13d067016dc526a7e6803
+Marks 4 representatives 392 arrays 75264
+Coefficient SHA-256 30beee8bda7507a32414f7e7413c6872d08f605290d646ec1a7ee099140665e3

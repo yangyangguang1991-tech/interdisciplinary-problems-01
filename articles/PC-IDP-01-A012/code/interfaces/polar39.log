@@ -1,0 +1,16 @@
+levels [3] max bits 12
+products 24 distinct nonzero 9 need interior 6 reduced 6 entries 15
+coefficient bound 3 degree 1
+table tests3lower.bin d9f74847ead1d2904580e52aa13aaa35cb3e5e23d41d55b11a025a23a45553a6
+levels [4] max bits 16
+products 32 distinct nonzero 12 need interior 2 reduced 2 entries 8
+coefficient bound 3 degree 1
+table tests3upper.bin 82e263b9bd8783c4dc32a924194fb66458a9f4b170fb078f1a3553859e84ea68
+levels [4, 4, 5, 5, 6] max bits 60
+products 153600 distinct nonzero 25399 need interior 13651 reduced 12375 entries 83664
+coefficient bound 1219591366 degree 12
+table tests4lower.bin 52c1568e8f3d04692a373d78faf5fc8f056225c0ce9d768e9e22793edab2688b
+levels [4, 4, 5, 5, 7] max bits 65
+products 179200 distinct nonzero 36141 need interior 2799 reduced 2561 entries 27016
+coefficient bound 1198808 degree 8
+table tests4upper.bin c8412c52b4436f93eddad1d0339465e23d7413792639f44e51264f524d11475b

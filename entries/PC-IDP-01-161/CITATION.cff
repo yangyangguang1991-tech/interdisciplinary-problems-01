@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-161 / A common mean excludes two closed matching groups"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For an odd prime $p$, assume four positions per cell and coordinate means depending only on row and column respectively. Suppose each jointly closed group has the same four levels in every cell or has two full levels $A,B$ and double levels $C_i$ with $2\\sum_i C_i=p(A+B)$. The common mean identifies the group modulo $p$. At most one group is jointly closed and at least $p-1$ edges cross between groups."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-161"

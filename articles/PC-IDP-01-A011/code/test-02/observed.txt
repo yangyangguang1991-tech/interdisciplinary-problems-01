@@ -1,0 +1,6 @@
+partitions 15 diagonal 60 coupled 30
+first identity 504
+second identity 224
+abstract partition law, not a graph counterexample: PASS
+independent coefficient check: PASS
+PASS rational identities

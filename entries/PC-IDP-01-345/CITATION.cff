@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-345 / Cographic independent sets with long circuits"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The proposed connected-law transfer gives positive inclusion covariance for dual independent sets weighted by $x^{\\lvert I\\rvert}$ at any $x\\gt 0$. Apply the uniform construction at zero with common activity $1/x$. The complement identifies the connected law with the independent-set law of the cographic matroid. Its circuits are bonds, so its girth equals the host edge connectivity."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-345"

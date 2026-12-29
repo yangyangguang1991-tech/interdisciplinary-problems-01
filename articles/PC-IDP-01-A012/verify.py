@@ -1,0 +1,54 @@
+"""Finite local checks. Run with Python 3.11 or newer, without -O."""
+from collections import Counter
+from fractions import Fraction as Q
+from itertools import combinations, product
+from math import comb, gcd, sqrt
+from pathlib import Path
+import sys, hashlib
+if not __debug__:
+    raise SystemExit("Assertions must be enabled.")
+HERE=Path(__file__).resolve().parent
+def digest():
+    f=HERE/'SHA256SUMS'
+    if not f.is_file():
+        raise FileNotFoundError(f)
+    n=0
+    for line in f.read_text('ascii').splitlines():
+        key,name=line.split('  ',1)
+        path=(HERE/name).resolve()
+        assert path.is_relative_to(HERE)
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==key,name
+        n+=1
+    print("Verified files",n)
+
+def components(n,edges):
+    block=list(range(n))
+    for u,v in edges:
+        x,y=block[u],block[v]
+        block=[x if i==y else i for i in block]
+    return block
+
+def sums(row):
+    a=[0]
+    for v in row:
+        a += [u+v for u in a]
+    return a
+
+def indicators(row):
+    return [x for x in product((0,1),repeat=len(row))]
+def test():
+    count=0
+    for a,b,d in product(map(lambda i:Q(i,7),range(1,7)),repeat=3):
+        c=a*b*d-a*b*b*d
+        p=a*d*(1-b)
+        assert c==p*max(b,a*b*d)
+        count+=1
+    # Consistency of the reported census subtotals.
+    assert 207350+17642==224992
+    assert 2226154+84614==2310768
+    assert 623+320==23*41
+    print("Sharp path examples",count)
+
+if __name__=="__main__":
+    digest()
+    test()

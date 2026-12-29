@@ -1,0 +1,73 @@
+{
+  "id": "PC-IDP-01-444",
+  "title": "All thresholds from the disconnection probability",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For a cofacial pair put $p_0=\\Pr(K=0)$. Then $\\Pr(K\\lt k)\\ge p_0\\sum_{j=0}^{k-1}(-\\log p_0)^j/j!$ for $k\\ge1$, with limits at the endpoints. At level one the matching parameter is $-\\log p_0$. Monotonicity bounds all later parameters by that value. In particular the probability of exactly one path in the optimal packing is at least $-p_0\\log p_0$.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 10.2",
+      "identifier": "arXiv:2408.08457v2#page=19",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=19"
+    },
+    {
+      "name": "Gladkov, event definitions",
+      "identifier": "arXiv:2408.08457v2#page=17",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=17"
+    },
+    {
+      "name": "Gladkov, manuscript",
+      "identifier": "arXiv:2408.08457",
+      "url": "https://arxiv.org/abs/2408.08457"
+    },
+    {
+      "name": "Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    },
+    {
+      "name": "Barlow, Marshall and Proschan, monotone hazard rates",
+      "url": "https://kylewoodward.com/blog-data/pdfs/references/barlow%2Bmarshall%2Bproschan-the-annals-of-mathematical-statistics-1963A.pdf#page=1",
+      "identifier": "Ann. Math. Statist. 34"
+    },
+    {
+      "name": "Saumard and Wellner, review of log-concavity",
+      "url": "https://arxiv.org/abs/1404.5886",
+      "identifier": "arXiv:1404.5886"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O018"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F018"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

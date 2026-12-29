@@ -1,0 +1,4 @@
+k total discarded first second valuation-obstruction
+1 4 0 2 2 0
+2 36 20 8 8 0
+3 400 316 36 36 12

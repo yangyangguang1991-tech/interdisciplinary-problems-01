@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-153 / The high-rank case at arity 36"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At arity 36 the rank-three argument excludes configurations satisfying the stated deletion, orientation and layer hypotheses. Some dependent triples remain outside this reduction. The dependent rank-three case has four active directions with masses $2,2,3,3$. A product argument requires proving equality in each layer count."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-153"

@@ -1,0 +1,8 @@
+P 1 tested 324 minimum 36
+P 2 tested 324 minimum 144
+P 1 tested 324 minimum 36
+P 2 tested 324 minimum 144
+Degree 4 quadratic 144 60 4
+Degree 5 quadratic 480 106 6
+Degree 6 quadratic 1800 276 12
+Degree 7 quadratic 4104 570 22

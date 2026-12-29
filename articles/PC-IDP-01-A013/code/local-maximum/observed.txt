@@ -1,0 +1,4 @@
+32768 subsets and 15 positive leading minors
+Relative activity radius 1e-12. Relative q radius 1e-46.
+Strict bounds on 10^50 times the local maximum: 1120755472138313784952184710691968034953345533 1120755472138313784952184710691968034953345535
+PASS rational center and curvature checks

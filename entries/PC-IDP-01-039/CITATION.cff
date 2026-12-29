@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-039 / A composite odd factor defeats a counting bound"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At shift nine one obtains at least $\\lfloor(n-1)/2\\rfloor 2^{n-1}\\varphi(2^n+9)$ solutions in the block construction. Johnson has prior work on the composite obstruction. Vary the split of two factors of three. Counting requires separation of the unit orbits up to reversal. Counting ordered splits as independent would overstate this bound."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-039"

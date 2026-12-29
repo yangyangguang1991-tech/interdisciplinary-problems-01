@@ -1,0 +1,2 @@
+Directed four-vertex laws 531441 interior comparisons 1594323
+Return-arc Hessians 2187 conditioned matrix identities 8748

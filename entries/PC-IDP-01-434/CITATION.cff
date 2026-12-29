@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-434 / The two dual directions of a capacity bound"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For an oriented primal edge with left and right faces $L,R$, put length $c$ on $R\\to L$ and zero on $L\\to R$. The two inequalities are $0\\le\\phi(L)-\\phi(R)\\le c$. For a signed undirected flow use one undirected length $c$. The added zero arc is deterministic. The two constraints on a single undirected edge must use the same capacity."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-434"

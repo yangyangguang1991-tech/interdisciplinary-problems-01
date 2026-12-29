@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-287 / Six and seven internal vertices"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The reported census gives 138 and 245 internal graph types and 207350 and 17642 rows, respectively. Allowing all six terminal edges leaves 2310768 exponent patterns. The terminal edges may have exponent zero, one or two. Include them in the count even though they do not affect the internal graph isomorphism."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-287"

@@ -1,0 +1,6 @@
+Crossing ends, same width, cases 2 True 56
+Crossing ends, same width, cases 4 False 300
+Crossing ends, same width, cases 4 True 4054
+No local exceptions in the specified integer window.
+Four-position cubic identities 38400
+Opposite width tests, admissible switches 1520 38

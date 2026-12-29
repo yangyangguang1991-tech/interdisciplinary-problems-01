@@ -1,0 +1,3 @@
+Short paths 0 samples 10840 omissible counts [(1, 9016), (2, 1344), (3, 384), (4, 96)]
+Short paths 1 samples 2804 omissible counts [(1, 2340), (2, 352), (3, 96), (4, 16)]
+Finite tests of three-path packings only.

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-142 / A candidate at arity sixty"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The displayed sixty-point coefficient list cannot give the prescribed approximation by a bounded number of progressions. More generally the obstruction holds for a base with distinct first coordinates and a joint maximum together with a positive vertical translate. The window of Fourier zeros has a vertical marginal that depends only on the second valuation. A finite convolution extends the concentration estimate to scales separated in the two coordinates. Explicit digit sets then yield two kernels with incompatible Fourier and concentration bounds."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-142"

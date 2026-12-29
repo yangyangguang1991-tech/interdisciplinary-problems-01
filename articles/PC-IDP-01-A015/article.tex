@@ -1,0 +1,348 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Giant components under cut perturbations}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-A015 / Probability theory}{Giant components under cut perturbations}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\section{Mean field and perturbations}
+For a symmetric nonnegative matrix $W$ with zero diagonal use the edge law proportional to $q^{k(A)}\prod_{ij\in A}w_{ij}$ with $0<q<1$. Compare with a constant complete or balanced complete bipartite benchmark $B$ of asymptotic row sum $c$. Write $\Delta=\max_{S,T}\lvert\sum_{i\in S,j\in T}(W-B)_{ij}\rvert$. The proposed transfer assumes $\Delta=o(n)$ and $\max w_{ij}=o(1)$.
+
+For $0<x<1$,
+\[
+ \frac{\log(1-(1-q)x)-\log(1-x)}{x}
+ =\int_{1-q}^{1}\frac{ds}{1-sx}.
+\]
+This increases strictly from $q$ to infinity. Thus the giant equation has the stated unique positive root above the threshold. Take $\theta=0$ below or at threshold and put $\rho=q/(1-(1-q)\theta)$, $a=c/\rho$. Then $1-\rho\theta=(1-\theta)/(1-(1-q)\theta)=e^{-a\rho\theta}$. When $\theta>0$ the number $1-\rho\theta$ is the smaller extinction root by strict convexity. Otherwise $a\le1$. The total finite-progeny probability of a Poisson branching process of mean $a$ is this root. Its mass at $k$ follows by Lagrange inversion of $T(z)=z\exp(a(T(z)-1))$. Multiplying the total by $q/\rho$ gives exactly $1-\theta$.
+
+\section{Two cut bounds}
+Put $D=W-B$. Any signed bilinear sum $\sum D_{ij}s_i t_j$, with signs equal to plus or minus one, is bounded by $4\Delta$ in modulus by splitting both index sets by sign. Choosing the same independent sign for the row and column of each block and taking the expectation proves the same-block estimate. For the row estimate set $v_{iA}=\sum_{j\in A}D_{ij}$ and $Y_i=\sum_A\epsilon_A v_{iA}$ for independent uniform signs. Then $\mathbb EY_i^2=\lVert v_i\rVert^2$ and $\mathbb EY_i^4\le3\lVert v_i\rVert^4$ by expansion. Interpolation between the first and fourth moments gives $\mathbb E\lvert Y_i\rvert\ge\lVert v_i\rVert/\sqrt3$. For each realization use its row signs to see $\sum_i\lvert Y_i\rvert\le4\Delta$. Averaging proves the result. Neither inequality forces a uniform bound on every individual row.
+
+Finally $Z(\alpha)=\sum_A q^{k(A)}\alpha^{\#A}\prod_{e\in A}w_e$ has logarithmic derivative $\alpha Z'(\alpha)/Z(\alpha)=\mathbb E_\alpha\#A$ and second derivative with respect to $\log\alpha$ of $\log Z$ equal to the variance. Integrate from zero using $Z(0)=q^n$. Passing to limits requires control at zero, available when the sum of weights is $O(n)$ by the one-edge upper bound $\alpha w_e/q$. The transfer below uses the specified conditioning and concentration estimates.
+
+\section{Conditioning, transfer and the giant component}
+Here $m$ is the number in each class and $n=m$ or $2m$. In one class the reference has activity $c/m$ on distinct vertices. In two classes it has this activity only across the two equal parts. Assume $c>0$, $\max w_{ij}=o(1)$ and $\Delta=o(n)$ as above. All limits are for fixed $q\in(0,1)$. We give details because control of bounded components alone would allow several large components.
+
+\paragraph{The independent parent graph.}
+Use the component-coloring idea from the complete-graph work of Bollobas, Grimmett and Janson. Take $M$ nearest to $m/\rho$ in each class, with independent opening probability $c/(m+c)$ on eligible edges. The expected offspring converges to $a=c/\rho$. Breadth-first search stopped upon finding more than a fixed $K$ vertices has $M-O(K)$ candidates per step and probability $O(K^2/M)$ of extra edges among discovered vertices. The binomial-to-Poisson limit for the finitely many steps gives the rooted tree law, alternating classes in the bipartite case. Its finite size probabilities are $b_k=e^{-ak}(ak)^{k-1}/k!$ and the surviving fraction is $\eta=\rho\theta$ by the generating function above.
+
+The count of vertices of any selected rooted types of size at most $K$ changes by at most $2K$ on changing one edge. This includes a change of internal type without a merger. In the exposure martingale a difference $Y$ is bounded by $2K$ and has conditional variance at most $4K^2p(1-p)$ for edge probability $p$. Total conditional variance is $O_K(M)$. For $|t|2K\le1$, Taylor expansion and centering bound each conditional exponential moment by $\exp(2t^2\mathbb E(Y^2\mid\text{past}))$. Iterating and taking small fixed $t$ of either sign gives exponentially small probabilities for fixed proportional deviations. The same argument works for independent bounded component colors.
+
+For sufficiently large fixed $K$, the mass in components larger than $K$ is consequently within a prescribed tolerance of $\eta M$ per class except with exponentially small probability. This proves the needed upper bound, including the subcritical and critical cases. If $a>1$, start at probability $a'/M$ for $1<a'<a$ very close to $a$ and sprinkle independent edges to reach the desired probability. The second probability is at least $\beta/M$ for some $\beta>0$. Candidate components larger than $K$ after the first exposure contain at least $\gamma M$ vertices of each class with fixed $\gamma>0$. Their mass per class can be made arbitrarily close to $\eta M$ by continuity of survival, choosing $a'$ and then $K$.
+
+Split the candidates into two groups with at least $\epsilon M$ vertices each. There are at least $\epsilon^2M^2$ eligible cross pairs in one class. For two classes write the group sizes divided by $M$ as $(l,r),(l',r')$. Then $lr'+rl'$ has a strictly positive minimum on the compact domain given by the group lower bounds, the class lower bounds and sizes at most one. A zero would force all candidates onto one side. A union bound over at most $2^{2M/K}$ splits gives an exponentially small probability of a split with no sprinkled edge across it when $K$ is large. With total candidate mass at least $3\epsilon M$, the absence of such a split forces one component to contain all but $\epsilon M$ candidate vertices. Otherwise either one component already supplies a valid group or accumulating groups of size below $\epsilon M$ does. The finite-component upper bound now gives largest fraction $\eta$ per class and sublinear second component, with exponentially small probabilities for every fixed positive tolerance.
+
+\paragraph{Exact class counts.}
+Color whole components red independently with probability $q$. Conditional on a specified red vertex set, all cross-color edges are closed and the component factors are $q$ for red and $1-q$ for blue. Thus the two induced graphs are independent. Given exactly $m$ red vertices per class the red graph under a relabeling using only the red set has the required benchmark distribution, by exchangeability.
+
+The conditioning event costs at most $\exp(o(M))$ in inverse probability. Leave the isolated vertices uncolored. In each class their number $I$ satisfies $I/M\to e^{-a}>0$. In the supercritical case first require the giant to be red, at cost $q$. The remaining nonisolated red counts differ from their conditional means by $o_{\Pr}(M)$ since the variance is at most total size times the remaining largest component size. When $\eta=0$ the same estimate applies without precoloring. Since $\eta+q(1-\eta)=\rho$, the remaining required count in each class is $qI+o_{\Pr}(M)$. On an event of probability bounded away from zero the errors can be bounded by a common deterministic $o(M)$. Stirling's formula for each independent binomial count gives point mass $\exp(-o(M))$ at these integers. This proves the cost bound.
+
+Fixed finite red type counts before conditioning concentrate exponentially about $q$ times the parent frequencies by the bounded color estimate. Therefore after conditioning they converge, divided by $m$, to $q/\rho$ times those frequencies with exponential concentration. If $\eta>0$ and the giant is blue, the bounded components and the residual large components together supply at most $q(1-\eta)+\epsilon$ red fraction per class except with exponentially small probability. Take $\epsilon<\eta/2$. This is incompatible with the prescribed count. Thus the conditioned giant has fraction $\eta/\rho=\theta$ on each side, with second component sublinear. At $\eta=0$ the parent upper bound suffices.
+
+\paragraph{Tilting a bounded component statistic.}
+Let $F=\sum_C f(C)$ with bounded $f$ determined by the class-marked component type, vanishing for sizes above $K$. Include $\exp(tF)$ in the partition function $Z_t$. Interpolate along $U=B+s(W-B)$, with $B$ the benchmark matrix. On an absent edge $ij$ let
+\[
+ R_{ij}=q^{-{\bf1}_{i\not\sim j}}\exp(t(F(A+ij)-F(A))),
+\]
+and put $R_{ij}=1$ on present edges. These multipliers are uniformly bounded for fixed $t,K$. Expanding by the edge gives
+\[
+ \frac{\partial\log Z_t}{\partial U_{ij}}=
+ \frac{\mathbb E_{\rm closed} R_{ij}}{1+U_{ij}\mathbb E_{\rm closed} R_{ij}}
+ =\mathbb E R_{ij}+O(U_{ij}).
+\]
+The closed conditional law is the deleted law and the open probability is $O(U_{ij})$. Multiplying the error by $|W_{ij}-B_{ij}|$ and summing gives $o(n)$ because total activity is $O(n)$ and maximum activity vanishes.
+
+On a fixed configuration give each vertex its rooted small-component type, or a large-component label. For different components the multiplier depends only on two labels, so each term uses a rectangle of the cut estimate. On the same large component correct $1/q$ to one using the same-block estimate. Within small components at most $O_K(n)$ pairs need correction, each contributing $o(1)$. These bounds are uniform, so integration gives $|\log Z_t(W)-\log Z_t(B)|=o(n)$. For a benchmark frequency $z$ with $|F/n-z|\le L$ and fixed tolerance $\epsilon$, both centered exponential moments are at most $e^{tn\epsilon/2}+e^{tnL-\delta n}$ for small positive $t$. Apply the comparison at $t,-t,0$, choose $tL<\delta$, and use Markov's inequality to transfer exponential concentration of finite-type frequencies.
+
+\paragraph{The missing mass forms one giant.}
+Let $H$ be the sum over components of $(|C|/n)^2$ in one class and of $|C\cap L|\,|C\cap R|/m^2$ in two classes. For the scaled matrix $U=xW/c$ and likewise for the benchmark, multiply the untilted derivative by each activity, sum and use the same-block estimate. This gives
+\[
+             \mathbb E_U|A|/n=\frac{x}{2q}\{1-(1-q)\mathbb E_U H\}+o(1).
+\]
+On the benchmark $\mathbb E H\to\theta(x,q)^2$. Integrate in $x$ from zero using the derivative bound near zero. The log partition function per vertex thus converges on both models to
+\[
+ \log q+\int_0^c \frac{1-(1-q)\theta(x,q)^2}{2q}\,dx .
+\]
+The ratio of partition functions at $ce^s,c$ gives the exponential moment of $|A|$. Taking small positive and negative $s$ and using differentiability gives exponential concentration of the edge density. Difference quotients of the convex log moment at zero also give convergence of its derivative. Since $q<1$, this proves $\mathbb E_W H\to\theta^2$.
+
+For any $\epsilon>0$ the total fraction above a sufficiently large fixed $K$ is at most $\theta+\epsilon$ in each class with high probability. With $s_C=|C|/n$ and $C_1$ largest,
+\[
+ H\le\sum_C s_C^2\le K/n+(\theta+\epsilon)s_{C_1},\qquad
+ s_{C_1}\le\theta+\epsilon+K/n .
+\]
+The first step uses arithmetic and geometric means in the bipartite setting. For $\theta>0$ a fixed deficit in $s_{C_1}$ with probability bounded away from zero would contradict the limit of the bounded expectation of $H$ by taking $\epsilon$ small enough. Therefore $s_{C_1}\to\theta$ in probability. The class bounds force the same limit on both sides and the second component is sublinear. At zero the first upper bound on large-component mass suffices. No exponential rate for the perturbed giant is needed here.
+
+\paragraph{Individual membership averaged over a class.}
+If $\theta=0$ the size result suffices. Otherwise take a uniform vertex $i$ of a given class. By the partition row bound and the giant result, its row sum tends in probability to $c$, its weight into the largest component tends to $c\theta$, and its maximum weight into another component tends to zero. Omit vertices with row sum above $2c$, a vanishing fraction. For each remaining vertex, isolation has conditional probability at least $\prod_j(1+w_{ij}/q)^{-1}\ge e^{-2c/q}$ by successive exposure. Thus these convergence statements persist when choosing the vertex first and then conditioning it to be isolated. Removing it gives exactly the deleted-vertex law.
+
+To restore vertex $i$, write $v_i(C)=\prod_{j\in C}(1+w_{ij})-1$. Reweight the deleted-vertex law by $\prod_C(1+v_i(C)/q)$ and normalize for that vertex. Each contacted component accounts for one merger. The factor lies between one and $e^{2c/q}$ since $0<q<1$ and expansion gives $1+v_i(C)/q\le\prod_{j\in C}(1+w_{ij}/q)$. Under this bounded tilt, contact occurs independently across components with probabilities $v_i(C)/(q+v_i(C))$. Vanishing maximum activity gives $v_i(C_1)\to e^{c\theta}-1$, so the giant contact probability tends to $\theta$ by its defining equation. The number of added open edges is tight by independent domination with bounded mean. Without contact only a tight number of sublinear components can be joined. Thus contact and membership in the final giant disagree with probability tending to zero. Taking conditional expectations, the triangle inequality and bounded convergence give vanishing class average of the absolute membership-probability error. This result permits exceptional prescribed vertices.
+
+\Needspace{14\baselineskip}\section*{Individual results and open questions}
+
+\Case{PC-IDP-01-351}{Proposed proof / Partially Resolved}{Cut approximation of a random-cluster transition}
+
+For fixed $0<q<1$ the proposed mean-activity threshold is $q$ on complete and balanced bipartite benchmarks under vanishing maximum activity and cut discrepancy $o(n)$.
+
+\textit{Argument and limits.} The supercritical prediction is one giant with fraction $\theta$ on each side. The complete-graph transition is due to Bollobas, Grimmett and Janson.
+
+\begingroup\sloppy
+\paragraph{Threshold versus a scalar fixed point.}
+The row sums of the balanced benchmark tend to $c$, using its side size as the denominator for an edge activity. A total cut discrepancy $o(n)$ changes the mean row sum by $o(1)$, by taking both sets to be the whole graph. In fact, taking the row set where the signed discrepancies are positive and then its complement bounds the sum of absolute row errors by $2\Delta$. Thus almost all rows have the benchmark scale. The branching and transfer argument is still needed to conclude that a macroscopic component has the positive fixed-point fraction. In particular equality of the mean alone is insufficient.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} When $c\le q$ the scalar equation supplies no positive giant fraction, while for $c>q$ it supplies exactly one. Converting the scalar solution to a largest component requires both the finite-component limit and the macroscopic concentration argument. An averaged benchmark estimate need not control any fixed vertex.
+\par\endgroup
+
+\Case{PC-IDP-01-352}{Construction check / Construction reviewed}{The positive root of the giant equation}
+
+The equation $e^{-c\theta}=(1-\theta)/(1-(1-q)\theta)$ has a unique root in $(0,1)$ exactly for $c>q$.
+
+\textit{Argument and limits.} Express the logarithmic quotient divided by $\theta$ as an integral with a strictly increasing integrand. The conditioning parameters are given below.
+
+\begingroup\sloppy
+\paragraph{Uniqueness and the threshold slope.}
+For $0\le x<1$ define $F(x)=\int_{1-q}^1(1-sx)^{-1}ds$. Its derivative is $\int_{1-q}^1 s(1-sx)^{-2}ds>0$ for the given $0<q<1$. The integral diverges logarithmically as $x$ approaches one and $F(0)=q$. Thus $F(x)=c$ has a unique positive solution exactly when $c>q$. Since $F'(0)=q(2-q)/2$, Taylor expansion gives $\theta=2(c-q)/(q(2-q))+O((c-q)^2)$ from above. Division by $x$ excludes the trivial zero of the original equation, which exists for every $c$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Taking logarithms and dividing by $\theta>0$ gives $c=\int_{1-q}^1(1-t\theta)^{-1}\,dt$. This function is continuous and strictly increasing on $[0,1)$, starts at $q$ and diverges at one. Thus there is exactly one positive solution for $c>q$ and none otherwise. At $\theta=0$ the original undivided equation is always an identity.
+\par\endgroup
+
+\Case{PC-IDP-01-353}{Proposed proof / Partially Resolved}{Finite component frequencies}
+
+The proposed limiting fraction in components of size $k$ is $(q/\rho)e^{-ak}(ak)^{k-1}/k!$ with $\rho=q/[1-(1-q)\theta]$ and $a=c/\rho$.
+
+\textit{Argument and limits.} The finite masses sum to $1-\theta$ by the Poisson extinction equation. Bipartite refinements require tracking the root side.
+
+\begingroup\sloppy
+\paragraph{Coefficients of the finite-progeny distribution.}
+For $T=z\exp(a(T-1))$, formal inversion gives
+\[
+ [z^k]T=\frac1k [u^{k-1}]e^{ak(u-1)}
+        =e^{-ak}(ak)^{k-1}/k!.
+\]
+Iteration from zero at $z=1$ selects the smallest nonnegative solution of $t=e^{a(t-1)}$. This is one for $a\le1$ and $1-\rho\theta$ in the positive-giant regime. Multiplication by $q/\rho$ gives total $(q/\rho)-q\theta=1-\theta$. The calculation is for the vertex fraction. Counting components per vertex instead requires an additional division by $k$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Put $\eta=\rho\theta$. The extinction identity is $1-\eta=e^{-a\eta}$ since $a\eta=c\theta$ and $1-\rho\theta=(1-\theta)/(1-(1-q)\theta)$. The finite tree masses therefore sum to $(q/\rho)(1-\eta)=1-\theta$. This tests the normalization on the total population.
+\par\endgroup
+
+\Case{PC-IDP-01-354}{Proposed proof / Partially Resolved}{Exponential concentration for truncated sizes}
+
+Changing one edge alters the vertex count in components of a fixed size $k$ by at most $2k$.
+
+\textit{Argument and limits.} For independent edge revelation the conditional variance is at most $4k^2p_e(1-p_e)$ per edge. The sum is linear in the number of vertices at bounded mean degree.
+
+\begingroup\sloppy
+\paragraph{Sharp sensitivity of a fixed-size vertex statistic.}
+When a newly opened edge is internal, the statistic is unchanged. For a genuine merge, if $r+s=k$ neither component previously contributed and the change equals $k$. Otherwise the change is zero, $-k$ or $-2k$ according as neither, one or both old sizes equal $k$. The last case occurs for an edge joining two components of size $k$, so the bound cannot be improved for this statistic. Deleting an edge reverses the same cases, including a deletion that does not split a component.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} On merging two components of sizes $r,s$, the change in the vertex statistic is $(r+s){\bf1}_{r+s=k}-r{\bf1}_{r=k}-s{\bf1}_{s=k}$. Its absolute value is at most $2k$. Reversing the merge gives the same bound. In independent revelation the two possible conditional means thus differ by at most $2k$.
+\par\endgroup
+
+\Case{PC-IDP-01-355}{Proposed proof / Partially Resolved}{Sprinkling and the second component}
+
+The proposed benchmark proof adds independent edges after identifying large candidate components at a lower intensity.
+
+\textit{Argument and limits.} A union bound over partitions needs a uniform lower bound on the available cross-side pairs. Total component sizes alone need not supply such a bound on a bipartite graph.
+
+\begingroup\sloppy
+\paragraph{Counting the possible failed sprinkling cuts.}
+Suppose candidate components have at least $K$ vertices each in a graph of size $M$, so at most $2^{M/K}$ unions need be tested. Across a given split the bipartite cross-pair count is $l_1r_2+l_2r_1$. If this is at least $\gamma M^2$ and the independent extra probability is at least $\epsilon/M$, no extra connection occurs with probability at most $e^{-\epsilon\gamma M}$. The union bound tends to zero exponentially when $(\log 2)/K<\epsilon\gamma$. This requires a cross-pair lower bound, since the sizes of two subsets on a single side cannot supply such a bound.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} In the bipartite case a split with counts $(l_1,r_1)$ and $(l_2,r_2)$ has $l_1r_2+l_2r_1$ potential cross pairs. The probability of no independent sprinkled edge across it is at most $\exp(-p(l_1r_2+l_2r_1))$ at opening probability $p$. Both parts on one side alone give zero cross pairs despite their sizes.
+\par\endgroup
+
+\Case{PC-IDP-01-356}{Proposed proof / Partially Resolved}{Conditioning on balanced red sizes}
+
+The proposed red-component construction conditions on an exact vertex count on each side with cost $\exp(-o(M))$ in a parent graph of size $M$ per class.
+
+\textit{Argument and limits.} Color isolated vertices last. Their independent binomial counts can correct sublinear deficits at subexponential cost when their variances are linear.
+
+\begingroup\sloppy
+\paragraph{The cost of an exact color count.}
+Condition on the nonisolated coloring and on the set of isolated vertices. On a side with $N$ isolates the residual count $j$ has mass $\binom Nj p^j(1-p)^{N-j}$. For fixed $0<p<1$ and $j/N\to p$, Stirling's formula gives logarithm $-ND(j/N\Vert p)+O(\log N)=o(N)$. The target is feasible eventually because the limiting fraction is interior. If both sides have linearly many isolates and admissible residual counts on the same conditioning event, independence of the two remaining samples makes their logarithmic costs add. The common conditioning event must itself have subexponential cost.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For $N$ independent isolated vertices with fixed color probability $p\in(0,1)$, a count $Np+o(N)$ has log probability $-N D(p+o(1)\Vert p)+O(\log N)=o(N)$ by the binomial formula and Stirling's estimate. Apply this on the two sides with linear $N$. Multiplication still costs only $\exp(-o(M))$.
+\par\endgroup
+
+\Case{PC-IDP-01-357}{Proposed proof / Partially Resolved}{The parent giant must be red}
+
+The proposed supercritical conditional law retains the parent giant with probability tending to one.
+
+\textit{Argument and limits.} An exponentially unlikely failure before conditioning remains negligible after division by a subexponential conditioning probability.
+
+\begingroup\sloppy
+\paragraph{Conditioning and the retained giant.}
+Let $A$ impose the exact side counts and $B$ be the prohibited configuration, including absence of the retained parent giant when that is the event estimated. From $\Pr(A)\ge e^{-\epsilon_M M}$ with $\epsilon_M\to0$ and $\Pr(B)\le e^{-bM}$ one obtains $\Pr(B\mid A)\le e^{-(b-\epsilon_M)M}$. For large $M$ the exponent is at most $-bM/2$. This argument transfers exponentially small failures. A probability merely tending to zero could be much larger than the conditioning probability, which is why the exponential estimate is needed.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If failure has probability at most $e^{-\delta M}$ before conditioning and the event conditioned on has probability at least $e^{-o(M)}$, conditional failure is at most $e^{-\delta M+o(M)}$. The retained giant fraction becomes $\eta/\rho=\theta$ after the deterministic change in the population size.
+\par\endgroup
+
+\Case{PC-IDP-01-358}{Proposed proof / Partially Resolved}{Tilting finite component counts}
+
+The proposed comparison allows an exponential tilt of the number of components of any fixed finite type while changing log partition functions by $o(n)$.
+
+\textit{Argument and limits.} Adding a chord within a small component can change its type without changing connectivity. Bound this contribution separately using the maximum edge activity.
+
+\begingroup\sloppy
+\paragraph{The contribution of chords under a finite-type tilt.}
+Consider a statistic counting components of a fixed type on $k$ vertices, with bounded tilt parameter $t$. Within a component the number of possible extra chords is at most $\binom{k}{2}$. Summing over their possible states changes the unrestricted weight by a relative factor at most $\exp(\binom k2\epsilon_n)$ when all activities are at most $\epsilon_n$. The tilted difference on nonempty chord sets is bounded by a fixed multiple depending on $k,t$ of $e^{\binom k2\epsilon_n}-1$. Thus its logarithmic cost over at most $n/k$ disjoint components is $O_{k,t}(n\epsilon_n)$. This accounts for changes of type with unchanged connectivity in the interpolation.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For a component of fixed size $k$ there are at most $\binom k2$ internal potential edges on a simple graph. If the maximum activity is $\epsilon_n$, their total weight is at most $\binom k2\epsilon_n$. Summing such possible chord contributions over disjoint components gives $O_k(n\epsilon_n)=o(n)$ for fixed bounded tilt.
+\par\endgroup
+
+\Case{PC-IDP-01-359}{Proposed proof / Partially Resolved}{A signed cut comparison}
+
+For every partition the sum of the matrix discrepancy on same-block ordered pairs is bounded in modulus by four times cut discrepancy.
+
+\textit{Argument and limits.} Assign independent uniform signs to blocks and average the signed bilinear form. Cross-block terms disappear.
+
+\begingroup\sloppy
+\paragraph{Random signs for a partition of the vertices.}
+Assign independent fair signs to the blocks and extend them to a vector $s$ on the vertices. For the discrepancy matrix $D$, $\mathbb E s^\top Ds=\sum_{i,j\ \mathrm{in\ the\ same\ block}}D_{ij}$ because the sign products average to zero across blocks. For each realization, decompose the bilinear sum into the four rectangles on the positive and negative vertex sets. Each has absolute value at most $\Delta$. Taking expectations proves the bound for ordered pairs. For a symmetric zero-diagonal matrix the unordered-pair version divides both sides of this estimate by two.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Give each block an independent sign of mean zero and assign its sign to every vertex of that block. The expectation of a product of two assigned signs is exactly their same-block indicator. Each realized bilinear form is the signed sum of four rectangular cut sums, proving the factor four after averaging.
+\par\endgroup
+
+\Case{PC-IDP-01-360}{Proposed proof / Partially Resolved}{Transferring concentration by exponential moments}
+
+Upper and lower exponential moments transfer fixed-tolerance concentration of finite component statistics when the tilted free energies agree to $o(n)$.
+
+\textit{Argument and limits.} Apply exponential Markov bounds with both signs. The largest component can change by linear size after one edge and requires a different argument.
+
+\begingroup\sloppy
+\paragraph{A two-sided probability estimate from tilted sums.}
+If the benchmark upper deviation beyond $\epsilon/2$ has probability at most $e^{-bn}$ and $|S|\le Cn$, then
+\[
+ \mathbb E e^{t(S-ns)}\le e^{tn\epsilon/2}+e^{(2Ct-b)n}
+\]
+for $|s|\le C$ and $t>0$. Choose $2Ct<b$. An $o(n)$ change in both the tilted and untilted logarithmic partition sums multiplies this moment by $e^{o(n)}$. Markov's inequality at $n\epsilon$ gives exponential decay. Apply the same proof to $-S$ for the lower tail. Fixed tolerance precedes the choice of tilt.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For a statistic $S$ concentrated about $ns$, an upper exponential moment at fixed $t>0$ gives $\Pr(S\ge n(s+\epsilon))\le e^{-nt(s+\epsilon)}\mathbb E e^{tS}$. A strictly negative exponent of order $n$ survives an $o(n)$ perturbation of its logarithm. Apply the same reasoning to $-S$ for the other tail.
+\par\endgroup
+
+\Case{PC-IDP-01-361}{Proposed proof / Partially Resolved}{Free energy and open-edge density}
+
+The proposed limiting free energy per vertex is $\log q+\int_0^c\mu(t)\,dt/t$ where $\mu$ is the limiting number of open edges per vertex.
+
+\textit{Argument and limits.} At finite size differentiation in the logarithm of the activity scale gives the expected edge count. Convexity bounds the derivative between difference quotients.
+
+\begingroup\sloppy
+\paragraph{Justifying the integral at zero intensity.}
+Let $w_e=t b_e$ with $\sum b_e=O(n)$. Conditional on all other edges, an edge is open with probability at most $tb_e/q$ for $0<q<1$. Thus the expected number of open edges divided by $nt$ is uniformly bounded down to zero. Differentiating the finite polynomial at $t>0$ gives this quotient as the derivative of the log partition sum per vertex. Integrating from zero contributes the initial $\log q$ from the empty graph. Dominated convergence now passes to the limiting edge density under the asserted pointwise convergence, without a singular endpoint contribution.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} At zero activity only the empty configuration remains and the partition function is $q^n$. For a common scale $t>0$, differentiating each monomial gives $t(\log Z)'=\mathbb E|E_{\rm open}|$. Divide by $n$ and integrate. The limit at zero requires an integrable bound on the mean edge density divided by $t$.
+\par\endgroup
+
+\Case{PC-IDP-01-362}{Proposed proof / Partially Resolved}{Uniqueness by a second moment}
+
+If the total macroscopic mass tends to $\theta$ and its sum of squared fractions tends to $\theta^2$, it concentrates in one component for $\theta>0$.
+
+\textit{Argument and limits.} The sum of squares is at most the largest fraction times their sum. The missing step in applying this criterion is convergence of the two statistics.
+
+\begingroup\sloppy
+\paragraph{A quantitative one-component criterion.}
+Let $a_i$ be the macroscopic fractions. Since $a_i^2\le M a_i$, summation gives $S-M\le(S^2-Q)/S$ for $S>0$. On $S\ge\theta/2$ the right side is bounded by $2(S^2-Q)/\theta$. The hypothesis forces this to vanish in probability and the complementary event has probability tending to zero. Therefore the largest fraction tends to $\theta$, and the second largest is at most $S-M$. At $\theta=0$ the simpler bound $M\le S$ suffices.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Write $S$ for the total macroscopic fraction, $M$ for its largest term and $Q$ for the sum of squares. Then $Q\le MS\le S^2$. At a positive limiting $S=\theta$ the ratio $Q/S$ tends to $\theta$, hence $M\to\theta$ and $S-M\to0$. If $S\to0$, the bound $M\le S$ suffices.
+\par\endgroup
+
+\Case{PC-IDP-01-363}{Proposed proof / Partially Resolved}{A row estimate uniform over partitions}
+
+The sum over rows of the Euclidean lengths of the block-sum discrepancy vectors is at most $4\sqrt3$ times the cut discrepancy.
+
+\textit{Argument and limits.} Random signs on the columns and a fourth-moment bound give a lower estimate for the expected absolute row sum. Maximize over row signs.
+
+\begingroup\sloppy
+\paragraph{Bounding the sum of row norms.}
+For any real row vector $v$ and independent fair signs $\sigma$, put $X=v\cdot\sigma$. Expanding gives $\mathbb E X^4=3\|v\|_2^4-2\sum_jv_j^4$. Holder gives $\mathbb E X^2\le(\mathbb E|X|)^{2/3}(\mathbb E X^4)^{1/3}$ and hence $\|v\|_2\le\sqrt3\,\mathbb E|X|$, including the zero vector. Use the same signs on column blocks for every row. For fixed signs the sum of absolute signed row sums is a bilinear form obtained by choosing each row sign to match its row sum. Four rectangles bound it by $4\Delta$. Taking expectations gives $4\sqrt3\,\Delta$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For a signed row sum $X$ with independent uniform signs, $\mathbb EX^2=\|v\|_2^2$ and $\mathbb EX^4\le3\|v\|_2^4$ by expansion. Moment interpolation gives $\mathbb E|X|\ge\|v\|_2/\sqrt3$. Sum over rows, choose each row sign to realize its absolute value and apply the four-rectangle estimate.
+\par\endgroup
+
+\Case{PC-IDP-01-364}{Proposed proof / Partially Resolved}{Average individual membership}
+
+The proposed conclusion is vanishing average absolute discrepancy of giant-membership probabilities from $\theta$ on each side.
+
+\textit{Argument and limits.} Condition an individual vertex to be isolated and restore its incident edges with a bounded change of density. Only typical rows have the necessary estimates.
+
+\begingroup\sloppy
+\paragraph{Contact with the giant and the mean absolute error.}
+For a typical removed vertex the incident weight into the giant tends to $c\theta$. The difference between the sum of weights and the sum of their logarithms $\log(1+w)$ is at most half the maximum weight times the row sum. Thus the effective activity tends to $e^{c\theta}-1$. Its contact probability tends to $(e^{c\theta}-1)/(q+e^{c\theta}-1)=\theta$ by the giant equation. Bounded reweighting preserves convergence in probability. Conditional expectation given the sampled index decreases mean absolute error by Jensen's inequality. Together with the negligible probability of membership without contact this yields the asserted side average.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If all but $o(n)$ rows on a side have error at most $\epsilon$, their contribution to the mean absolute error is bounded by $\epsilon$. The exceptional rows contribute at most $o(n)/n$ because probabilities lie in $[0,1]$. Let $\epsilon$ decrease to zero after the size limit.
+\par\endgroup
+
+\Case{PC-IDP-01-365}{Counterexample or obstruction / Partially Resolved}{A prescribed exceptional vertex}
+
+Cut convergence permits a designated vertex to have limiting giant-membership probability zero in the supercritical regime.
+
+\textit{Argument and limits.} Delete its incident weights in the benchmark. This changes ordered cut sums by at most twice its bounded weighted degree and isolates it deterministically.
+
+\begingroup\sloppy
+\paragraph{A prescribed exceptional vertex.}
+Take a supercritical benchmark and zero the row and column of a fixed vertex. Symmetry, nonnegativity and the vanishing maximum activity are unchanged. Each cut sum changes by at most twice the deleted row sum, which is $O(1)$ and hence $o(n)$. The chosen vertex is isolated with probability one while the benchmark giant has positive limiting fraction. Whenever another component has more than one vertex, that isolated vertex cannot be in a largest component. Thus its membership probability tends to zero, although the contribution of this one exceptional vertex to the class average is $O(1/n)$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Deleting every edge incident to one specified vertex changes the symmetric activity matrix in absolute sum by twice the vertex's weighted degree. For bounded weighted degree this is $o(n)$, yet the vertex is always isolated. Thus a positive limiting giant fraction cannot be interpreted as a uniform lower bound on all membership probabilities.
+\par\endgroup
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1007/BF01213683}{Bollobas, Grimmett and Janson} \quad {\small\color{muted}\nolinkurl{DOI:10.1007/BF01213683}}
+\item \href{https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf}{Complete-graph benchmark} \quad {\small\color{muted}\nolinkurl{www.statslab.cam.ac.uk} / \nolinkurl{USmeanf.pdf}}
+\item \href{https://arxiv.org/abs/2201.05485}{Large deviations for the mean-field law} \quad {\small\color{muted}\nolinkurl{arXiv:2201.05485}}
+\item \href{https://arxiv.org/abs/2612.19358}{Fixed-degree local convergence} \quad {\small\color{muted}\nolinkurl{arXiv:2612.19358}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Giant components under cut perturbations}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A015}{PC-IDP-01-A015}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

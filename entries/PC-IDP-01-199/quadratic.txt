@@ -1,0 +1,3 @@
+Degrees 1 through 201 and attachment fractions j/400 for j=1,...,200.
+Cases with d*y >= 1: 38144
+Cases with d*y < 1: 2056

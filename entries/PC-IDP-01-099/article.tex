@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Support recovery with finite samples}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-099 / Quantum information}{Support recovery with finite samples}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} Which states attain the measurement bounds, and what information determines their rays? All measurements refer to a specified complete family. Support rigidity is stronger than existence.
+
+\textbf{Assessment.} Proposed proof / Partially Resolved / Proof Proposed
+
+\textbf{Statement.} For an exact equality state, $s$ independent shots per basis recover all supports with failure probability at most $(q+1)m e^{-s/m}$.
+
+\textbf{Argument and limits.} A given supported label is missed with probability $(1-1/m)^s$. Sum this over the $(q+1)m$ supported labels. No independence across bases is needed for the union bound.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\section{Equality in complete measurements}
+In $\mathbb F_q$, $q=p^n$ odd, use the coordinate basis and vectors $q^{-1/2}(\chi(ax^2+bx))_x$ for each fixed $a$, with $b$ varying and $\chi$ the additive character of the field trace. These are the standard Wootters--Fields bases. Orthogonality and the quadratic Gauss sum give squared cross overlaps $1/q$. Put $m=(q+1)/2$. For rank-one measurement projectors $E_{ji}$ the traceless diagonal spaces in the bases are orthogonal of total dimension $q^2-1$. Projection onto them gives, with $p_{ji}=\operatorname{tr}(\rho E_{ji})$,
+\[
+ \rho=\sum_{ji}p_{ji}E_{ji}-I,\qquad
+ \sum_{ji}p_{ji}^2=1+\operatorname{tr}(\rho^2)\le2 .
+\]
+Cauchy--Schwarz gives total support at least $(q+1)m$. Jensen for $-\log$ with weights $p_{ji}/(q+1)$ gives total entropy at least $(q+1)\log m$. In both cases equality means purity and equal nonzero probabilities $1/m$.
+
+Suppose $p\ge5$ and equality holds. For $x\ne y$ the inversion formula expresses $qm\rho_{xy}$ as a sum of $\chi((x-y)(a(x+y)+b))$ over supported labels. Raising the primitive root to $r\in\mathbb F_p^*$ sends this entry to the one with the same midpoint and difference multiplied by $r$. A nonzero entry stays nonzero. By purity any two supported coordinates therefore force their entire prime-field line except possibly its midpoint. Using a second pair with a different midpoint fills the line. Translate the support to contain zero. Closure under lines implies closure under scalars and addition by taking midpoints and doubling. Its size $m>1$ is prime to $p$, a contradiction. Compactness gives a positive gap. It gives no effective rate.
+
+\begingroup\sloppy
+\section{What independence the sampling bound uses}
+A fixed supported outcome is missed in $s$ independent trials of its row with probability $(1-1/m)^s$. Taking the union over the $m$ labels and then the $q+1$ rows needs no independence between rows. The exact one-row success probability by inclusion and exclusion is $\sum_{k=0}^m(-1)^k\binom mk(1-k/m)^s$ for $s\ge1$. If rows are independent the joint success probability is its $(q+1)$st power. Once all labels have appeared the measurement probabilities are known exactly by uniformity, and projector inversion recovers the density matrix.
+\par\endgroup
+
+\begingroup\sloppy
+\section{Application}
+For $0<\delta<1$ take $s=\lceil m\log((q+1)m/\delta)\rceil$. The missed-label probability in its row is at most $e^{-s/m}\le\delta/((q+1)m)$. Unsupported labels never occur in exact sampling. Union over the supported labels therefore bounds any support error by $\delta$.
+\par\endgroup
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://doi.org/10.1016/0003-4916\%2889\%2990322-9}{Wootters and Fields} \quad {\small\color{muted}\nolinkurl{DOI:10.1016/0003-4916%2889%2990322-9}}
+\item \href{https://arxiv.org/abs/1407.4074}{Amburg, Sharma, Sussman and Wootters} \quad {\small\color{muted}\nolinkurl{arXiv:1407.4074}}
+\item \href{https://arxiv.org/pdf/1501.05319\#page=2}{Howard} \quad {\small\color{muted}\nolinkurl{arXiv:1501.05319#page=2}}
+\item \href{https://arxiv.org/pdf/2209.09817\#page=2}{Fiorentino and Weigert} \quad {\small\color{muted}\nolinkurl{arXiv:2209.09817#page=2}}
+\item \href{https://web.math.princeton.edu/~nmk/wootters58.pdf\#page=25}{Katz, Theorem 8.1, proof by Evans} \quad {\small\color{muted}\nolinkurl{web.math.princeton.edu} / \nolinkurl{page=25}}
+\item \href{https://web.math.princeton.edu/~nmk/wootters58.pdf\#page=36}{Katz, Theorem 10.2} \quad {\small\color{muted}\nolinkurl{web.math.princeton.edu} / \nolinkurl{page=36}}
+\item \href{https://arxiv.org/abs/0811.2298}{Wu, Yu and Molmer} \quad {\small\color{muted}\nolinkurl{arXiv:0811.2298}}
+\item \href{https://arxiv.org/abs/2609.16030}{Dongwei Li on prime dimensions} \quad {\small\color{muted}\nolinkurl{arXiv:2609.16030}}
+\item \href{https://doi.org/10.1112/blms/26.2.140}{Dias da Silva and Hamidoune, restricted sums} \quad {\small\color{muted}\textnormal{Bull. London Math. Soc. 26}}
+\item \href{https://github.com/jpbruneton/open_quantum_problems/blob/main/docs/reviews/2026-12-07-literature-update.md}{Open Quantum Problems, dimension-five comparison} \quad {\small\color{muted}\textnormal{Bruneton project review}}
+\item \href{https://arxiv.org/pdf/1509.08939\#page=3}{Average coherence for random pure states} \quad {\small\color{muted}\nolinkurl{arXiv:1509.08939}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Support recovery with finite samples}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-099}{PC-IDP-01-099}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

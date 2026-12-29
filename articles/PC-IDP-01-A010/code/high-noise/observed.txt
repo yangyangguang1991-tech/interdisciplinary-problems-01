@@ -1,0 +1,6 @@
+Moment comparisons and exponent brackets verified
+2 5 16 4
+2 6 16 8
+3 5 256 6
+3 6 256 24
+PASS rho=1/100, unrestricted means

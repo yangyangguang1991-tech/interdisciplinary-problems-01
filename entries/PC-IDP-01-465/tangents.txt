@@ -1,0 +1,2 @@
+tangents, nested thresholds, diagonals 44217 24084 17925
+bad arbitrary exploration 31/32 29/32

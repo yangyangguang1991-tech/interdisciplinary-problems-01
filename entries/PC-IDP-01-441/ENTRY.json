@@ -1,0 +1,73 @@
+{
+  "id": "PC-IDP-01-441",
+  "title": "Poisson parameters inferred from distance tails",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For a shortest distance $D$ with independent binary lengths, let $\\Pr(\\mathrm{Pois}(\\lambda_k)\\lt k)=\\Pr(D\\lt k)$. Then $\\lambda_{k+1}\\le\\lambda_k$. The inequality is strict on a finite graph when $0\\lt \\Pr(D\\lt k)\\lt 1$. The zero-cluster exploration exposes only zero-length reachability. Stopping before a query proves an integral comparison. A finite binomial curve gives the strict inequality, which also covers mixtures of deterministic and random edges by continuity of the finite bound.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 10.2",
+      "identifier": "arXiv:2408.08457v2#page=19",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=19"
+    },
+    {
+      "name": "Gladkov, event definitions",
+      "identifier": "arXiv:2408.08457v2#page=17",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=17"
+    },
+    {
+      "name": "Gladkov, manuscript",
+      "identifier": "arXiv:2408.08457",
+      "url": "https://arxiv.org/abs/2408.08457"
+    },
+    {
+      "name": "Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    },
+    {
+      "name": "Barlow, Marshall and Proschan, monotone hazard rates",
+      "url": "https://kylewoodward.com/blog-data/pdfs/references/barlow%2Bmarshall%2Bproschan-the-annals-of-mathematical-statistics-1963A.pdf#page=1",
+      "identifier": "Ann. Math. Statist. 34"
+    },
+    {
+      "name": "Saumard and Wellner, review of log-concavity",
+      "url": "https://arxiv.org/abs/1404.5886",
+      "identifier": "arXiv:1404.5886"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O018"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F018"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

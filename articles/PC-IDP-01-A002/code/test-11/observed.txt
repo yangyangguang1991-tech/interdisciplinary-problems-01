@@ -1,0 +1,17 @@
+Two- and three-block partitions, unit orbits and even lifts passed.
+padding 6 7 0 113 32 5364 4224
+padding 6 7 1 113 32 5359 4224
+padding 6 7 5 113 32 5359 4224
+padding 12 8 0 6497 1852 765676 610304
+padding 12 8 1 6497 1852 765676 610304
+padding 12 8 5 6497 1852 765762 610304
+padding 18 5 0 379793 108924 6610450 1048576
+padding 18 5 1 379793 108924 6596768 1048576
+padding 18 5 5 379793 108924 6612446 1048576
+five holes 1 7 3 1 6
+five holes 2 9 6 2 24
+five holes 3 13 12 2 96
+five holes 4 21 18 3 288
+five holes 5 37 54 3 1728
+five holes 6 69 66 3 4224
+All integer checks passed.

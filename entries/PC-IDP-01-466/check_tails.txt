@@ -1,0 +1,3 @@
+Acyclic network and label systems: 2916
+Vertex activation laws: 1536
+Two-sided selection laws: 20

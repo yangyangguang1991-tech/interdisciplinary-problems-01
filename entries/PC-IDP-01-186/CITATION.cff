@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-186 / The covariance to crossing ratio"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "In the specified star and three-terminal class with positive crossing probability and interior marginals, the proposed lower endpoint is the larger marginal. It is attained for unequal marginals only. The upper endpoint one is excluded. The path example realizes the unequal case. The identity with the Rayleigh difference relates the upper endpoint to strictness."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-186"

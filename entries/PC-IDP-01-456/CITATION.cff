@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-456 / The moving tangent at the lower endpoint"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The value of a moving tangent at a fixed coordinate $a$ has derivative equal to the derivative of its slope times the difference between $a$ and the contact coordinate. In the derivative of $U(b)+U'(b)(a-b)$ the two terms in $U'(b)b'$ cancel. The derivative of the slope is positive in the success parameter and $b$ decreases. It suffices to test the interval endpoints and a possible contact at $a$."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-456"

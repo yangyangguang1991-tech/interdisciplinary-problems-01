@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-294 / A quantitative leading crossing term"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a support minimal for a common circuit on which both tests are also reachable, the proposed leading lower bound is $c_0^{m+1}q^{4m}a^{3m}/2^m$ with $c_0=q^5/4$. Use a crossing configuration and the configuration selecting just the strong elements. Both ratio estimates are needed to turn crossing mass into covariance."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-294"

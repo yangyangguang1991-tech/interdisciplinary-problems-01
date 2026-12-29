@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-304 / Transporting an equality across a joint"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At an independence root in $(0,1)$ remove both probes. Attach another network meeting the first exactly at vertices $0,1$. The proposed equality for the remaining pairs is $(1-q)c=p$. Under the interface product law a zero residual stays zero. The measured pairs move to the outside of the resulting graph."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-304"

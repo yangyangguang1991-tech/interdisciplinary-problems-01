@@ -1,0 +1,5 @@
+laws 264
+normalizations 2316
+probability tests 204
+separating tests 705
+Finite tests only.

@@ -1,0 +1,3 @@
+Profiles 125 unordered pairs 7875
+Nontrivial bounds for sums 23982 and minima 7486
+PASS exact rational comparisons

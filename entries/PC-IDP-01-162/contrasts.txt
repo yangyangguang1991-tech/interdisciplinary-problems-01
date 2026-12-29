@@ -1,0 +1,6 @@
+Single-board rank tests: 512
+Distinct pairs of averaging matrices: 729
+Zero contrasts by reduction modulo three: 117649
+Zero contrasts by rank and distinct slopes: 49728
+Contradiction with varying marginal contrasts: 94767
+Total pairs of boards: 262144

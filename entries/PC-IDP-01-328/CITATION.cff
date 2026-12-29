@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-328 / A common interval for positive correlation"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For any fixed common activity $v\\gt 0$ there are regular bipartite hosts of any required girth with a uniform positive two-edge covariance margin throughout $0\\le q\\le0.0000112075$. The grouped sign certificate and the series of parallel bundles give one compact-interval witness. Applying the port construction to the witness preserves its margin up to a vanishing error. Its two edges can keep the same distance."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-328"

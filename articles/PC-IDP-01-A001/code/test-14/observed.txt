@@ -1,0 +1,1 @@
+words, residue thresholds, odd shifts 1023 28086 29109

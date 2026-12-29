@@ -1,0 +1,6 @@
+Essential graphs, mixed state prescriptions and corners 574 434 10280
+Exact correlation derivative identities 192
+Four-terminal graph and test choices 3072
+Strict at independence 2170
+Unequal attachment criterion applied 796
+Unit-activity three-terminal evaluations 5120

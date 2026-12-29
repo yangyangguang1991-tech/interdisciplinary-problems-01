@@ -1,0 +1,4 @@
+partitions 15 diagonal 60 coupled 30
+first identity 504
+new rank-one formula: 15 partitions
+PASS 190 integer coefficients and quadratic form identities

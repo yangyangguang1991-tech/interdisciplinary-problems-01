@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-030 / Necessary Fourier conditions for a small maximum"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A counterexample with all $a_i\\lt N/3$ must satisfy $\\prod_i2\\lvert\\cos(\\pi r a_i/N)\\rvert\\le t$ for every nontrivial character. The complete group sums to zero at that character. The holes contribute at most their number by the triangle inequality."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-030"

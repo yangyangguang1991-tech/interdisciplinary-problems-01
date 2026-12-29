@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-012 / A fixed core and its oscillatory profile"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the core contribution divided by the binary partition count, the proposed convergence criterion is $A(D)=D$. Its predicted limit in that case is the product of the inverse odd parts. A local coefficient estimate gives the full range of limiting phases. Constancy forces rationality of a first-order Mahler function. Reciprocal symmetry and the gap count then give the converse. All words here are fixed."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-012"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-129 / Higher even cumulants"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "In a free cubic box the signed cumulant $(-1)^{j-1}\\kappa_{2j}$ of the spin sum has order $V X_s^j s^{3j-3}$ for each fixed $j\\ge1$. Here $V$ is the volume and $s$ is the smaller of the box radius and the half-mass radius regularized from below by one. The estimates follow from the first two reciprocal moments and the zero-free disk."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-129"

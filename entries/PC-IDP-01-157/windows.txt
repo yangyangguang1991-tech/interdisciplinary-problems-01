@@ -1,0 +1,4 @@
+Short binary rows and steps: 10230
+Prime 3 points 36 distinct vectors 338 binary translations 0
+Prime 5 points 100 distinct vectors 1010 binary translations 0
+Prime 7 points 196 distinct vectors 2018 binary translations 0

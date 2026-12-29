@@ -1,0 +1,36 @@
+{
+  "id": "PC-IDP-01-O005",
+  "title": "Graph matrices and colored bipartite edges",
+  "type": "Research object",
+  "summary": "Which spectral or coloring constraints survive products and extensions? The spectral study and the local coloring problem use different graph operations.",
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "sources": [
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    }
+  ],
+  "path": "README.md"
+}

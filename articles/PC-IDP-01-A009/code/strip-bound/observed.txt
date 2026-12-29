@@ -1,0 +1,6 @@
+i 1 connected, two forests 8 8
+i 2 connected, two forests 8 8
+Boundary pairs verified
+rank upper bound 7979151437161191787500 < 2^73
+max at 2 strip bounds: lower > 2^-94, left < 2^178, right factor <= 2^-6, exponent 295
+PASS finite checks only

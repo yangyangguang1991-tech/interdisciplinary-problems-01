@@ -1,0 +1,3 @@
+Polynomial moment ranks [(0, 550792), (5, 2)] phase reps 4348 551278
+Agreement on every passing word 121 rays 1736217747
+PASS

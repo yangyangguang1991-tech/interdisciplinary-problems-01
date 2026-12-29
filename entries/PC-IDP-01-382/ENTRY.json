@@ -1,0 +1,68 @@
+{
+  "id": "PC-IDP-01-382",
+  "title": "Six finite corner checks",
+  "type": "Computational study",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Matroid theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "The recorded rational test covers 6096 corners, 65684 minimal coefficients and 32784 witnesses retaining strong elements. Expansion uses two samples at each of two rational cluster weights. Agreement checks those instances only.",
+  "sources": [
+    {
+      "name": "Zhao and Zhou, rank three",
+      "identifier": "arXiv:2611.15512v1#S3",
+      "url": "https://arxiv.org/html/2611.15512v1#S3"
+    },
+    {
+      "name": "Choe and Wagner, binary example",
+      "identifier": "arXiv:math/0307096#page=4",
+      "url": "https://arxiv.org/pdf/math/0307096#page=4"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "van den Berg and Jonasson",
+      "identifier": "arXiv:1105.3862",
+      "url": "https://arxiv.org/abs/1105.3862"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "Zenodo 25149280/files/report_two_port.md",
+      "url": "https://zenodo.org/records/25149280/files/report_two_port.md"
+    },
+    {
+      "name": "Nguyen and Pylyavskyy",
+      "identifier": "arXiv:2507.09520",
+      "url": "https://arxiv.org/abs/2507.09520"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O016"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F016"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

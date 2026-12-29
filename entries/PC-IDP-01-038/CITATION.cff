@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-038 / Near injectivity at one quarter"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For fixed integer $t$, $N=2^n+t$, there are $n$ distinct positive weights with $\\max A/N\\le 1/4+O((\\log n)^2/n)$ and at least $2^n(1-O(n^{-4}))$ occupied residues. An odd cycle of blocks yields a complementary pair of boxes. After rounding the block generators, a short binary segment fills disjoint intervals of almost the prescribed total size. A vanishing loss fraction allows unbounded absolute discrepancy."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-038"

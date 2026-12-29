@@ -1,0 +1,2 @@
+parameter pairs 9 partition-mask cases 2160
+external sets 9216 connection classes per pair 5

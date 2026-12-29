@@ -1,0 +1,244 @@
+{
+  "id": "PC-IDP-01-A008",
+  "title": "Weighted sums, masks and translational tilings",
+  "type": "Research manuscript",
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "summary": "When can near-maximal sums be approximated by a bounded number of progressions? The construction is elementary. The converse involves an analytic reduction and arithmetic of masks.",
+  "sources": [
+    {
+      "name": "Jamar Johnson, weighted blocks",
+      "identifier": "DOI:10.5281/zenodo.25138893",
+      "url": "https://doi.org/10.5281/zenodo.25138893"
+    },
+    {
+      "name": "Jamar Johnson, fixed source",
+      "identifier": "github.com / paper.tex",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/weighted-blocks/paper.tex"
+    },
+    {
+      "name": "Jamar Johnson, rectangle blocks",
+      "identifier": "DOI:10.5281/zenodo.25168371",
+      "url": "https://doi.org/10.5281/zenodo.25168371"
+    },
+    {
+      "name": "Jamar Johnson, parameter table",
+      "identifier": "github.com / results.json",
+      "url": "https://github.com/alchemist2014/left-to-solve-research/blob/8ea41c00bb03b8aa4f5294c101cba96852e8e362/additive/prime-rectangle-blocks/edge/results.json"
+    },
+    {
+      "name": "Jamar Johnson, Fourier gap",
+      "identifier": "DOI:10.5281/zenodo.25173018",
+      "url": "https://doi.org/10.5281/zenodo.25173018"
+    },
+    {
+      "name": "Mann, roots of unity",
+      "identifier": "DOI:10.1112/S0025579300005210",
+      "url": "https://doi.org/10.1112/S0025579300005210"
+    },
+    {
+      "name": "Bjorn Poonen, decidability over local fields",
+      "url": "https://math.mit.edu/~poonen/papers/millennial.pdf#page=4",
+      "identifier": "Poonen, p. 4 and reference AK1"
+    },
+    {
+      "name": "Encyclopedia of Mathematics, fixed-prime decidability",
+      "url": "https://encyclopediaofmath.org/wiki/P-adically_closed_field",
+      "identifier": "P-adically closed field"
+    },
+    {
+      "name": "Fukshansky, Heights and quadratic forms, Theorem 1.1 on small zeros",
+      "identifier": "Survey of the theorem of Cassels",
+      "url": "https://www1.cmc.edu/pages/faculty/lenny/papers/cassels.pdf"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O008"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F008"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-135",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-135",
+      "note": "For multiplicatively independent positive integers $P,Q\\gt 1$, the list $1,P,Q,PQ$ does not admit bounded-progression approximation. Take both exponent sets equal to $\\{0,1\\}$ and the multiplier list equal to $(1)$ in the rectangular obstruction. The proof retains separate valuation coordinates when a prime divides both bases."
+    },
+    {
+      "entry_id": "PC-IDP-01-136",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-136",
+      "note": "For the rectangular coefficient list specified here and any fixed number of progressions, the approximation error is bounded below by a positive constant times $n^h$ for large $n$. Compression forces a step density. A common factor of the transforms gives a nonnegative valuation window. Positive kernels followed by two finite convolutions force too little mass near the first step of the density."
+    },
+    {
+      "entry_id": "PC-IDP-01-137",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-137",
+      "note": "For $P=B^a$, $Q=B^b$, $a,b$ positive coprime and distinct, the common-base criterion predicts approximation precisely for opposite parity. The exponent set has mask $(1+x^a)(1+x^b)$. The tiling test gives the parity condition. The common-step reduction and necessity are detailed in the section on compression using Johnson's framework."
+    },
+    {
+      "entry_id": "PC-IDP-01-138",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-138",
+      "note": "For $2\\le h\\le23$ the proposed classification requires distinct powers of one base whose exponents tile the integers. Compression and the rectangular obstruction leave only arities $8,12,16,18,20$ in this range under the cited mask inputs. The one-dimensional cases use Johnson's work."
+    },
+    {
+      "entry_id": "PC-IDP-01-139",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-139",
+      "note": "The proposed exclusion uses Fourier sums on a finite group followed by extension of the window. The spectral zero bound on one group gives a dual nonnegative polynomial by finite linear programming. Discounting its translates separates the interior estimate from two boundary estimates."
+    },
+    {
+      "entry_id": "PC-IDP-01-140",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-140",
+      "note": "A sequence of approximating unions gives independent compactly supported input laws and a finite step density for the output after compression. The ratio between progression steps is bounded after cancellation. A bounded linear system preserves within-progression differences, and the translated output converges including the multiplicities of overlaps."
+    },
+    {
+      "entry_id": "PC-IDP-01-141",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-141",
+      "note": "At arities sixteen and eighteen separate tests on the coordinates lose constraints from the sublattice multiplicities. When different factors project to the same root the projected polynomial must vanish with their total multiplicity. Testing only its value loses this information."
+    },
+    {
+      "entry_id": "PC-IDP-01-142",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-142",
+      "note": "The displayed sixty-point coefficient list cannot give the prescribed approximation by a bounded number of progressions. More generally the obstruction holds for a base with distinct first coordinates and a joint maximum together with a positive vertical translate. The window of Fourier zeros has a vertical marginal that depends only on the second valuation. A finite convolution extends the concentration estimate to scales separated in the two coordinates. Explicit digit sets then yield two kernels with incompatible Fourier and concentration bounds."
+    },
+    {
+      "entry_id": "PC-IDP-01-143",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-143",
+      "note": "At arity 24 the parity obstruction applies only to six common labels with the prescribed displacements. The full classification remains unresolved here. The four projected levels must come from the same point set. Treating the two matchings independently enlarges the feasible set."
+    },
+    {
+      "entry_id": "PC-IDP-01-144",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-144",
+      "note": "The finite check at arity 24 concerns the final pairing equations and their rational row spaces. A surviving linear space need not contain a point avoiding all forbidden coincidences. Check the inequalities and excluded subspaces after linear elimination."
+    },
+    {
+      "entry_id": "PC-IDP-01-145",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-145",
+      "note": "The proposed low-rank argument uses coprime dilation, actual poles and constraints on slices. A zero canceled by the numerator is not a pole. Test residual multiplicity before using any forced slice equation."
+    },
+    {
+      "entry_id": "PC-IDP-01-146",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-146",
+      "note": "The high-rank reduction groups points modulo a lattice and isolates the possible dependence of the active directions. A rank deficit of one gives one primitive rational relation up to sign. It does not by itself prescribe the coefficients of that relation."
+    },
+    {
+      "entry_id": "PC-IDP-01-147",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-147",
+      "note": "A possible extra direction survives the first cyclotomic reduction at arity 30. Projection along a five-point factor leaves six heights. The remaining factors require compatible pair and triple partitions."
+    },
+    {
+      "entry_id": "PC-IDP-01-148",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-148",
+      "note": "At arity 30 a proposed two-by-three arrangement of heights yields a second matching test, contributing to the classification through 35. Antipodal pairs constrain differences and equilateral triples constrain residues modulo three. The same heights must realize both projections."
+    },
+    {
+      "entry_id": "PC-IDP-01-149",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-149",
+      "note": "The first projection admits configurations eliminated by the second matching condition. Consider the union of the two matching graphs. A cycle requires the signed sum of its differences to vanish. Separate matchings do not impose that cycle condition."
+    },
+    {
+      "entry_id": "PC-IDP-01-150",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-150",
+      "note": "For $h=p^k$ the proposed criterion is a common base with distinct powers and a translational tiling by the exponents, without a rank cutoff. The finite direct-sum step must be combined with the analytic reduction. The construction below proves the sufficient condition directly."
+    },
+    {
+      "entry_id": "PC-IDP-01-151",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-151",
+      "note": "A nonnegative integer quotient certifies a direct sum. Even all projected cyclotomic multiplicities do not determine decomposability in general. The positive result needs actual factors and a nonnegative quotient. The counterexamples concern what can be inferred from projected zeros or from finitely many moment values alone."
+    },
+    {
+      "entry_id": "PC-IDP-01-152",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-152",
+      "note": "There is an eight-point mask with separate valuation separation in each coordinate but no direct sum of two-point factors along the prescribed directions. The explicit configuration below has four horizontal gaps that are not all equal. An invertible linear map preserves the obstruction."
+    },
+    {
+      "entry_id": "PC-IDP-01-153",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-153",
+      "note": "At arity 36 the rank-three argument excludes configurations satisfying the stated deletion, orientation and layer hypotheses. Some dependent triples remain outside this reduction. The dependent rank-three case has four active directions with masses $2,2,3,3$. A product argument requires proving equality in each layer count."
+    },
+    {
+      "entry_id": "PC-IDP-01-154",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-154",
+      "note": "An obstruction to a bounded correction of the digit construction is recorded separately from the approximation conjecture. An unbounded set of carries can invalidate the chosen finite-state reduction without excluding a different representation."
+    },
+    {
+      "entry_id": "PC-IDP-01-155",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-155",
+      "note": "For the $(6,3,2)$ pattern a first elimination reports 2410 rational solution spaces. A second projection is proposed to eliminate them. The two tests must preserve linear dependencies between proportional height lists. Independent choices of their slopes are an overcount."
+    },
+    {
+      "entry_id": "PC-IDP-01-156",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-156",
+      "note": "The proposed global lists $(4,3,3)$ and $(3,3,2,2)$ have the same product. The local split test does not establish exhaustiveness. The product of masses is 36 in either case. Divisibility therefore has no numerical slack, but equality of products does not force a Cartesian product of the supports."
+    },
+    {
+      "entry_id": "PC-IDP-01-157",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-157",
+      "note": "A nonempty finite nonnegative integral lattice mask admits a binary summand in a prescribed direction exactly when an occupied difference in that direction passes the alternating recurrence on every coset. The test needs no line with exactly two points. A first moment gives a necessary identity. Existence for every admissible mask of mass $4p^2$ remains a separate question."
+    },
+    {
+      "entry_id": "PC-IDP-01-158",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-158",
+      "note": "Removing one required factor of two can invalidate the window inference even when all lines in a second direction have even length. Even row sizes alone do not force a horizontal zero at $X=-1$. For a zero-one mask this zero requires equal counts of even and odd exponents in each row. A repeated zero also requires equality of their exponent sums."
+    },
+    {
+      "entry_id": "PC-IDP-01-159",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-159",
+      "note": "Suppose the two coordinate means depend only on row and column respectively, with equal positive cell sizes within each diagonal group. At odd prime modulus, at most one group has two points per cell with a common sum of their levels throughout the group. The sum may depend on the group. Two points per cell alone do not force the common sum. The local derivation gives a counterexample."
+    },
+    {
+      "entry_id": "PC-IDP-01-160",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-160",
+      "note": "The residual rank-two case at arity 36 is proposed to lie in a three-by-three residue array with four points in each cell. Equal occupancy accounts for all 36 points. The mixed-order directional conditions still have to be enforced jointly."
+    },
+    {
+      "entry_id": "PC-IDP-01-161",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-161",
+      "note": "For an odd prime $p$, assume four positions per cell and coordinate means depending only on row and column respectively. Suppose each jointly closed group has the same four levels in every cell or has two full levels $A,B$ and double levels $C_i$ with $2\\sum_i C_i=p(A+B)$. The common mean identifies the group modulo $p$. At most one group is jointly closed and at least $p-1$ edges cross between groups."
+    },
+    {
+      "entry_id": "PC-IDP-01-162",
+      "result": "Open question",
+      "location": "Record PC-IDP-01-162",
+      "note": "The classification at arity 36 remains open. In the residual array, fixed integral steps and rational one-parameter slope families admit decision procedures. For two free slopes, the procedure covers exceptional rank sets consisting of points, lines and conics. Under the binary conditions, additional obstructions exclude specified full crossings along one axis, along complementary axes, or along a row and a difference diagonal. The full-crossing arguments require every edge to change cells."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

@@ -1,0 +1,9 @@
+Free and wired comparisons 7120
+Distinct connected component tests 276
+Tests with 0 < b <= a 3008
+Sufficient for four by connected ratio 3008
+Sufficient for four by component power 2459
+Sufficient for four by bridge mean 2892
+Sufficient for four by component mean 1785
+Sufficient for four by vertex bound 1518
+Exact finite checks only.

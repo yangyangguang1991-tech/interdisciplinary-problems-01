@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-215 / Formal statements and evidence of proof"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The statement patches in submissions 295169, 294634 and 285790 do not certify a completed formal proof of the unrestricted connectivity assertion. The three retrieved statement patches all end the main theorem with a proof placeholder. We checked the file changes at revisions 6a2838f8e208, ecb912f743e0 and ed7648bda0f1, respectively. A statement with an admitted body cannot certify the claim. No independent Lean build is asserted."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-215"

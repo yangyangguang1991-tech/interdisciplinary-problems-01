@@ -1,0 +1,1 @@
+three-target free blocks, central blocks [ 42, 18, 18, 15306, 15306, 15306 ] [ 6, 2, 12, 8 ]

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-418 / A necessary input condition on edge lengths"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "An independent-edge rule preserving log-concavity of distance tails on every network requires log-concave input tails. For a single edge the distance has exactly the input law. On the positive part of the survival sequence $s$ the ratios $s(j+1)/s(j)$ must decrease weakly. Their complements are precisely the one-step hazards. A terminal zero tail creates no additional constraint."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-418"

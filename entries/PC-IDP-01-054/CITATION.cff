@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-054 / A counting criterion for all positive shifts"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $t=2^sp$ with $p$ odd and positive, the bound $C_t(n)=O_t(N^{2+s})$ holds exactly for $p=1$ or $p$ prime. The odd upper bound uses the projection to a single direction for prime shift. The elementary terminal sets give the principal contribution at even shift. A character with signs on the core enforces a relation whenever the free positions could otherwise contribute one more power of $M$."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-054"

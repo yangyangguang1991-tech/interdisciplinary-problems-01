@@ -1,0 +1,5 @@
+Permutations with exceptional index 0 34239
+Permutations with exceptional index 1 26304
+Ordinary cases 60543 [('degenerate', 12066), ('full rank', 47926), ('identical', 452), ('symmetric', 99)]
+Exceptional cases 35824 [('degenerate', 35012), ('full rank', 672), ('identical', 44), ('symmetric', 96)]
+Exceptional ratios [((-5, 1), 12), ((-2, 1), 915), ((-1, 2), 34853), ((-1, 5), 10), ((2, 5), 12), ((4, 1), 16), ((5, 2), 6)]

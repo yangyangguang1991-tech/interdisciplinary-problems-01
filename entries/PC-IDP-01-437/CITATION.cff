@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-437 / A three-factor consequence"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "If $0\\le i,j,l\\le n$ and $i+j+l=2n$, then $f(n)^2\\le f(i)f(j)f(l)$ for cofacial terminals. When $f(n)\\gt 0$ and $n\\gt 0$, concavity of the log tail yields $f(t)\\ge f(n)^{t/n}$ between zero and $n$. Multiply the three bounds. The cases $n=0$ and $f(n)=0$ follow directly. This recovers Gladkov's Theorem 9.1."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-437"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-010 / Nonuniqueness of the slowest excess"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Conditional on the adjacent-layer classification, the worst threshold has nonendpoint witnesses for every even $R\\ge6$. Take $h=2^R-3$. This belongs strictly to the dyadic interval. Failure of stabilization at $2R-1$ and validity from $2R$ together imply $U(h)=2R$. The argument does not claim uniqueness for any other interval."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-010"

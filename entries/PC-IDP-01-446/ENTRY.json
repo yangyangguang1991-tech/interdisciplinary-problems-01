@@ -1,0 +1,73 @@
+{
+  "id": "PC-IDP-01-446",
+  "title": "A leaf dominates both answers to every ancestral query",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "Let $X,Y$ be the leaf probabilities below $k,k+1$ respectively. Each leaf value $Y$ dominates both conditional means of $X$ immediately after any ancestral query. Take the expanded source set of that specific leaf as a fixed set under either hypothetical answer. This enlargement only helps the shorter-distance event. All examined edges are redundant, and integrating the remaining ones gives exactly the leaf's $Y$. No later conditioning is imported into the child law.",
+  "sources": [
+    {
+      "name": "Nikita Gladkov, Conjecture 10.2",
+      "identifier": "arXiv:2408.08457v2#page=19",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=19"
+    },
+    {
+      "name": "Gladkov, event definitions",
+      "identifier": "arXiv:2408.08457v2#page=17",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=17"
+    },
+    {
+      "name": "Gladkov, manuscript",
+      "identifier": "arXiv:2408.08457",
+      "url": "https://arxiv.org/abs/2408.08457"
+    },
+    {
+      "name": "Gladkov, Conjecture 1.4",
+      "identifier": "arXiv:2408.08457v2#page=2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=2"
+    },
+    {
+      "name": "Integer flows and capacities",
+      "identifier": "arXiv:2406.07838",
+      "url": "https://arxiv.org/abs/2406.07838"
+    },
+    {
+      "name": "van den Berg and Kesten, Inequalities with applications to percolation and reliability",
+      "url": "https://doi.org/10.2307/3213860",
+      "identifier": "J. Appl. Probab. 22, 556--569"
+    },
+    {
+      "name": "Barlow, Marshall and Proschan, monotone hazard rates",
+      "url": "https://kylewoodward.com/blog-data/pdfs/references/barlow%2Bmarshall%2Bproschan-the-annals-of-mathematical-statistics-1963A.pdf#page=1",
+      "identifier": "Ann. Math. Statist. 34"
+    },
+    {
+      "name": "Saumard and Wellner, review of log-concavity",
+      "url": "https://arxiv.org/abs/1404.5886",
+      "identifier": "arXiv:1404.5886"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O018"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F018"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

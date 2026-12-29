@@ -1,0 +1,3 @@
+Vertices 5 connected labeled count and orbit total 5
+Vertices 7 connected labeled count and orbit total 432
+Vertices 9 connected labeled count and orbit total 110700

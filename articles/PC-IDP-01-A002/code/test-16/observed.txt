@@ -1,0 +1,8 @@
+3 searched [(2, 3), (3, 1)] folded [(2, 3), (3, 1)]
+4 searched [(2, 5), (3, 5)] folded [(2, 5), (3, 5)]
+5 searched [(2, 9), (3, 9)] folded [(2, 9), (3, 9)]
+6 searched [(2, 12), (3, 12), (4, 6)] folded [(2, 12), (3, 12), (4, 6)]
+7 searched [(2, 2), (3, 3)] folded [(2, 33), (3, 33)]
+group ring 256
+composite cuts 60
+PASS

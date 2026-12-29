@@ -1,0 +1,70 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={From thermal stability to a uniform susceptibility ratio}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-120 / Mathematical physics}{From thermal stability to a uniform susceptibility ratio}
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-120}{Interdisciplinary Problems, Volume I}
+
+\textbf{Abstract.} Given the critical pair estimates and the total susceptibility comparison in the cited preprint, the ratio of two box susceptibilities has strictly subquadratic growth throughout the disordered phase and at criticality. The first radius at which stability fails caps both radii. The estimate does not require a minimum separation between them.
+
+\sloppy
+\section{A conditional estimate uniform in the inverse temperature}
+
+Consider the ferromagnetic nearest-neighbor Ising model on the cubic lattice in zero field and infinite volume. Let $G_\beta(x)$ be the two-point function between the origin and $x$ for $0\le\beta\le\beta_c$. For $r\ge1$ set
+\[
+ X_r(\beta)=\sum_{\|x\|_\infty\le r}G_\beta(x),\qquad
+ U_r=X_r(\beta_c),\qquad A_r=U_r/r^3
+\]
+and put $\chi(\beta)=\lim_{r\to\infty}X_r(\beta)$. The following implication uses the first Hexagon version of Dave Goel's preprint on the disordered phase. Its temperature variable is $\beta_c-\beta$. We use $t$ exclusively for the smaller radius.
+
+\paragraph{Precise inputs.}
+In \href{https://hexagonmath.org/pdf/2612.07009v1\#page=12}{Section 3, page 12}, the critical estimates give fixed constants $a>0$, $B<\infty$ and $1<p_-<3/2$ such that
+\[
+ G_{\beta_c}(x)\ge a A_{\|x\|_\infty}\quad(x\ne0),\qquad
+ A_v/A_u\le B(v/u)^{-p_-}\quad(1\le u\le v).
+\]
+The radii in these inputs can be taken integral. Decrease the stability tolerance to a fixed $0<\delta<a/2$ within the allowed range. Following \href{https://hexagonmath.org/pdf/2612.07009v1\#page=15}{Proposition 3.3}, let $N$ be the first integer radius at which
+\[
+ G_{\beta_c}(x)-G_\beta(x)\le\delta A_{\|x\|_\infty}
+               \qquad(1\le\|x\|_\infty\le N)
+\]
+fails for some $x$. For small positive $\beta_c-\beta$ this radius exists and tends to infinity. The extra input is the upper bound $\chi(\beta)\le C_\delta U_N$ in \href{https://hexagonmath.org/pdf/2612.07009v1\#page=28}{Theorem 7.1}. Its constants are uniform for $0<\beta_c-\beta<\tau_\delta$, with $\delta$ fixed. This is stronger than a comparison valid only below a fixed smaller power of a thermal length. We use Griffiths monotonicity and finiteness of the subcritical susceptibility as well. We do not independently establish the preprint's estimates.
+
+\paragraph{Transfer to all pairs of radii.}
+Set $\epsilon=p_--1$ and $\gamma=2-\epsilon$. Then $U_v/U_u\le B(v/u)^\gamma$. Work first at integral radii and close enough to criticality from below that $N\ge2$. For $r<N$ the definition of first failure gives $G_\beta(x)\ge G_{\beta_c}(x)/2$ on the box of radius $r$ including its center. Thus $X_r(\beta)\ge U_r/2$. For $r\ge N$, monotonicity in the radius gives
+\[
+ X_r(\beta)\ge X_{N-1}(\beta)\ge U_{N-1}/2
+                \ge U_N/(2^{1+\gamma}B).
+\]
+The use of $N-1$ avoids applying stability at its first failure. In the other direction, monotonicity in $\beta$ bounds $X_r(\beta)$ by $U_r$, and the total susceptibility bounds it by $C_\delta U_N$. With constants depending only on the chosen inputs,
+\[
+ X_r(\beta)\asymp U_{\min(r,N)},\qquad
+ \frac{X_R(\beta)}{X_t(\beta)}
+ \le C\left(\frac{\min(R,N)}{\min(t,N)}\right)^\gamma
+ \le C(R/t)^{2-\epsilon},\qquad R\ge t\ge1 .
+\]
+This includes ratios diverging slower than any power of the outer radius. At criticality the critical estimate itself applies. On the remaining compact interval $0\le\beta\le\beta_0<\beta_c$ use $X_t(\beta)\ge1$ and $X_R(\beta)\le\chi(\beta_0)<\infty$. Taking integer parts of both real radii changes the ratio bound by at most $2^\gamma$. The conditional conclusion is uniform on the entire stated range. Its proof uses no assertion about existence or numerical values of critical exponents.
+
+\section*{Source of the thermal estimates}
+\href{https://hexagonmath.org/2612.07009v1}{Goel, 3D Ising field theory above the Curie point} \quad {\small\color{muted}\textnormal{Hexagon 2612.07009v1}}. The relevant assertions are on pages 12, 15 and 28. This note proves an implication of these estimates. It makes no claim of priority.
+
+\textbf{Citation.} Yang-Guang Yang, \emph{From thermal stability to a uniform susceptibility ratio}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-120}{PC-IDP-01-120}, version 1.0.0. Text and research data are licensed under CC BY 4.0.
+\end{document}

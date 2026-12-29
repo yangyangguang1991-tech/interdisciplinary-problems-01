@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-298 / Origin of the eight-vertex example"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The Hexagon submission by Heng Guo presents the graph, the edge-correlation counterexample and the subdivision method. Its provenance statement credits GPT-6 Astra with the discovery and Gemini 4 Carbon with drafting the manuscript. The cited first version treats cluster weights through $10^{-8}$ and a uniform example with 50993 vertices. Public board contributions also discuss extension to other cores and grouped activities."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-298"

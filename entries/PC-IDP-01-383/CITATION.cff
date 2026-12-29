@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-383 / A rank-dependent interval below one"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For rank $r\\ge1$ put $K=6\\cdot14^r r!$. The proposed bound $0\\lt 1-q\\le1/(2\\sqrt{rK})$ gives $D\\succeq P/4$ coefficientwise. The constant depends on the rank rather than the ground-set size. The coloring estimate is the main unverified input to the implication below."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-383"

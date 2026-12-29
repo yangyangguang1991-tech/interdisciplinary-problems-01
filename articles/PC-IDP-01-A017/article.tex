@@ -1,0 +1,543 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Integer passage times and planar flows}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-A017 / Probability theory}{Integer passage times and planar flows}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} When do hazard and boundary restrictions imply log-concavity for distances and flow values? Discrete passage times, flow capacities and boundary placement are treated separately.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\section{Arrival times with increasing hazards}
+
+Let $G$ be finite, with directed or undirected edges of independent nonnegative integer lengths. Allow loops and parallel edges. Write $d(u,v)=\infty$ when no directed path exists. Let $s_e(j)=\Pr(L_e\ge j)$ and
+\[
+ h_e(j)=1-s_e(j+1)/s_e(j),\qquad h_e(-1)=0.
+\]
+Take the hazard to be one once the survival probability vanishes. Assume every $h_e$ is nondecreasing. For source and target lists $(a_i),(b_j)$, allowing repetitions, and integer vectors $x=(r,t)$ define
+\[
+ Z(x)=\Pr\{r_i+d(a_i,b_j)\ge t_j\ \text{for every }i,j\}.
+\]
+We prove both comparisons
+\begin{align*}
+ Z(x)Z(y)&\le Z(x\wedge y)Z(x\vee y),\\
+ Z(x)Z(y)&\le Z(\lfloor(x+y)/2\rfloor)Z(\lceil(x+y)/2\rceil).
+\end{align*}
+All operations are coordinatewise. Putting all releases at zero and all deadlines at one common level gives log-concavity of the survival sequence of the shortest distance between two sets. The single-edge example shows the exact scope of this preservation rule.
+
+\subsection{Two comparisons on a fixed graph}
+On a finite directed graph with independent arc states write $C(S)$ for the vertices reachable along open arcs from $S$, including $S$, and $H(S,T)=\Pr(C(S)\cap T=\varnothing)$. Conditional on avoidance of $T$, the indicators of membership in $C(S)$ are positively associated. This is Theorem 3.2 and Remark (i) of van den Berg, H\"aggstr\"om and Kahn. Add a supersource to cover several sources. Deterministic arcs follow by continuity after clearing denominators. For two further target sets $U,V$, both avoidance indicators are decreasing functions of the reached set, so
+\[
+ H(S,T\cup U)H(S,T\cup V)\le H(S,T)H(S,T\cup U\cup V).
+\]
+Reversing all arcs yields the source comparison.
+
+For an extra source set $U$ and target set $V$ the needed sign is reversed:
+\[
+ H(S\cup U,T\cup V)H(S,T)\le H(S\cup U,T)H(S,T\cup V).
+\]
+Indeed, given $C(S)=B$ avoiding $T$, all arcs leaving $B$ are closed and the induced graph outside $B$ retains its product law. Thus the conditional probability of $U$ avoiding $T$ is the probability of $U\setminus B$ avoiding $T$ in $G-B$. This increases with $B$ by using the same configuration on the two induced graphs. It can be extended monotonically to all sets by replacing $B$ by $B\setminus T$. The indicator of $B$ avoiding $V$ decreases. Association bounds the conditional mean of their product from above by the product of their means. Requiring in addition that $U$ avoid $V$ can only decrease the left side. This proves the inequality if $H(S,T)>0$. If the factor vanishes the product inequality is immediate.
+
+\subsection{Independent arcs for a static length}
+Choose an integer interval $[A,B]$ containing every time under consideration. Use vertices $(v,l)$ with deterministic waiting arcs to the next time. Set the sources to $(a_i,l)$ for $l\ge r_i$ and targets to $(b_j,l)$ for $l<t_j$. At every layer $l$ put mutually independent arcs for $e=uv$,
+\[
+ (u,l-j)\longrightarrow(v,l),\qquad
+ p_{e,l,j}=\frac{h_e(j)-h_e(j-1)}{1-h_e(j-1)},\quad 0\le j\le l-A.
+\]
+Omit terms whose denominator vanishes. If $u$ first appears at $\tau$, the arcs ending at layer $l$ available from $u$ have $0\le j\le l-\tau$. Their joint failure probability telescopes to $1-h_e(l-\tau)$.
+
+To verify the joint law, start each layer with the previous arrivals and new releases. Try every edge from a reached tail to a still unreached head at most once at this layer. Include newly reached tails until closure, with a deterministic tie order. This handles zero-length cycles. In the static model earlier failed tests on an eligible edge amount to the single restriction $L_e\ge l-\tau$. Its chance of success now is $h_e(l-\tau)$. The complete history of a deterministic adaptive exploration imposes separate restrictions on the individual lengths, so the unread information retains the required conditional independence. In the layered model the current group of arcs has not yet been inspected. The transition laws therefore agree at every step. For an undirected edge a useful test can run in only one direction, chosen before its value is read. Two independent directed copies have the same law for this one simultaneous earliest-arrival vector. This assertion does not concern the joint matrix of distances computed in separate experiments.
+
+\subsection{Lattice differences and midpoints}
+We have $Z=H$ on the layered graph. Increasing a release removes sources and increasing a deadline adds targets. Give each candidate in each list a separate private leaf attached by a single auxiliary arc in the requisite direction. Initially let each auxiliary probability be below one, so all avoidance probabilities are positive. The two comparisons imply nonnegative pairwise mixed differences of $\log H$ in all time coordinates. Add them over unit rectangles to compare the increments from $x\wedge y$ to $x$ with those from $y$ to $x\vee y$. Exponentiating and passing to deterministic auxiliary arcs proves the first claim.
+
+Common translation of all times preserves $Z$. Apply the first claim to $x,y+\mathbf1$, then translate the second output back. Replace the pair by
+\[
+ x'=x\wedge(y+\mathbf1),\qquad y'=(x-\mathbf1)\vee y.
+\]
+The product does not decrease, the sum stays fixed, and total absolute discrepancy decreases whenever some $x_i-y_i\ge2$. Exchange the inputs as needed. At discrepancies at most one, a final meet and join give the two rounded midpoints. This is the usual translation argument of discrete midpoint convexity.
+
+\subsection{Strictness for zero-one lengths}
+Let $f(j)=\Pr(D\ge j)$ and suppose a configuration of positive probability has $D=k\ge1$. Start at layer one and test arrival before $k$. Extend the start back to zero or the deadline to $k+1$. The four avoidance probabilities are $f(k-1),f(k),f(k),f(k+1)$. In all layers make the zero-length arcs match that configuration, using the same states in both directions for each undirected edge. This event has positive probability. All necessary one-step transmissions are guaranteed. Neither extension alone reaches the targets but both together do. The last restriction in the opposite-side comparison is therefore strict. Conversely, if $f(k)=f(k+1)$, monotonicity and the established inequality give equality, including when $f(k)=0$.
+
+\section{Boundary demands and the planar reduction}
+In a finite connected plane graph join a new hub in one face to distinct terminals $v_1,\ldots,v_s$ by disjoint spokes in clockwise order. Give the original edges independent integer capacities with log-concave tails. A directed edge carries between zero and capacity, an undirected one between the two signed capacities. Require net outflow $b_i=x_{i-1}-x_i$ at terminal $i$ with cyclic indices and zero elsewhere. We claim that feasibility of an integral flow has probability satisfying both comparisons above in $x$.
+
+Orient spokes outward from the hub and make their flows $b_i$, allowing signed values. The augmented flow is a circulation. All circulations are differences of face heights, left minus right. Such differences telescope at vertices, the map has only constants in its kernel and Euler's formula gives the dimension of the circulation space. Integer flows yield integer heights by integration from one face. The sector between spokes $i$ and $i+1$ has prescribed height $x_i$ up to a common translation. These sectors are distinct faces since a simple path connecting the ends of any two spokes closes a separating cycle with those spokes.
+
+Omit duals of the spokes. A directed primal edge with faces $L,R$ gives an arc $R\to L$ of length its capacity and the reverse arc of length zero. An undirected edge gives one undirected length. Consequently a height extension is feasible exactly when $x_j-x_i\le d(F_i,F_j)$ for the sector faces. Necessity follows along paths. Sufficiency follows by taking
+\[
+ \phi(F)=\min_i\{x_i+d(F_i,F)\}
+\]
+on components with prescribed values and constants elsewhere. The underlying dual components are traversable both ways. Apply the arrival theorem with the same faces in both lists and both time vectors equal to $x$.
+
+With two terminals the demand $k,-k$ is feasible exactly when the corresponding dual distance is at least $k$. Under binary capacities integral flow decomposes into edge-disjoint open paths and removable cycles. This proves the facial case of Gladkov's Conjecture 1.4, including its root comparison. \href{https://doi.org/10.5281/zenodo.25332540}{Xu Cao and Wenxuan Xiao} prove maximum-flow tail log-concavity for independent nonnegative integer capacities with log-concave tails on general networks. Their \href{https://doi.org/10.5281/zenodo.25720964}{further paper} covers edge-disjoint open paths on locally finite graphs. The planar argument here recovers the cofacial case. This log-concavity result alone does not give the fitted Poisson comparison. Under increasing finite exhaustion preserving cofaciality, every finite packing has a finite witness, so the weak inequalities pass to the limit. No identification with one ordinary dual distance has been made for terminals on different faces.
+
+\section{Two correlated columns and a nonplanar network}
+
+The following special case does not require a planar dual. Let $(X_i,Y_i)$, $1\le i\le n$, be independent pairs in $\{0,1\}^2$. Within each pair write $(a,b,c,d)$ for the masses in order $00,10,01,11$ and assume $ad\ge bc$. Set
+\[
+             A=\sum_i X_i,\quad B=\sum_i Y_i,\quad K=\min(A,B).
+\]
+We claim that $\Pr(K\ge k)$ is log-concave in $k$.
+
+\subsection{Lattice inequalities for the survival function}
+Let $e=(1,0), f=(0,1),g=(-1,-1)$. Say that a positive function $F$ on $\mathbb Z^2$ satisfies the three inequalities if, for any two distinct directions $u,v$ from this list,
+\[
+ F(z)F(z+u+v)\ge F(z+u)F(z+v)
+\]
+at every $z$. In coordinates in any such basis put $H_{ij}=F(z+iu+jv)$. For either forward ratio, for example $H_{i+1,j}/H_{ij}$, the ratio increases weakly along the other positive axis and decreases weakly on translation by $(1,1)$. The first assertion follows from the pair $u,v$, and the second from $u,-u-v$. The same conclusions hold for vertical ratios by exchange. Products over integral rectangles give all ordinary two-by-two minors of the array nonnegative.
+
+We prove preservation under
+\[
+ TF(z)=aF(z)+bF(z-e)+cF(z-f)+dF(z-e-f).
+\]
+Fix a basis and write $D(H)=H_{00}H_{11}-H_{10}H_{01}$. Expand $D(TH)$ as a quadratic in the four weights. The squared terms have nonnegative coefficients by translation. For two translates separated by a coordinate step the mixed coefficient, up to translation and interchange of coordinates, is $H_{-1,0}H_{11}-H_{10}H_{-1,1}\ge0$. For separation $(1,1)$ it is
+\[
+ H_{00}^2+H_{-1,-1}H_{11}-H_{10}H_{-1,0}-H_{01}H_{0,-1}.
+\]
+Put $U=H_{10}H_{-1,0}/H_{00}^2$ and $V=H_{01}H_{0,-1}/H_{00}^2$. One has $U,V\le1$: the two ratio monotonicities imply a forward ratio decreases along its own axis by first moving diagonally and then moving backwards along the other axis. The two adjacent minors give $H_{-1,-1}H_{11}/H_{00}^2\ge UV$. Thus the mixed coefficient is at least $H_{00}^2(1-U)(1-V)$.
+
+All pairs of shifts except the pair with weights $b,c$ have one of these separations in every chosen basis. Let $D_{ad},D_{bc}$ denote the coefficients of these two products. Since $ad\ge bc$, it suffices to check $D_{ad}+D_{bc}\ge0$. In basis $e,f$ the sum is
+\[
+                   H_{-1,-1}H_{11}-H_{1,-1}H_{-1,1}\ge0.
+\]
+In basis $e,g$ the four shifts in the expression for $TF$ have coordinates $(0,0),(-1,0),(1,1),(0,1)$ respectively. The sum becomes
+\[
+ H_{-1,0}H_{22}+H_{11}H_{01}-H_{10}H_{02}-H_{21}H_{-1,1}.
+\]
+Put $P=H_{-1,0},Q=H_{21},R=H_{10},S=H_{01}$ and
+\[
+ \alpha=H_{-1,1}/P,\quad\beta=H_{11}/R,\quad
+ \gamma=H_{02}/S,\quad\delta=H_{22}/Q .
+\]
+The expression is $PQ(\delta-\alpha)+RS(\beta-\gamma)$. Vertical ratio monotonicity gives $\beta\ge\alpha,\ \delta\ge\gamma,\ \beta\ge\gamma$. Also $RS\ge PQ$: the two horizontal ratios making $R/P$ dominate the two making $Q/S$ by the diagonal comparison. If $\delta\ge\alpha$ the sign is immediate, and otherwise $\beta-\gamma\ge\alpha-\delta$ proves it. Basis $f,g$ interchanges the axes. This proves preservation.
+
+Start with $F(i,j)=\exp(-M(\max(i,0)+\max(j,0)))$, which has the three inequalities by the one-dimensional slopes. Apply the operators for the successive independent rows and let $M$ increase to infinity. The result is $F(i,j)=\Pr(A\ge i,B\ge j)$, with the inequalities retained by continuity. Before the limit, the ratio $F(i+1,j+1)/F(i,j)$ is a product of two forward ratios, each decreasing on diagonal translation. Thus along every diagonal the values are log-concave, including after the limit. Taking the main diagonal proves the stated result.
+
+\subsection{Application to a complete bipartite graph}
+Take the vertices $s,t,w$ in the part of size three of $K_{3,n}$ and use $s,t$ as terminals. The three independent open capacities at leaf $i$ are $x_i,y_i,z_i$ in that order. Once the side of $w$ in a cut is specified, each leaf independently chooses the cheaper side. The two possible contributions are
+\[
+       X_i=\min(x_i,y_i+z_i),\qquad Y_i=\min(y_i,x_i+z_i).
+\]
+The minimum cut is therefore $K$ and equals the maximum packing by integral flow. If the three opening probabilities are $\alpha,\beta,\gamma$, then $d=\alpha\beta$, $b=\alpha(1-\beta)\gamma$, $c=(1-\alpha)\beta\gamma$ and $a\ge(1-\alpha)(1-\beta)$. This gives $ad\ge bc$, including the endpoint cases. Distinct leaves are independent. Thus the log-concavity conclusion covers nonplanar graphs for every $n\ge3$, with terminals in the specified part. Subdividing individual edges into disjoint paths still works by multiplying the opening probabilities. The proof uses the two cut choices and makes no assertion for unrestricted graphs.
+
+\subsection{Three hubs and all terminal positions}
+First, the two-column construction allows arbitrary independent subnetworks meeting only at $s,t,w$. In each subnetwork assume that the numbers of incident edges at $s,t$ are at most one apiece. The minimum contributions to a cut with $w$ on either prescribed side are binary, since the terminal on the opposite side can be isolated. Each is increasing in every open edge, so their covariance is nonnegative. Indeed one can condition on the last edge and use induction, since the two conditional means are increasing functions of a single bit. This covariance equals $ad-bc$. The cut with fixed side of $w$ minimizes independently within each subnetwork. Independent direct edges can each be a separate coincident row. This proves the same conclusions for all such networks.
+
+Now consider a different undirected construction. Each terminal has one potential edge to each of three hubs and no other edges. The network $H$ on the hubs and possible additional vertices is arbitrary and avoids the terminals. All edges are independent. A missing edge has opening probability zero. Write $a_i,b_i,d_i$ for the probabilities of an edge from $s$ only, an edge from $t$ only and both edges, respectively, at hub $i$. Write $h_{ij}$ for the connection probability in $H$. Let $U$ count the hubs with both edges open and $K$ be the packing number. Put
+\[
+ T_j=\Pr(U\ge j),\qquad S_j=\Pr(K\ge j),\qquad E_j=S_j-T_j .
+\]
+The direct matches can all be made. Within each component of $H$, every path uses one edge of each type at its ends, so at most the smaller of the two totals is possible. After removing direct matches there are at most three residual terminal edges in the entire network. Consequently at most one extra match is possible, and one is possible exactly when some pair of opposite residual edges has connected hubs. A simple connecting path then uses no direct-match edge. Thus $S_3=T_3=d_1d_2d_3$, and with $k$ the remaining index in each summand,
+\[
+ E_2=\sum_{i<j}h_{ij}(a_i b_j+b_i a_j)d_k,\qquad
+ E_1\le\sum_{i<j}h_{ij}(a_i b_j+b_i a_j)(1-d_k).
+\]
+The first event has exactly one direct match and a unique residual pair. The second bound is a union bound when there are no direct matches. Since $T_2\ge d_i d_j$, we have $T_2 E_2\ge T_3 E_1$. For positive $d_i$ put $u_i=1/d_i-1$. Then $T_2/T_3=1+\sum u_i$ and $T_1/T_3=1+\sum u_i+\sum_{i<j}u_i u_j$. Squaring the former proves $T_2^2\ge T_1T_3$, with zero cases immediate. Hence
+\[
+ S_2^2-S_1S_3=(T_2^2-T_1T_3)+2T_2E_2-T_3E_1+E_2^2\ge0 .
+\]
+At the first index the van den Berg--Kesten inequality for increasing events gives $S_2\le S_1^2$, since two paths give disjoint witnesses for connection. This proves log-concavity for terminals both in the large part of $K_{3,n}$.
+
+For terminals in opposite parts, remove their direct edge. The remaining number $Z$ of disjoint paths is at most two by the degree in the large part. Its tails are log-concave by the same disjoint-witness inequality. Restoring the edge adds an independent Bernoulli variable of parameter $p$, since a simple terminal path using this edge consists of that edge alone. For tails $z_j=\Pr(Z\ge j)$ extended by one to the left, the new tails are $(1-p)z_j+pz_{j-1}$. In the adjacent minor at $j$, the pure terms are nonnegative multiples of the old minors and the mixed term is
+\[
+ p(1-p)(z_j z_{j-1}-z_{j+1}z_{j-2})\ge0
+\]
+by successive tail ratios, or directly if a factor on the right vanishes. This covers every placement on $K_{3,n}$ for $n\ge3$. Disjoint edge subdivisions with the original terminals preserve the conclusions. No statement about new terminals internal to those subdivisions is needed.
+
+\Needspace{14\baselineskip}\section*{Individual results and open questions}
+
+\Case{PC-IDP-01-417}{Construction check / Construction reviewed}{Counting paths that may share vertices}
+
+In independent bond percolation put $f(k)=\Pr(K\ge k)$, where $K$ is the maximum number of edge-disjoint open paths between two distinct vertices. The question is whether $f(k)^2\ge f(k-1)f(k+1)$ for every $k\ge1$.
+
+\textit{Argument and limits.} The disjoint occurrence operation uses disjoint open edge witnesses. Each such witness contains a path, and conversely the edge sets of disjoint paths witness the occurrences. Replacing these witnesses by internally vertex-disjoint paths changes the question. Gladkov states the conjecture in Section 1 and specifies the event in Section 9.
+
+\begingroup\sloppy
+\paragraph{Translating disjoint occurrence into path packing.}
+For an increasing connection event a witness set may be reduced to its open edges: close every unlisted edge and test connection in that minimal completion. An open path in this completion uses only the witness edges. Thus $k$ pairwise disjoint witnesses produce $k$ edge-disjoint paths, and the edge sets of such paths are witnesses in the converse direction. At $k=1$ the desired comparison follows from the disjoint occurrence inequality applied to two connection events, since $f(0)=1$. For larger $k$ the same argument gives $f(k+1)\le f(k)f(1)$, which by itself does not give the adjacent-ratio bound.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} An open path certifies one connection by its edge set. Pairwise disjoint such certificates give edge-disjoint paths even when vertices repeat between paths. Conversely a witness forcing connection must contain a path, by closing every edge outside the witness. This identifies the counting event without adding a vertex constraint.
+\par\endgroup
+
+\Case{PC-IDP-01-418}{Proposed proof / Partially Resolved}{A necessary input condition on edge lengths}
+
+An independent-edge rule preserving log-concavity of distance tails on every network requires log-concave input tails.
+
+\textit{Argument and limits.} For a single edge the distance has exactly the input law. On the positive part of the survival sequence $s$ the ratios $s(j+1)/s(j)$ must decrease weakly. Their complements are precisely the one-step hazards. A terminal zero tail creates no additional constraint.
+
+\begingroup\sloppy
+\paragraph{Necessity as a one-edge test.}
+Let $s_j=\Pr(L\ge j)$ with $s_0=1$. On its positive support $s_j^2\ge s_{j-1}s_{j+1}$ is equivalent to $s_{j+1}/s_j\le s_j/s_{j-1}$ by division. Therefore $1-s_{j+1}/s_j$ is nondecreasing. Beyond the first zero all tails vanish and setting the hazard to one preserves monotonicity. For a single directed edge from source to target these are precisely the inequalities for its distance. Thus a failure of the input condition at any positive index is witnessed without auxiliary vertices.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Test the proposed rule on just the terminals and a single edge. Then $\Pr(D\ge j)=s_j$ identically, so the conclusion requires $s_j^2\ge s_{j-1}s_{j+1}$. For positive denominators this is equivalent to $1-s_{j+1}/s_j\ge1-s_j/s_{j-1}$. Once a denominator vanishes all later survival terms vanish.
+\par\endgroup
+
+\Case{PC-IDP-01-419}{Proposed proof / Partially Resolved}{Joint thresholds on a network}
+
+The probability $Z$ of meeting all lower bounds on arrival times is log-supermodular jointly in the releases and deadlines.
+
+\textit{Argument and limits.} At the level of reachable sets the two enlargements on the same side have positive conditional dependence. Enlargements on opposite sides satisfy the reverse comparison. Increasing a release removes sources, which reverses that sign once. The proof below handles overlapping lists and zero probabilities.
+
+\begingroup\sloppy
+\paragraph{Sign conventions for releases and deadlines.}
+In a finite time window a unit increase of a release deletes a starting layer and a unit increase of a deadline adds a forbidden layer. Two release changes therefore reverse both of the source-set inclusions, leaving the same-side comparison unchanged. Two deadline changes reverse neither inclusion. A mixed change reverses exactly one, converting the opposite-side inequality to the same lattice sign. These elementary squares give increasing differences of the logarithm when probabilities are positive. Summation and the leaf regularization in the arrival proof then give the global product inequality, including zero values.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Delaying a release removes possible starting points in the layered graph, while increasing a deadline adds forbidden endpoints. Thus two changes of the same kind preserve the same-side product direction. For a mixed pair one change reverses order, converting the opposite-side inequality to the same lattice direction in the time coordinates.
+\par\endgroup
+
+\Case{PC-IDP-01-420}{Proposed proof / Partially Resolved}{Minimum distance between two sets}
+
+If all independent nonnegative integer edge lengths have log-concave survival sequences, so does the shortest distance from a source set to a target set.
+
+\textit{Argument and limits.} Set all releases to zero. Compare the deadline vectors identically equal to $k-1$ and $k+1$. Both rounded midpoints have all deadlines $k$, which gives the result including the cases of a zero lower factor or an unreachable target.
+
+\begingroup\sloppy
+\paragraph{Passing from simultaneous inequalities to one distance.}
+The event that every source-to-target distance is at least $j$ equals $\{D\ge j\}$ for the minimum over the two lists. If either list is empty take $D=\infty$, giving a constant sequence. Otherwise fix all release coordinates at zero and all target coordinates at a common integer. The two rounded midpoint vectors for levels $k-1$ and $k+1$ coincide at level $k$. The midpoint inequality thus gives $s_{k-1}s_{k+1}\le s_k^2$. When the lists intersect, the minimum is zero and the same formula remains true at the edge of the support.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Put all release times at zero. The two constant deadline vectors $k-1,k+1$ give the events $D\ge k-1,D\ge k+1$. Both rounded midpoints have deadline $k$. The midpoint comparison gives the survival inequality directly, including vanishing factors since no logarithm is taken.
+\par\endgroup
+
+\Case{PC-IDP-01-421}{Proposed proof / Partially Resolved}{Random extension of boundary values}
+
+The probability of extending integer boundary heights to a potential satisfying each directed increment bound obeys both lattice and midpoint comparisons.
+
+\textit{Argument and limits.} Use the same boundary vertices for both lists and the same vector for releases and deadlines. Each path gives a necessary increment bound. The lower envelope of a boundary value plus its forward distance gives sufficiency on reachable vertices. On the remaining vertices take a common sufficiently large height so their outgoing bounds hold.
+
+\begingroup\sloppy
+\paragraph{Sufficiency of all ordered boundary inequalities.}
+Necessity follows by summing the edge bounds along every directed path. Conversely, for a fixed realization satisfying the ordered path inequalities, the shortest-path envelope has the required boundary values, using the trivial path at each boundary point. Choose the constant on unreachable vertices at least the maximum finite assigned value. Then any outgoing inequality toward a reachable vertex holds since lengths are nonnegative. With integer data every height so chosen is integral. The boundary probability is therefore $Z(h,h)$, and duplicating the vector commutes with meet, join and both rounded midpoints. This gives both comparisons.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Set $H(v)=\min_i(h_i+d(i,v))$ for vertices reachable from the boundary. The path inequalities imply $H(i)=h_i$, and the triangle inequality gives $H(v)-H(u)\le l_{uv}$. No finite edge leads from a reachable vertex to an unreachable vertex. Assigning the latter a common sufficiently large height handles their outgoing edges to the reachable set.
+\par\endgroup
+
+\Case{PC-IDP-01-422}{Construction check / Construction reviewed}{Association conditional on failed reachability}
+
+Conditional positive association of reachable vertices is the input from van den Berg, H\"aggstr\"om and Kahn, Theorem 3.2 and Remark (i).
+
+\textit{Argument and limits.} A supersource with deterministic arcs turns a source set into a single vertex. Arcs of probability one follow by a limit after clearing conditional denominators. Reversal of the entire digraph gives the target version. This result concerns the reachable set under a particular conditioning event.
+
+\begingroup\sloppy
+\paragraph{Passing the association theorem to several sources.}
+A supersource with independent auxiliary arcs of probability $p$ reaches the desired union when all these arcs are open. This has probability $p^m$ for $m$ arcs. Thus any reachability probability differs from its deterministic-arc counterpart by at most $1-p^m$. Write the conditional association inequality multiplied by the square of the conditioning probability. Every term then converges as $p$ tends to one and the product inequality survives even for a zero-probability limiting condition. This step applies the cited directed association result without assuming a new form of independence after conditioning.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Attach a supersource with one arc to each starting vertex. If all these arcs are open, its reachable set on the original graph is exactly that from the original sources. Clear the conditional denominators before taking the arc probabilities to one. Reversing all arcs transports this statement and the conditioning event to targets.
+\par\endgroup
+
+\Case{PC-IDP-01-423}{Construction check / Construction reviewed}{Enlarging two sets on the same side}
+
+Avoidance probabilities satisfy the same-side product comparison for two sets of extra targets or two sets of extra sources.
+
+\textit{Argument and limits.} Under avoidance of the original targets the two further avoidance indicators are both decreasing functions of the reached set. Positive association also holds for two decreasing indicators by negation. Multiply through by the square of the conditioning probability.
+
+\begingroup\sloppy
+\paragraph{Association for two sets on one side.}
+Condition on baseline avoidance and let $I,J$ indicate avoidance of the two additional target sets by the reached set. Both are decreasing in that set, so association of $1-I,1-J$ gives $\mathbb E IJ\ge\mathbb E I\,\mathbb E J$ under the conditional law. Their product indicates avoidance of the union, including overlapping sets. Multiplying through by the baseline probability squared gives the desired product. Reversing every arc exchanges sources and targets while preserving independence, proving the source version as well.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For baseline avoidance $H$ and further avoidances $A,B$, conditional association gives $\Pr(H\cap A\cap B)\Pr(H)\ge\Pr(H\cap A)\Pr(H\cap B)$. At $\Pr(H)=0$ both sides vanish. Complementing both indicators preserves covariance, so the comparison applies to two decreasing tests as well.
+\par\endgroup
+
+\Case{PC-IDP-01-424}{Proposed proof / Partially Resolved}{Enlarging opposite sides of a reachability test}
+
+Adding sources and adding targets give a mixed product inequality in the opposite direction.
+
+\textit{Argument and limits.} Condition on the original reached set. The exterior induced graph keeps its independent law. Deleting a larger reached set makes avoidance by the extra sources more likely, while avoiding the extra targets is decreasing. Their negative covariance supplies the required direction before imposing the last avoidance event.
+
+\begingroup\sloppy
+\paragraph{The mixed comparison by exterior conditioning.}
+Let $C$ be the reached set from the old starts under baseline avoidance. Given an exact $C$, arcs within its complement retain their original independent laws since determining $C$ constrains only internal and outgoing arcs. Paths from new sources entering $C$ cannot leave it. Thus avoidance of old targets from new sources has conditional probability $a(C)$ computed in the complement, nondecreasing as $C$ grows among sets missing those targets. The indicator $b(C)$ of missing the new targets is decreasing. Association gives $\mathbb E[a(C)b(C)]\le\mathbb E a(C)\mathbb E b(C)$. Further requiring the new starts to avoid new targets only reduces the left side.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Fix a reached set avoiding the baseline targets. Avoidance from additional sources in the exterior increases as more vertices are removed, whereas the indicator that the reached set misses the extra targets decreases. Association therefore gives nonpositive covariance between these factors. Requiring the extra sources also to miss the extra targets can only decrease the joint probability.
+\par\endgroup
+
+\Case{PC-IDP-01-425}{Proposed proof / Partially Resolved}{Implementing an increasing hazard by independent arcs}
+
+A discrete increasing hazard can be represented by independent arcs across a finite set of time layers.
+
+\textit{Argument and limits.} For age $j$ add the conditional increment of the hazard among trials that have failed at smaller ages. Multiplication of the complementary probabilities telescopes. Vanishing denominators mean that success has already become certain.
+
+\begingroup\sloppy
+\paragraph{Telescoping the independent arc probabilities.}
+For a tail reached $m$ time units earlier, the applicable arcs at the current layer have indices $0,\ldots,m$. The failure probability at index $j$ is $(1-h_j)/(1-h_{j-1})$. Their product is $1-h_m$ until the first certain step, and zero thereafter. The success probability at age $m$ is consequently the conditional hazard given survival through earlier ages. Taking successive products of $1-h_m$ over ages recovers the static survival law. Arcs with different arrival layers are independent, which is essential for that second product.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For successive hazards $h_j$ put $h_{-1}=0$. The independent increment trial has probability $(h_j-h_{j-1})/(1-h_{j-1})$ at index $j$. These numbers lie in $[0,1]$ until certainty. Multiplying the failure probabilities through $j$ gives $1-h_j$ by cancellation, the required conditional failure at age $j$.
+\par\endgroup
+
+\Case{PC-IDP-01-426}{Proposed proof / Partially Resolved}{Zero-length cycles in the layer construction}
+
+Deferred sampling gives the same joint truncated first-arrival times as the layered graph, including zero-length cycles.
+
+\textit{Argument and limits.} Close each layer under all transmissions from newly reached tails before advancing time. Until a head is reached, earlier failures on a given edge impose just a lower truncation of its length. This makes each next trial agree in law. A fixed tie rule avoids looking ahead.
+
+\begingroup\sloppy
+\paragraph{Deferred decisions within a time layer.}
+Fix a deterministic order of eligible edges and record each failure or success. Until the head is reached, past failures for an edge with first tail time $\tau$ at current layer $l$ impose only $L_e\ge l-\tau$. Earlier successful edges are never eligible again. For a fixed history, these restrictions are separate by edge, so the next conditional success probability is the hazard at age $l-\tau$. The independent layer construction gives the same number by telescoping. Each step either tests an unused edge at that layer or inserts a new vertex. Finiteness ensures termination. Induction on the history therefore gives the same joint arrivals even in the presence of zero cycles.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Process newly reached tails at the same clock time before advancing. Each vertex enters the reached set at most once, so closure under zero-length transmissions terminates even on a directed cycle. Earlier failures impose only a lower cutoff on each residual length, giving the next conditional hazard under deferred revelation.
+\par\endgroup
+
+\Case{PC-IDP-01-427}{Proposed proof / Partially Resolved}{One undirected length and two directed copies}
+
+Replacing an undirected edge by independent directed copies preserves the simultaneous earliest arrivals for a fixed release vector.
+
+\textit{Argument and limits.} The set of useful trials on an edge runs in one direction only. That direction is determined before the edge value is read. Once both ends have been reached neither direction can improve an arrival. This argument does not identify a joint matrix of separately sampled source distances.
+
+\begingroup\sloppy
+\paragraph{Why independently oriented copies suffice.}
+Whichever endpoint is reached first determines the only direction that can improve the other endpoint's time. The first arrival at either endpoint can be determined with this edge omitted, since using it requires reaching an endpoint already. The chosen copy is therefore fresh. If both endpoints are reached simultaneously neither copy can improve a time. After the later endpoint is reached the unused reverse direction is irrelevant by nonnegativity. Coupling this first useful copy to the static undirected length proves the joint assertion for the fixed release vector. It supplies no simultaneous coupling over different release vectors.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Reveal an undirected edge only when one reached endpoint can transmit to the other. Its useful orientation is selected before the value is seen, so the corresponding directed copy has exactly the required law. After both endpoints have been reached a reverse transmission cannot improve an arrival for nonnegative lengths.
+\par\endgroup
+
+\Case{PC-IDP-01-428}{Proposed proof / Partially Resolved}{Zero probabilities in a lattice argument}
+
+The lattice comparison extends to overlapping lists and deterministic arcs without taking a logarithm of zero.
+
+\textit{Argument and limits.} Give each candidate source and target a private leaf with an auxiliary arc of probability strictly below one. The event that all auxiliary arcs are closed makes every avoidance probability positive. Sum mixed log differences on the finite box and then send the auxiliary probabilities to one.
+
+\begingroup\sloppy
+\paragraph{Removing positivity restrictions without taking a singular logarithm.}
+Work on the finite rectangle of time vectors needed for the desired comparisons. Attach separate starting and target leaves for repeated list entries, with independent auxiliary access arcs of probability $p<1$. Closing all access arcs gives positive avoidance at every vector. The local inequalities thus admit logarithms and can be summed on this rectangle. Exponentiating first gives a product inequality between polynomials in the finitely many arc probabilities. Continuity as $p$ tends to one and deterministic arc probabilities are approached proves the product statement even when the limit has zero factors.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Auxiliary leaf arcs with probabilities strictly below one give a positive chance that all such arcs are closed. Each regularized avoidance probability is positive. Sum the elementary log inequalities and exponentiate. The probabilities are polynomials in the finitely many auxiliary parameters, so the limit at one is valid even for zero limiting avoidance.
+\par\endgroup
+
+\Case{PC-IDP-01-429}{Proposed proof / Partially Resolved}{Discrete midpoints by common translation}
+
+Translation invariance upgrades the lattice comparison to an inequality at the two coordinatewise rounded midpoints.
+
+\textit{Argument and limits.} Translate one input by one, take meet and join and undo the translation on the second output. The sum is fixed. A coordinate with excess at least two reduces total absolute discrepancy. Repeat with either input first, then take the final meet and join.
+
+\begingroup\sloppy
+\paragraph{An integer descent to rounded midpoints.}
+Apply the lattice inequality to $x$ and $y+\mathbf1$, then translate the join down by $\mathbf1$. This preserves the sum of the vectors and cannot decrease the product by common time translation. For a coordinate gap $d=x_i-y_i$ the new signed gap is $d$ when $d\le1$ and $2-d$ otherwise. Thus the sum of absolute gaps strictly falls if some $d\ge2$. Exchange roles if a gap is at most $-2$. Once every absolute gap is at most one, one final ordinary meet and join sorts all coordinates simultaneously to the lower and upper midpoints.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For integer coordinates $a,b$, replacing them by $\min(a,b+1),\max(a,b+1)-1$ preserves the sum. For $a-b\ge2$ the absolute gap falls by two. No other gap increases. Applying the operation in either order terminates by decrease of the summed absolute gaps. The final meet and join give the two rounded midpoints.
+\par\endgroup
+
+\Case{PC-IDP-01-430}{Proposed proof / Partially Resolved}{Strictness at atoms of Bernoulli distance}
+
+On a finite graph with independent zero-one lengths the tail inequality is strict at $k\ge1$ exactly when $\Pr(D=k)>0$.
+
+\textit{Argument and limits.} Replicate a positive-probability length configuration of distance $k$ on every time layer. Neither single extension succeeds but extending both source and target windows succeeds. In the other direction $f(k)=f(k+1)$ together with monotonicity and log-concavity forces equality.
+
+\begingroup\sloppy
+\paragraph{Strictness from a single positive atom.}
+Choose a positive-probability zero-one configuration realizing distance $k$. On the finite set of layers through $k$ prescribe every instantaneous transmission according to those same zero-length edges, including both orientations when needed. This has positive probability because every prescribed state belongs to the support. Waiting and the guaranteed one-step arcs then reproduce the same minimal transit time $k$ from either starting layer whenever the horizon permits. Starting at one with deadline $k$, neither moving the start to zero alone nor the deadline to $k+1$ alone violates avoidance. The two together do. The final restriction in the mixed comparison thus loses positive mass, and its baseline factor $f(k-1)$ is positive. This proves strictness.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If there is no atom at $k$, then $s_k=s_{k+1}$. For $s_k>0$ log-concavity implies $s_k\ge s_{k-1}$ and monotonicity forces equality. When $s_k=0$ both sides vanish. A positive atom instead supplies a configuration of distance exactly $k$ whose replication witnesses strictness in the binary model.
+\par\endgroup
+
+\Case{PC-IDP-01-431}{Counterexample or obstruction / Partially Resolved}{A gap in the support of one edge}
+
+The tail comparison fails for an edge equally likely to have length zero or two.
+
+\textit{Argument and limits.} The survival values at zero, one and two are $1,1/2,1/2$. The proposed inequality reads $1/4\ge1/2$. The failure already occurs on a tree and requires no dependence.
+
+\begingroup\sloppy
+\paragraph{A minimal gap in a survival sequence.}
+Take two vertices and one edge with probabilities $1/2$ at lengths zero and two. Then $(s_0,s_1,s_2,s_3)=(1,1/2,1/2,0)$. At time one the conditional hazard is zero after an initial value $1/2$. The midpoint comparison between deadlines zero and two would require $1/2\le1/4$. This refutes an unrestricted input theorem on the smallest connected graph with two distinct terminals. It does not contradict the increasing-hazard result.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} An equiprobable choice of zero and two has successive survival ratios $1/2$ and $1$. Their increase contradicts the decreasing-ratio condition. The log-concavity deficit at one is $1/4-1/2=-1/4$. No dependence between different edges is involved.
+\par\endgroup
+
+\Case{PC-IDP-01-432}{Proposed proof / Partially Resolved}{Feasibility of a planar boundary flow}
+
+With independent integer capacities having log-concave tails, the feasibility probability of demands $b_i=x_{i-1}-x_i$ in facial order satisfies the two comparisons in the height vector $x$.
+
+\textit{Argument and limits.} Close the demands to a circulation through a hub. Heights of the sectors between the spokes supply the coordinates of the boundary vector. After imposing edge bounds the circulation exists exactly when the prescribed heights extend on the dual graph.
+
+\begingroup\sloppy
+\paragraph{The balance constraint in cyclic coordinates.}
+Starting from any zero-sum integer demand list, choose one height arbitrarily and successively subtract $b_i$ to obtain $x_i$. The zero sum makes the last step consistent and another starting value translates every height by the same constant. The auxiliary hub therefore carries net demand zero. The sectors at its consecutive incident edges have the prescribed height differences, identifying the primal feasibility event with a dual extension event. The lattice and rounded midpoint operations act on the heights. Taking these operations on the demands themselves would not commute with consecutive differencing.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The cyclic sum $\sum_i(x_{i-1}-x_i)$ vanishes, balancing the hub. Its sector heights encode the prescribed consecutive differences. Fixing the dual boundary heights therefore recovers exactly the original demands upon removal of the hub. Adding a common constant to all heights leaves feasibility unchanged.
+\par\endgroup
+
+\Case{PC-IDP-01-433}{Construction check / Construction reviewed}{The integral face-potential representation}
+
+An integral circulation on a connected plane graph is a difference of integral face heights, unique up to translation.
+
+\textit{Argument and limits.} Face differences telescope at each vertex. The kernel consists of constants since the full dual is connected. Euler's formula gives the dimension of the circulation space, and integration of the differences along dual paths from a fixed face gives integer heights.
+
+\begingroup\sloppy
+\paragraph{Integral face potentials.}
+Assign height zero to the outer face and propagate signed primal flow values along a spanning tree of the dual. The propagated values are integral. A remaining dual edge closes a fundamental cycle. The signed sum on that cycle is the net divergence in the enclosed primal region and is zero, by cancellation of internal edge incidences. A dual loop corresponds to a primal bridge whose flow is zero by the same cut argument. Thus all differences agree with the flow. Dual connectivity gives uniqueness after fixing one height. This supplies the integral conclusion beyond the dimension calculation.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} With $v$ vertices, $e$ edges and $f$ faces, Euler gives $f-1=e-v+1$. Face differences are circulations with a one-dimensional kernel of constant heights. Their image has the full circulation dimension. Fix one face at height zero and sum integral differences along dual tree paths to obtain integrality.
+\par\endgroup
+
+\Case{PC-IDP-01-434}{Proposed proof / Partially Resolved}{The two dual directions of a capacity bound}
+
+For an oriented primal edge with left and right faces $L,R$, put length $c$ on $R\to L$ and zero on $L\to R$.
+
+\textit{Argument and limits.} The two inequalities are $0\le\phi(L)-\phi(R)\le c$. For a signed undirected flow use one undirected length $c$. The added zero arc is deterministic. The two constraints on a single undirected edge must use the same capacity.
+
+\begingroup\sloppy
+\paragraph{Avoiding a dependence error in dual lengths.}
+For a directed edge the reverse bound is deterministic, so only one dual length is random. For an undirected edge the two inequalities with the same capacity are precisely the absolute-difference constraint on that pair of faces. They represent one undirected dual edge with one random length. Distinct primal edges give independent dual lengths, including parallel edges. The replacement by independent orientations is justified for the probability of the fixed boundary-arrival event by the first-arrival proof. It would be unjustified to assume independent capacities for the two signs of one primal flow.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The arc from $R$ to $L$ imposes $\phi(L)-\phi(R)\le c$ and the reverse zero arc imposes $\phi(R)\le\phi(L)$. Together they give the directed interval. For undirected flow the interval is $[-c,c]$ and both directions must use one common random capacity.
+\par\endgroup
+
+\Case{PC-IDP-01-435}{Proposed proof / Partially Resolved}{Log-concavity for cofacial terminals}
+
+Gladkov's Conjecture 1.4 holds for terminals on one face of a plane graph under independent bond percolation.
+
+\textit{Argument and limits.} Use the two sectors at the hub. A height difference $k$ is feasible exactly when the appropriate dual distance is at least $k$. Integral flows split into paths after removing cycles. The distance comparison gives log-concavity and, since $f(0)=1$, monotonicity of $f(k)^{1/k}$.
+
+\begingroup\sloppy
+\paragraph{The two-terminal facial comparison.}
+Insert a return connection in the common face. A flow of value $k$ extends to a circulation with that prescribed return flow, and restricting the circulation recovers the original demand. Dual face heights on the two sides of the return differ by $k$. Since the remaining dual lengths are nonnegative, the reverse boundary inequality is automatic, leaving the requirement that the forward distance be at least $k$. Integral capacities permit cycle deletion and integral path decomposition, so this is the event of $k$ edge-disjoint open paths. Independent Bernoulli lengths have survival sequence $1,p,0,\ldots$, giving the comparison by the distance theorem.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For binary primal capacities a flow of value $k$ can be chosen integral and split into $k$ edge-disjoint paths after cycles are removed. The facial dual representation turns feasibility into $D\ge k$. Tail log-concavity transfers to the path count. Since $f(0)=1$, concavity makes $\log f(k)/k$ nonincreasing on positive terms.
+\par\endgroup
+
+\Case{PC-IDP-01-436}{Proposed proof / Partially Resolved}{Increasing exhaustion by plane subgraphs}
+
+The weak inequality persists on an infinite graph admitting an increasing finite exhaustion with both terminals cofacial at every step.
+
+\textit{Argument and limits.} Each witness to $K\ge k$ is a finite union of finite paths. It belongs to one stage, so the probabilities converge monotonically. A strict inequality on every finite graph need not remain strict under limits.
+
+\begingroup\sloppy
+\paragraph{Continuity for every fixed packing size.}
+Use the infinite edge configuration restricted to each exhaustion graph. For fixed $j$, the increasing union of the finite packing events equals the event of at least $j$ finite paths: the union of the edge sets of those paths is finite. Thus $f_n(j)\uparrow f(j)$, also if the possible packing size is unbounded. Take the limit in the finite product inequality at the three indices around $k$. No logarithm or division by a tail is required. Strictness need not survive this passage.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} In a nested exhaustion the events of having $k$ paths increase. Every finite witness belongs to a common stage, so continuity from below gives convergence. The probabilities at $k-1,k,k+1$ converge together and their products preserve the weak comparison. Strict differences could tend to zero.
+\par\endgroup
+
+\Case{PC-IDP-01-437}{Construction check / Construction reviewed}{A three-factor consequence}
+
+If $0\le i,j,l\le n$ and $i+j+l=2n$, then $f(n)^2\le f(i)f(j)f(l)$ for cofacial terminals.
+
+\textit{Argument and limits.} When $f(n)>0$ and $n>0$, concavity of the log tail yields $f(t)\ge f(n)^{t/n}$ between zero and $n$. Multiply the three bounds. The cases $n=0$ and $f(n)=0$ follow directly. This recovers Gladkov's Theorem 9.1.
+
+\begingroup\sloppy
+\paragraph{The product inequality for any number of intermediate indices.}
+If $f(n)>0$, all ratios $f(t)/f(t-1)$ through $n$ are positive and nonincreasing. The average of their first $t$ logarithms is at least the average through $n$. Hence $f(t)\ge f(n)^{t/n}$ since $f(0)=1$. For any list of indices in $[0,n]$ with sum $mn$, multiplication yields the lower bound $f(n)^m$. Taking three indices and $m=2$ gives the stated result. If $f(n)=0$ the asserted three-factor comparison is immediate, and $n=0$ gives equality.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For $n>0$ with $f(n)>0$, the chord from $\log f(0)=0$ to $\log f(n)$ gives $\log f(t)\ge(t/n)\log f(n)$. The three coefficients add to two by $i+j+l=2n$. Exponentiation proves the bound, which is immediate at $f(n)=0$ or $n=0$.
+\par\endgroup
+
+\Case{PC-IDP-01-438}{Counterexample or obstruction / Partially Resolved}{Why the boundary order matters}
+
+The multi-terminal lattice inequality fails for an arbitrary prescribed order of the terminals.
+
+\textit{Argument and limits.} In the order $0,1,2,3$ use only unit edges $02,13$. Heights $1100$ and $0110$ give feasible demands. Their meet and join violate conservation on the pair $02$. A zero-capacity connecting edge makes the graph connected without changing feasibility. The two-terminal question survives this test.
+
+\begingroup\sloppy
+\paragraph{Failure for an interlaced ordering.}
+Use two disjoint unit-capacity undirected edges $02$ and $13$. The first demand vector routes one unit on $02$, and the second routes one on $13$. In the meet vector the sum of demands on $\{0,2\}$ is one, and in the join it is minus one. With no edge leaving this component each is impossible. Thus the two input probabilities multiply to one and the lattice product to zero. Adding a deterministic zero-capacity edge between the components leaves the same obstruction in a connected underlying graph.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For $b_i=x_{i-1}-x_i$, the two heights $1100,0110$ yield $(-1,0,1,0)$ and $(0,-1,0,1)$. Their meet $0100$ gives $(0,-1,1,0)$ and their join $1110$ gives $(-1,0,0,1)$. Both violate balance on the component with vertices zero and two, so the product of their feasibility indicators is zero.
+\par\endgroup
+
+\Case{PC-IDP-01-439}{Computational study / Partially Resolved}{A finite check of the time layers}
+
+Four examples compare the static and layered laws on 893 time vectors and 105670 unordered pairs of distinct vectors.
+
+\textit{Argument and limits.} Compute probabilities using both representations before testing the two product inequalities. The strict counts are 41646 and 62015 in lattice and midpoint order. Equal time vectors are excluded from the pair count. These tests detect implementation errors on the chosen finite domains.
+
+\begingroup\sloppy
+\paragraph{What the finite arrival census compares.}
+For each release and deadline vector one comparison sums the static length probabilities over configurations satisfying all path inequalities. A second calculation sums the independent arc probabilities for avoidance after aggregating all arrival histories. Equality must hold vector by vector before testing products. For unordered distinct vectors within a fixed example the count is $m(m-1)/2$. Substitution gives $32640$ pairs for each four-coordinate example and $7750$ for the three-coordinate example. No pairing between different networks is relevant. The comparisons include possible zero probabilities.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The first three examples each use $4^4=256$ time vectors and the fourth uses $5^3=125$. Hence $3\cdot256+125=893$ vectors are tested. Within-example pairs number $3\binom{256}2+\binom{125}2=105670$. Subtracting the reported strict counts gives $64024$ lattice equalities and $43655$ midpoint equalities. These need not involve the same pairs.
+\par\endgroup
+
+\Case{PC-IDP-01-440}{Computational study / Partially Resolved}{Cut constraints versus dual distances}
+
+Three- and four-terminal fans give 272916 capacity and demand comparisons, allowing both directed and undirected edges.
+
+\textit{Argument and limits.} For each fan, enumerate the capacity vectors and boundary heights. Check every cut in the primal network and compute every directed shortest distance between the corresponding outer sectors in the dual. Compare the two feasibility indicators before adding the weights. The four cases refer to directed and undirected fans with three or four spokes.
+
+\begingroup\sloppy
+\paragraph{Two independent decisions for every fan input.}
+At a fixed spoke count and fixed capacities, enumerate each height tuple including translates. Convert it to balanced demands by cyclic subtraction. A primal test checks every subset of vertices against the outgoing cut capacity, with an undirected crossing counted once. The dual test instead forms the face graph and computes all ordered shortest distances. Extension fails exactly when some ordered height difference exceeds the corresponding distance. The number of compared inputs is $27(64+324)+81(1296+1944)=272916$. Each is a feasibility decision for a single capacity vector. Averaging with probability weights and then checking lattice products is a different operation.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For $n$ spokes enumerate $x\in\{0,1,2\}^n$ and set $b_i=x_{i-1}-x_i$ cyclically, with zero demand at the hub. For each capacity pattern compare every cut demand with the capacity leaving the cut. Independently compute dual shortest distances and test $x_j-x_i\le d(n+i,n+j)$ for all boundary indices. The three-spoke undirected and directed cases give $27\cdot64=1728$ and $27\cdot324=8748$ comparisons. The four-spoke cases give $81\cdot1296=104976$ and $81\cdot1944=157464$. Their sum is $272916$. The further tests of products of probabilities are counted separately.
+\par\endgroup
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://arxiv.org/pdf/2408.08457v2\#page=2}{Nikita Gladkov, Conjecture 1.4} \quad {\small\color{muted}\nolinkurl{arXiv:2408.08457v2#page=2}}
+\item \href{https://arxiv.org/pdf/2408.08457v2\#page=18}{Gladkov, Theorem 9.1} \quad {\small\color{muted}\nolinkurl{arXiv:2408.08457v2#page=18}}
+\item \href{https://arxiv.org/pdf/math/0408176\#page=16}{van den Berg, Haggstrom and Kahn} \quad {\small\color{muted}\nolinkurl{arXiv:math/0408176#page=16}}
+\item \href{https://arxiv.org/abs/1708.04579}{Discrete midpoint convexity} \quad {\small\color{muted}\nolinkurl{arXiv:1708.04579}}
+\item \href{https://arxiv.org/abs/1905.04038}{Discrete integral comparison} \quad {\small\color{muted}\nolinkurl{arXiv:1905.04038}}
+\item \href{https://arxiv.org/abs/2406.07838}{Integer flows and capacities} \quad {\small\color{muted}\nolinkurl{arXiv:2406.07838}}
+\item \href{https://doi.org/10.2307/3213860}{van den Berg and Kesten, Inequalities with applications to percolation and reliability} \quad {\small\color{muted}\textnormal{J. Appl. Probab. 22, 556--569}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Integer passage times and planar flows}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A017}{PC-IDP-01-A017}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

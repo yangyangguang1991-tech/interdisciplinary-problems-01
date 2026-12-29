@@ -1,0 +1,4 @@
+Local choices 14 permutations 16
+Tuples 666792
+Before requiring an equal-sum pair 24
+After requiring an equal-sum pair in every off-diagonal cell 0

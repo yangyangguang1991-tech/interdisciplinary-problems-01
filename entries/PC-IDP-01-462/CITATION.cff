@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-462 / Log-concave tails without a Poisson comparison"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A single integer-valued edge can have log-concave survival probabilities and fail the Poisson bound. Give lengths $0,1,2$ probabilities $1/2,1/4,1/4$. The survival sequence starts $1,1/2,1/4,0$. Matching below one gives mean $\\log 2$, but $3/4\\lt (1+\\log 2)/2$ at the next threshold."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-462"

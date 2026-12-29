@@ -1,0 +1,7 @@
+weighted four-vertex graphs 189
+pairs with a common neighbour 504
+two-edge paths 576
+dimension 1 displacements 2 paths 2
+dimension 2 displacements 8 paths 12
+dimension 3 displacements 18 paths 30
+dimension 4 displacements 32 paths 56

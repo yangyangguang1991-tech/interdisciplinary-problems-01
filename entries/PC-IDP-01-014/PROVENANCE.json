@@ -1,0 +1,40 @@
+{
+  "record": "PC-IDP-01-014 / A branching lower bound beyond the square root",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-014",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    }
+  ]
+}

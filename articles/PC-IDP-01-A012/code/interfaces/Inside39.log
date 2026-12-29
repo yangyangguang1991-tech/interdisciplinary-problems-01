@@ -1,0 +1,10 @@
+k=3 d=0 representatives=1 labeled=1 colorings=1
+k=3 d=1 representatives=0 labeled=0 colorings=0
+k=3 d=2 representatives=10 labeled=96 colorings=512
+k=3 d=3 representatives=154 labeled=2716 colorings=64896
+k=3 d=4 representatives=3260 labeled=61154 colorings=15647616
+k=4 d=0 representatives=1 labeled=1 colorings=1
+k=4 d=1 representatives=0 labeled=0 colorings=0
+k=4 d=2 representatives=28 labeled=726 colorings=2848
+k=4 d=3 representatives=551 labeled=35280 colorings=709120
+k=4 d=4 representatives=19936 labeled=1494017 colorings=405833088

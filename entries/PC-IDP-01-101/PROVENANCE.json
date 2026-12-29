@@ -1,0 +1,30 @@
+{
+  "record": "PC-IDP-01-101 / Fitting matrices on strong graph products",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-101",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    }
+  ]
+}

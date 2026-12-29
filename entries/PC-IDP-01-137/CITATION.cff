@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-137 / A parity test for four powers"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $P=B^a$, $Q=B^b$, $a,b$ positive coprime and distinct, the common-base criterion predicts approximation precisely for opposite parity. The exponent set has mask $(1+x^a)(1+x^b)$. The tiling test gives the parity condition. The common-step reduction and necessity are detailed in the section on compression using Johnson's framework."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-137"

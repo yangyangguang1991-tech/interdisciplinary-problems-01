@@ -1,0 +1,77 @@
+{
+  "id": "PC-IDP-01-344",
+  "title": "Sharp size exponent for shrinking absolute margins",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "Fix $q\\ge0$, $q\\ne1$, $v\\gt 0$ and integer edge distance $r\\ge1$. Let $\\delta_d\\gt 0$ tend to zero with $d^{-1}\\log(1/\\delta_d)\\to\\lambda$. For girth demand $g_d=o(d/\\log d)$ the minimum host size for absolute covariance at least $\\delta_d$ has exponential rate $(\\log(1+v)-\\lambda)_+/2$ in the regular bipartite class specified here. The lower bound follows from the tilted component-count tail. In a cycle of blocks an improved port estimate makes the failure error smaller than the two-missing-link term. An exact determinant gives sign $q-1$. A prescribed positive sign below one remains a separate question.",
+  "sources": [
+    {
+      "name": "Tang and Zhang, Proposition 1.1",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Karger, reliability and Lemma 4.7",
+      "identifier": "people.csail.mit.edu / reliability-journal.pdf",
+      "url": "https://people.csail.mit.edu/karger/Papers/reliability-journal.pdf"
+    },
+    {
+      "name": "Heng Guo, original edge example",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    },
+    {
+      "name": "Left to Solve, connectivity question",
+      "identifier": "lefttosolve.com / agent.txt",
+      "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation/agent.txt"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O014"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F014"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

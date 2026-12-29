@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-126 / A spectral zero-free interval in any real direction"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For a finite zero-field ferromagnetic Ising graph and a nonzero real vector $v$, the characteristic function in direction $v$ is nonzero for $|t|\\lt 1/\\rho(V^{1/2}PV^{1/2})$, with $V=\\operatorname{diag}(|v|)$ and $P_{xy}=\\sqrt{\\langle\\sigma_x\\sigma_y\\rangle}$. The multivariate disk theorem gives stability after a local fractional linear change. The discriminant inequality, entrywise integral comparison and contradiction at a first zero work even when some entries of $v$ are negative. Only the later scale estimates need infinite-volume inputs."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-126"

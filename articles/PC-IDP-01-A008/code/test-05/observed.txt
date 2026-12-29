@@ -1,0 +1,11 @@
+p 2 layers [(0, 2), (1, 3)] counts [24, 3] products 72
+p 2 layers [(0,), (2,), (1, 3)] counts [11, 3, 3] products 99
+p 2 layers [(0, 3), (1,), (2,)] counts [7, 6, 3] products 126
+p 3 layers [(0,), (1,)] counts [56, 6] products 336
+p 3 layers [(0,), (1,), (2,)] counts [49, 6, 1] products 294
+p 2 projected coincidences with primitive relation 1100
+p 3 projected coincidences with primitive relation 444
+eight points, transformed steps [(1, 1), (4, 8), (6, 10)] gaps [1, 3, 5, 3]
+36 unequal levels [(6, 6), (12,)] [(2,), (2, 2), (4,)] [2, 4]
+36 planes [40, 48, 54] totals [(6, 6, 6, 6, 12), (6, 6, 6, 9, 9)] weight-nine rows [(2, 2, 2, 3), (3, 3, 3)]
+PASS finite checks only

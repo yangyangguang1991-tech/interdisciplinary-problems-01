@@ -1,0 +1,52 @@
+{
+  "id": "PC-IDP-01-101",
+  "title": "Fitting matrices on strong graph products",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Extremal graph theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For walk-regular graphs with at least one edge per graph the minimum of Li's expression on the real multilinear adjacency span with unit diagonal is $\\prod_j n_j c_j^2$, with $c_j=\\min_u\\mathbb E\\sqrt{\\lvert1+uZ_j\\rvert}$ and uniform eigenvalue $Z_j$ counted with multiplicity. The conditional one-variable minimum tensors by homogeneity. This optimizes an upper bound and supplies no lower bound on capacity.",
+  "sources": [
+    {
+      "name": "Yinan Li, Proposition 9 and Theorem 10",
+      "identifier": "arXiv:2612.15316#page=13",
+      "url": "https://arxiv.org/pdf/2612.15316#page=13"
+    },
+    {
+      "name": "Jason Davies, original grid",
+      "identifier": "github.com / colouring26.txt",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26/blob/ab0b92ac52d4bc4ed02cc0ca3f88c2db36f19d2c/colouring26.txt"
+    },
+    {
+      "name": "Jason Davies, construction project",
+      "identifier": "github.com / rectangle-free-26x26",
+      "url": "https://github.com/jasondavies/rectangle-free-26x26"
+    },
+    {
+      "name": "Brouwer, parameters of the McLaughlin graph",
+      "url": "https://aeb.win.tue.nl/graphs/McL.html",
+      "identifier": "Graph database"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O005"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F005"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

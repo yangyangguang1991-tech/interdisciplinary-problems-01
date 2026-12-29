@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-024 / Four omitted residues and the largest weight"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For $n\\ge3$, positive weights with distinct subset sums modulo $N=2^n+4$ satisfy $\\max_i a_i\\ge N/3$. The holes on the odd quotient force a unit doubling orbit for $n\\gt 4$. A cyclic estimate on this orbit proves the claim for $n\\ge10$. Rational cosine bounds cover $7\\le n\\le9$, and direct subset extension covers $3\\le n\\le6$. The shift-four classification is due to Johnson."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-024"

@@ -1,0 +1,3 @@
+Fixed, one-edge and grouped thresholds checked. Scaled gap exceeds 174411
+All 15 pivots positive. Enlarged box radius 1e-11.
+Strict bracket at scale 10^58 112075547213831378495218471069196803495334553395661681 112075547213831378495218471069196803495334553395661682

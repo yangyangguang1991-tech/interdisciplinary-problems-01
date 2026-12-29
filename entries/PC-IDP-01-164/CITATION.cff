@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-164 / Poles at negative odd integers"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Only negative odd poles occur in the continued Mellin transform in the indicated strip. The individual order bounds used in the strip product follow from the radial gaps. Angular orthogonality constrains successive pole labels. The two boundary restrictions and the interior transition rule are imposed simultaneously, before estimating the pole-removing product."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-164"

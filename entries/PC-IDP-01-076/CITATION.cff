@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-076 / Distinct summands on cycles"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The ordinary upper bounds also hold with distinct summands. They are attained for odd cycles from order 23 and even cycles from order 18. A finite coefficient formula counts the largest restricted sum-dominant sets at any order. Explicit constructions give the lower bounds in these ranges. Impose one edge constraint for each forbidden representation, deleting only the loops from the sum constraint, and invert the missing-list counts by the binomial formula."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-076"

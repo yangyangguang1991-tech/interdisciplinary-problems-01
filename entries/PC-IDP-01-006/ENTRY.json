@@ -1,0 +1,61 @@
+{
+  "id": "PC-IDP-01-006",
+  "title": "The slowest stabilization in a dyadic interval",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "For $r\\ge2$ the sharp maximum of the stabilization index over $2^{r-1}\\lt h\\le2^r$ is $2r$, attained at $2^r$. The first missing pair sum controls the cost of every later displacement. A modular cosine bound then peels two more weights. At the endpoint, negating the binary weight one quarter of the dyadic bound modulo the bound plus one gives an extra set after appending the stated tail. The smallest dimensions are counted separately.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

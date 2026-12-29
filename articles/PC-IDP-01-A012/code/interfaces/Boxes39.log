@@ -1,0 +1,8 @@
+k=3 side=lower records=4 cores=3425 tests=6
+PASS boxes=8080 singleton=2288 covered=20550
+k=3 side=upper records=5 cores=3425 tests=2
+PASS boxes=5984 singleton=2022 covered=6850
+k=4 side=lower records=40 cores=20516 tests=12375
+PASS boxes=33766657 singleton=5396064 covered=253885500
+k=4 side=upper records=44 cores=20516 tests=2561
+PASS boxes=29089985 singleton=7102596 covered=52541476

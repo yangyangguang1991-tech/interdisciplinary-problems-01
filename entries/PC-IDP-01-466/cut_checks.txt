@@ -1,0 +1,1 @@
+Four vertices, three variable edges, directed or undirected 4320

@@ -1,0 +1,5 @@
+4 4 16 cuts 65 edge derivatives (ordered) 96 covariances 80 triples 224 zero discriminant 12
+4 4 9 cuts 65 edge derivatives (ordered) 96 covariances 80 triples 224 zero discriminant 54
+8 12 16 cuts 6305 edge derivatives (ordered) 7680 covariances 4608 triples 22528 zero discriminant 2472
+8 12 9 cuts 6305 edge derivatives (ordered) 7680 covariances 4608 triples 22528 zero discriminant 7956
+PASS integer identities

@@ -1,0 +1,16 @@
+k=3 side=lower records=4 cores=20462 tests=6
+PASS boxes=131002 singleton=38785 covered=736632
+k=3 side=upper records=5 cores=20462 tests=2
+PASS boxes=122756 singleton=39677 covered=245544
+k=4 lower reached 50000
+k=4 lower reached 100000
+k=4 lower reached 150000
+k=4 lower reached 200000
+k=4 side=lower records=40 cores=225271 tests=12375
+PASS boxes=544872715 singleton=70932286 covered=16726371750
+k=4 upper reached 50000
+k=4 upper reached 100000
+k=4 upper reached 150000
+k=4 upper reached 200000
+k=4 side=upper records=44 cores=225271 tests=2561
+PASS boxes=1169923907 singleton=240017566 covered=3461514186

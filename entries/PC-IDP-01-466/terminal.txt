@@ -1,0 +1,7 @@
+Transfer states 24576
+Weighted transfer laws 24576 strict covariance 1152
+Network supports 8191 equality cases 1200
+Six-vertex graphs without a three-edge matching 7945
+Ordered tests with two exit tails 14580
+K(4,4) masses 22861358 231476826 718795324 694040892 124416000
+Fresh internal label counterexample verified

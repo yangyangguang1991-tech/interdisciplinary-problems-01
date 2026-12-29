@@ -1,0 +1,8 @@
+attenuation39 PASS all 32768 configurations and six chain lengths
+polar39 table tests4upper.bin c8412c52b4436f93eddad1d0339465e23d7413792639f44e51264f524d11475b
+Inside39 k=4 d=4 representatives=19936 labeled=1494017 colorings=405833088
+Boxes39 PASS boxes=29089985 singleton=7102596 covered=52541476
+Five39 PASS k=4 reps=225271 labeled=492646950 covered=118711595264
+cross39 PASS requested independent checks
+Bound39 PASS boxes=1169923907 singleton=240017566 covered=3461514186
+PASS full

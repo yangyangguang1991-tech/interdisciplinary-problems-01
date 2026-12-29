@@ -1,0 +1,6 @@
+Translated supports: [((0, 1), (0, 2), (1, 0), (2, 0)), ((1, 1), (1, 2), (2, 1), (2, 2))]
+Norm tests: 4374
+Projective rays: 486
+27 rays 255879
+81 rays 21257640
+243 rays 1736217747

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-406 / A free set of rank three"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For arbitrary $0\\lt q\\lt 1$ the proposed mixed-boundary result gives nonpositive inclusion covariance if the free set has rank at most three. Essential operations reduce to smaller minors across two-separations. The free-set rank bound passes to the local interiors. The rank-three base uses the sum of squares of Zhao and Zhou after simplification."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-406"

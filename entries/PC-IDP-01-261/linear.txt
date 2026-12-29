@@ -1,0 +1,2 @@
+Three covering vertices 7344 6076
+Four covering vertices with all three sites in the cover 870912 537336

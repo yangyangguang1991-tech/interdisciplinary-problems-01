@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-187 / A forest limit of cluster coefficient bounds"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Scale activities as $q w_e$ and let $q$ decrease to zero. The connectivity coefficient bounds pass to the unrooted law on the same graph class. The surviving subgraphs have zero cycle rank. The upper limit gives a factor involving two and the larger marginal, weaker than the edge target."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-187"

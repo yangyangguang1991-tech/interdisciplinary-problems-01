@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-319 / A certified local optimum in fifteen activities"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "At the specified five-group center let $b=11207554721383137$. Then $b<10^{21}q_c<b+1$ under independent relative changes of at most $10^{-25}$ in all fifteen activities. The refined center has a unique interior maximizer in the box of relative radius $10^{-12}$ with a value bracket of width $2\\cdot10^{-50}$. Interval bounds extend uniqueness to radius $10^{-10}$. No global optimum is claimed."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-319"

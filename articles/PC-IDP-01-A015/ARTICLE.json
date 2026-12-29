@@ -1,0 +1,141 @@
+{
+  "id": "PC-IDP-01-A015",
+  "title": "Giant components under cut perturbations",
+  "type": "Research manuscript",
+  "subjects": [
+    "Probability theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "summary": "What cut control transfers a mean-field transition and what can fail at individual vertices? Cut estimates are uniform over partitions but permit exceptional individual vertices.",
+  "sources": [
+    {
+      "name": "Bollobas, Grimmett and Janson",
+      "identifier": "DOI:10.1007/BF01213683",
+      "url": "https://doi.org/10.1007/BF01213683"
+    },
+    {
+      "name": "Complete-graph benchmark",
+      "identifier": "www.statslab.cam.ac.uk / USmeanf.pdf",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf"
+    },
+    {
+      "name": "Large deviations for the mean-field law",
+      "identifier": "arXiv:2201.05485",
+      "url": "https://arxiv.org/abs/2201.05485"
+    },
+    {
+      "name": "Fixed-degree local convergence",
+      "identifier": "arXiv:2612.19358",
+      "url": "https://arxiv.org/abs/2612.19358"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F015"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-351",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-351",
+      "note": "For fixed $0\\lt q\\lt 1$ the proposed mean-activity threshold is $q$ on complete and balanced bipartite benchmarks under vanishing maximum activity and cut discrepancy $o(n)$. The supercritical prediction is one giant with fraction $\\theta$ on each side. The complete-graph transition is due to Bollobas, Grimmett and Janson."
+    },
+    {
+      "entry_id": "PC-IDP-01-352",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-352",
+      "note": "The equation $e^{-c\\theta}=(1-\\theta)/(1-(1-q)\\theta)$ has a unique root in $(0,1)$ exactly for $c\\gt q$. Express the logarithmic quotient divided by $\\theta$ as an integral with a strictly increasing integrand. The conditioning parameters are given below."
+    },
+    {
+      "entry_id": "PC-IDP-01-353",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-353",
+      "note": "The proposed limiting fraction in components of size $k$ is $(q/\\rho)e^{-ak}(ak)^{k-1}/k!$ with $\\rho=q/[1-(1-q)\\theta]$ and $a=c/\\rho$. The finite masses sum to $1-\\theta$ by the Poisson extinction equation. Bipartite refinements require tracking the root side."
+    },
+    {
+      "entry_id": "PC-IDP-01-354",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-354",
+      "note": "Changing one edge alters the vertex count in components of a fixed size $k$ by at most $2k$. For independent edge revelation the conditional variance is at most $4k^2p_e(1-p_e)$ per edge. The sum is linear in the number of vertices at bounded mean degree."
+    },
+    {
+      "entry_id": "PC-IDP-01-355",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-355",
+      "note": "The proposed benchmark proof adds independent edges after identifying large candidate components at a lower intensity. A union bound over partitions needs a uniform lower bound on the available cross-side pairs. Total component sizes alone need not supply such a bound on a bipartite graph."
+    },
+    {
+      "entry_id": "PC-IDP-01-356",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-356",
+      "note": "The proposed red-component construction conditions on an exact vertex count on each side with cost $\\exp(-o(M))$ in a parent graph of size $M$ per class. Color isolated vertices last. Their independent binomial counts can correct sublinear deficits at subexponential cost when their variances are linear."
+    },
+    {
+      "entry_id": "PC-IDP-01-357",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-357",
+      "note": "The proposed supercritical conditional law retains the parent giant with probability tending to one. An exponentially unlikely failure before conditioning remains negligible after division by a subexponential conditioning probability."
+    },
+    {
+      "entry_id": "PC-IDP-01-358",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-358",
+      "note": "The proposed comparison allows an exponential tilt of the number of components of any fixed finite type while changing log partition functions by $o(n)$. Adding a chord within a small component can change its type without changing connectivity. Bound this contribution separately using the maximum edge activity."
+    },
+    {
+      "entry_id": "PC-IDP-01-359",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-359",
+      "note": "For every partition the sum of the matrix discrepancy on same-block ordered pairs is bounded in modulus by four times cut discrepancy. Assign independent uniform signs to blocks and average the signed bilinear form. Cross-block terms disappear."
+    },
+    {
+      "entry_id": "PC-IDP-01-360",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-360",
+      "note": "Upper and lower exponential moments transfer fixed-tolerance concentration of finite component statistics when the tilted free energies agree to $o(n)$. Apply exponential Markov bounds with both signs. The largest component can change by linear size after one edge and requires a different argument."
+    },
+    {
+      "entry_id": "PC-IDP-01-361",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-361",
+      "note": "The proposed limiting free energy per vertex is $\\log q+\\int_0^c\\mu(t)\\,dt/t$ where $\\mu$ is the limiting number of open edges per vertex. At finite size differentiation in the logarithm of the activity scale gives the expected edge count. Convexity bounds the derivative between difference quotients."
+    },
+    {
+      "entry_id": "PC-IDP-01-362",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-362",
+      "note": "If the total macroscopic mass tends to $\\theta$ and its sum of squared fractions tends to $\\theta^2$, it concentrates in one component for $\\theta\\gt 0$. The sum of squares is at most the largest fraction times their sum. The missing step in applying this criterion is convergence of the two statistics."
+    },
+    {
+      "entry_id": "PC-IDP-01-363",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-363",
+      "note": "The sum over rows of the Euclidean lengths of the block-sum discrepancy vectors is at most $4\\sqrt3$ times the cut discrepancy. Random signs on the columns and a fourth-moment bound give a lower estimate for the expected absolute row sum. Maximize over row signs."
+    },
+    {
+      "entry_id": "PC-IDP-01-364",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-364",
+      "note": "The proposed conclusion is vanishing average absolute discrepancy of giant-membership probabilities from $\\theta$ on each side. Condition an individual vertex to be isolated and restore its incident edges with a bounded change of density. Only typical rows have the necessary estimates."
+    },
+    {
+      "entry_id": "PC-IDP-01-365",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-365",
+      "note": "Cut convergence permits a designated vertex to have limiting giant-membership probability zero in the supercritical regime. Delete its incident weights in the benchmark. This changes ordered cut sums by at most twice its bounded weighted degree and isolates it deterministically."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

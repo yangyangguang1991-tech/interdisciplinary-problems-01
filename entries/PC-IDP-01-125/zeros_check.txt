@@ -1,0 +1,9 @@
+edge addition tests 3840
+first zero bounds 128
+nonnegative discriminants 524288
+reciprocal Jensen bounds 1024
+third derivative tests 1757312
+zero arguments 5310
+All 64 labeled four-site graphs passed at each of two coupling profiles.
+Each present coupling is the natural logarithm of the assigned integer.
+These checks do not address infinite-volume or uniform scaling limits.

@@ -1,0 +1,89 @@
+{
+  "id": "PC-IDP-01-A010",
+  "title": "Symmetric Tsallis information at high noise",
+  "type": "Research manuscript",
+  "subjects": [
+    "Analysis of Boolean functions"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Computer Science"
+  ],
+  "summary": "When does a two-coordinate function overtake a dictator as the entropy order varies? The comparison of two functions can be established locally without a classification of all maximizers.",
+  "sources": [
+    {
+      "name": "Javanmard, Mirrokni and Woodruff",
+      "identifier": "arXiv:2612.11578",
+      "url": "https://arxiv.org/abs/2612.11578"
+    },
+    {
+      "name": "Linh V. H. Le, half-order question",
+      "identifier": "Hexagon 2612.02013v1",
+      "url": "https://hexagonmath.org/2612.02013v1"
+    },
+    {
+      "name": "Linh V. H. Le, further claimed order range",
+      "identifier": "Zenodo 25403177",
+      "url": "https://zenodo.org/records/25403177"
+    },
+    {
+      "name": "Related Shannon case",
+      "identifier": "arXiv:2609.24184",
+      "url": "https://arxiv.org/abs/2609.24184"
+    },
+    {
+      "name": "Independent Shannon study",
+      "identifier": "arXiv:2609.24931",
+      "url": "https://arxiv.org/abs/2609.24931"
+    },
+    {
+      "name": "Le, the arbitrary-mean half-order bound",
+      "url": "https://arxiv.org/abs/2612.19222",
+      "identifier": "arXiv:2612.19222"
+    },
+    {
+      "name": "Ky, asymmetric half-order noise stability",
+      "url": "https://arxiv.org/abs/2612.22557",
+      "identifier": "arXiv:2612.22557"
+    },
+    {
+      "name": "Ky, higher orders at balanced means",
+      "url": "https://arxiv.org/abs/2612.24787",
+      "identifier": "arXiv:2612.24787"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O010"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F010"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-167",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-167",
+      "note": "For the dictator and a two-bit AND up to sign changes, the limiting crossing order is $q_*=2+a_*$ where $(3/2)^{a_*}+(1/2)^{a_*}=4$. The second-order coefficients give a simple root near $5.3581486$. The uniform comparison identifies the competing classes near this transition. At the opposite endpoint the fixed-dimension first crossing above order three changes its competing class at dimension five. The first orbit is unique for fixed dimension at sufficiently small noise. A multiplicatively periodic correction is obtained when the dimension grows in the specified window. An exact optimizer at intermediate noise is not asserted."
+    },
+    {
+      "entry_id": "PC-IDP-01-168",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-168",
+      "note": "For sufficiently small nonzero absolute correlation and $49/100\\le q\\lt Q(|\\rho|)$, only signed dictators maximize $J_q$. In dimensions at least two the two-bit orbit ties them exactly at the crossing and is the only maximizing orbit on a uniform interval just above it. After the local expansion, uniform bounds exclude means close to the endpoints. A first-level comparison leaves only two types of limiting extremizer. Rigidity and a strict estimate against small changes give the dimension-independent statement. The constants are existential."
+    },
+    {
+      "entry_id": "PC-IDP-01-169",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-169",
+      "note": "At zero correlation every function gives zero information. At absolute correlation one, the functional equals $2^{q-1}/q$ times the binary Tsallis entropy of the output, with the Shannon limit in nats at $q=1$. Every balanced function then ties the dictator. These two endpoints must be excluded from a uniqueness assertion. Compare the separate all-noise claims of Le. The small-noise-parameter theorem below requires strictly positive absolute correlation."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

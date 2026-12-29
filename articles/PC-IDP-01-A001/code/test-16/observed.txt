@@ -1,0 +1,1 @@
+cube search; restricted three-coset counts [ 130, 676, 4340, 2417 ] [ [ 3, 0, 0 ], [ 9, 54, 54 ], [ 15, 1440, 900 ], [ 21, 5418, 3906 ] ]

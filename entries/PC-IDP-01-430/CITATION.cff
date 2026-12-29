@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-430 / Strictness at atoms of Bernoulli distance"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "On a finite graph with independent zero-one lengths the tail inequality is strict at $k\\ge1$ exactly when $\\Pr(D=k)\\gt 0$. Replicate a positive-probability length configuration of distance $k$ on every time layer. Neither single extension succeeds but extending both source and target windows succeeds. In the other direction $f(k)=f(k+1)$ together with monotonicity and log-concavity forces equality."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-430"

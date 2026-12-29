@@ -1,0 +1,4 @@
+Simple graphs 64, orientations 729 exchange demands 12248
+Multigraph orientations 128 exchange demands 705
+Gadget networks 5 cut evaluations 106496
+Finite tests only. The proof treats unrestricted finite networks.

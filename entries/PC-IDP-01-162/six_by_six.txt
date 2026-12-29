@@ -1,0 +1,4 @@
+Realizations with equal ternary valuations 2383
+Realizations with unequal ternary valuations 3112
+Total constructed 5495
+The impossibility outside the criterion uses the proof.

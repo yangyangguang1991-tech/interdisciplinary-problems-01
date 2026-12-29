@@ -1,0 +1,5 @@
+Cleared endpoint tests 17 maximum 15/16
+Scalar tangent tests 8184
+Supply and thinning tests 60
+Orientation event comparisons 32768
+Eleven-edge fitted comparisons 240

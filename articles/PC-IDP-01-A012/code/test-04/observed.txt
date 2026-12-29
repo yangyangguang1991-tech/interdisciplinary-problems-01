@@ -1,0 +1,4 @@
+exact cover vertices 18
+polynomials cross-checked 553
+special L [0, -2, -6, -6, -2]
+two-face H [0, -2, -2]

@@ -1,0 +1,8 @@
+group, singleton/pair constraints, nonempty pinned cases [
+  [ '4', 20, 6 ],
+  [ '8', 144, 24 ],
+  [ '4x2', 432, 20 ],
+  [ '6x2', 1404, 0 ],
+  [ '8x2', 3264, 88 ],
+  [ '4x4', 3264, 72 ]
+]

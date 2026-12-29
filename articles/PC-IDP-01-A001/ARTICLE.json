@@ -1,0 +1,203 @@
+{
+  "id": "PC-IDP-01-A001",
+  "title": "Stable integer subset sums",
+  "type": "Research manuscript",
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "disciplines": [
+    "Mathematics"
+  ],
+  "summary": "How does fixing total excess constrain positive integer weights and the number of admissible sets? We distinguish a finite stopping rule from sharper counts and proposed growth exponents.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    },
+    {
+      "name": "Bell, Coons and Rowland, The Rational-Transcendental Dichotomy of Mahler Functions",
+      "identifier": "Journal of Integer Sequences 16, Article 13.2.10",
+      "url": "https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.html"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F001"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-001",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-001",
+      "note": "Fix an integer $h\\ge0$. All sufficiently long sets of positive integer weights with distinct subset sums and total $2^n-1+h$ admit a finite parametrization independent of $n$. The low block is indexed by distinct binary valuations. A run of ordinary powers separates it from a positive tail. Each tail transition is decided by a single membership test in the double sumset of the low block. The construction works in both directions."
+    },
+    {
+      "entry_id": "PC-IDP-01-002",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-002",
+      "note": "The number $F(n,h)$ of unordered sets stabilizes to $C(h)$. For $0\\le h\\le8$ the values are $1,1,3,2,7,5,11,7,21$. Recover the ordered low block and the first positive displacement from a sorted realization. Only the length of the intervening power run depends on dimension. For $h=2$ the final displacement is two, the last two displacements are both one, or the low pair is $\\{2,3\\}$."
+    },
+    {
+      "entry_id": "PC-IDP-01-003",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-003",
+      "note": "If $h\\le2^{i-3}$ then the sorted weight $a_i$ lies between $2^{i-1}$ and $2^{i-1}+h$. If the last weight were too small, packing pairs a distance equal to that weight apart puts it below a third of the span. The first Fourier coefficient then forces more missing positions than allowed. Peeling decreases the remaining excess. The argument builds on Cambie, Gao, Kim and Liu."
+    },
+    {
+      "entry_id": "PC-IDP-01-004",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-004",
+      "note": "The same coordinate estimate holds for positive reals when sums of any two distinct subsets differ by at least one. Thicken each sum by a unit interval. The first Fourier coefficient picks up a sinc factor, strictly larger than the reciprocal of the correction in the cosine bound. Separation is needed for distinct subsets, including pairs differing only in the last weight."
+    },
+    {
+      "entry_id": "PC-IDP-01-005",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-005",
+      "note": "Each low block contributes a product of binary dilations of one translation series to the generating function for $C(h)$. For its infinite subset-sum set $D$ take $A(D)=\\{s\\ge0:s+D\\subseteq D\\}$. If the accumulated tail displacement is $E$, a legal next displacement is $E+s$. The update $E\\mapsto2E+s$ gives the product, with leading zeroes removed."
+    },
+    {
+      "entry_id": "PC-IDP-01-006",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-006",
+      "note": "For $r\\ge2$ the sharp maximum of the stabilization index over $2^{r-1}\\lt h\\le2^r$ is $2r$, attained at $2^r$. The first missing pair sum controls the cost of every later displacement. A modular cosine bound then peels two more weights. At the endpoint, negating the binary weight one quarter of the dyadic bound modulo the bound plus one gives an extra set after appending the stated tail. The smallest dimensions are counted separately."
+    },
+    {
+      "entry_id": "PC-IDP-01-007",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-007",
+      "note": "With natural logarithms, $\\log C(h)\\sim(\\log h)^2/(2\\log2)$. The ordinary word gives the binary partition lower bound. The translation ratios and the coefficient comparison prove the upper bound with a polynomial loss."
+    },
+    {
+      "entry_id": "PC-IDP-01-008",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-008",
+      "note": "The stabilization index of each fixed $h$ can be computed exactly without an oracle for any infinite sequence. Compute the stable value by the finite template formula. Up to the proved stopping bound enumerate increasing integer partitions of the prescribed sum, rejecting a new weight if its translated bit set meets the old bit set. Return one plus the last disagreement, or one if the list is empty."
+    },
+    {
+      "entry_id": "PC-IDP-01-009",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-009",
+      "note": "With $R=\\lceil\\log_2 h\\rceil\\ge6$ and $H=2^R$, the exceptions at $2R-1$ are $H$ and, when $R$ is even, $H-3$. The one-hole classification of Cambie, Gao, Kim and Liu reduces the final case to an orbit of signed powers. The total permits only the orbits of one and three. The latter is a unit orbit exactly for even $R$. The explicit extra lists cannot be obtained from any stable cut."
+    },
+    {
+      "entry_id": "PC-IDP-01-010",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-010",
+      "note": "Conditional on the adjacent-layer classification, the worst threshold has nonendpoint witnesses for every even $R\\ge6$. Take $h=2^R-3$. This belongs strictly to the dyadic interval. Failure of stabilization at $2R-1$ and validity from $2R$ together imply $U(h)=2R$. The argument does not claim uniqueness for any other interval."
+    },
+    {
+      "entry_id": "PC-IDP-01-011",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-011",
+      "note": "For $L=\\log h$ the target expansion is $\\log C(h)=L^2/(2\\log2)-L\\log L/\\log2+O(L)$. The simplex volume and the exponential product at $t=j/h$ bound $b(h)$ within a factor $O(\\sqrt j)$. The polynomial comparison with $C(h)$ changes its logarithm by only $O(L)$."
+    },
+    {
+      "entry_id": "PC-IDP-01-012",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-012",
+      "note": "For the core contribution divided by the binary partition count, the proposed convergence criterion is $A(D)=D$. Its predicted limit in that case is the product of the inverse odd parts. A local coefficient estimate gives the full range of limiting phases. Constancy forces rationality of a first-order Mahler function. Reciprocal symmetry and the gap count then give the converse. All words here are fixed."
+    },
+    {
+      "entry_id": "PC-IDP-01-013",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-013",
+      "note": "The upper logarithmic exponent of $C(h)/b(h)$ is at most $4/5+\\log_2(28/25)\\lt 0.964$. The translation ratio uses simultaneous membership of two shifts. The weighted maximum recursion saves $1/200$ uniformly up to the summable and vanishing errors specified in the proof. Removing column zero gives a pointwise coefficient bound."
+    },
+    {
+      "entry_id": "PC-IDP-01-014",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-014",
+      "note": "For the integral $J$ in this study let $J(\\gamma_+)=1$. Then the lower logarithmic exponent of $C(h)/b(h)$ is at least $\\gamma_+\\gt 1/2$. The branch chooses legal translation parts at every valuation. Stopping at bounded cost and applying the simplex estimate to the remaining budget gives the asserted exponent."
+    },
+    {
+      "entry_id": "PC-IDP-01-015",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-015",
+      "note": "Additive cores contribute $O(\\sqrt h\\, b(h))$ and a vanishing proportion of $C(h)$. Complement symmetry compares each core with two adjacent binary partition counts. Multiplicity summation and the strict lower exponent gap then give the conclusion."
+    },
+    {
+      "entry_id": "PC-IDP-01-016",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-016",
+      "note": "For $R\\ge6$ and $H=2^R$, the exceptional fraction in $H/2\\lt h\\le H$ at dimension $2R-2$ is $1/2+4/H$. The inclusive interval contributes $H/4+1$ exceptions. The isolated value $3H/4-3$ gives one more. The proof of the pointwise rule includes both the strict lower construction and the converse."
+    },
+    {
+      "entry_id": "PC-IDP-01-017",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-017",
+      "note": "For $R\\ge6$ and $H=2^R$ the strict inequality $F(2R-2,h)\\gt C(h)$ on $H/2\\lt h\\le H$ holds exactly at $3H/4-3$ and throughout $[3H/4,H]$. The boundary injection handles one oversized odd weight. Two missing collision targets allow an arbitrary binary string of tail increments. Peeling leaves one-hole orbits at two possible cuts. The orbit of three produces the isolated excess."
+    },
+    {
+      "entry_id": "PC-IDP-01-018",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-018",
+      "note": "For additive cores the proposed form is $C_{\\rm add}(h)=b(h)h^{\\lambda+o(1)}$, with comparison roots approximately $0.43226$ and $0.47733$. Writing a core as $2D'\\cup(w+2D')$ shows it is additive exactly when $D'$ is additive and $w\\in D'$. The odd plus odd case forces this extra membership. The two decimal values are bounds from integral comparisons, not measurements of $\\lambda$ itself."
+    },
+    {
+      "entry_id": "PC-IDP-01-019",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-019",
+      "note": "The problem is to decide whether the normalized contributions of two fixed cores have a limiting ratio. The ratio has a limit exactly when the quotient of the gap polynomials is a rational multiplicative coboundary with regular nonzero endpoint values. The degree bound and the coefficient equations give a terminating decision procedure."
+    },
+    {
+      "entry_id": "PC-IDP-01-020",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-020",
+      "note": "For $h\\ge33$ put $R=\\lceil\\log_2 h\\rceil$ and $H=2^R$. The first stable dimension is $2R$ at $H$ and also at $H-3$ when $R$ is even. Among the remaining values it is $2R-1$ at $3H/4-3$ and on $[3H/4,H]$, and $2R-2$ elsewhere. The two shorter injections, the variable family of witnesses and the one-hole classification identify the last disagreement. The dimension-ten comparison gives the small table. The formula is presented as a proof proposal."
+    },
+    {
+      "entry_id": "PC-IDP-01-021",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-021",
+      "note": "The proposed contribution with exactly $k(h)=o(\\log h)$ failures is $b(h)h^{\\lambda+o(1)}$, with the same exponent as the additive layer. Read odd parts in reverse. An insertion fails when the new odd value is absent from the full previous sumset. Cutting at failures and encoding all segment lengths together costs $\\log\\binom{O(\\log h)+k}{k}=o(\\log h)$. Encoding each cut separately need not have that property."
+    },
+    {
+      "entry_id": "PC-IDP-01-022",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-022",
+      "note": "The proposed exceptional fraction is $O(h^{-0.0007})$ for the simultaneous lower bounds $10^{-5}\\log h$ descents and $0.15\\log h$ record highs. The decreasing-letter event is controlled by blocks starting at records. Summing the legal upper weights over all block lengths gives a uniform bound. Tilting the number of blocks or the number containing a descent proves the exceptional-fraction estimate. A descent implies failure, while the converse need not hold."
+    },
+    {
+      "entry_id": "PC-IDP-01-023",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-023",
+      "note": "A proposed branch with about $0.07356\\log h$ genuine failures has growth exponent at least $\\gamma_++G_4$ with $G_4\\gt 1/20000$. The full previous sumset determines each failure. The branch uses a saving on a three-step event. A recursion for the moments of a random subset representative gives the limiting density to a certified interval. The proof chooses an integer count in a shrinking relative window."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

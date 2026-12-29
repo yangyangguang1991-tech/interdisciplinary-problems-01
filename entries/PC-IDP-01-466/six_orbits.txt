@@ -1,0 +1,2 @@
+Threshold two {'bottlenecks': 16, 'cores': 20, 'corners': 3535, 'groups': 39, 'labelled': 7785062, 'orbits': 16143}
+Threshold three, ordered tests and positive right side (769129, 454510)

@@ -1,0 +1,2 @@
+Triangle coefficient comparisons 27648
+Formal obstruction, mixed coefficient of the bracket -1/8

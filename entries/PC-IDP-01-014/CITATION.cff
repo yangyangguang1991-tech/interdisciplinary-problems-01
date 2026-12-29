@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-014 / A branching lower bound beyond the square root"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the integral $J$ in this study let $J(\\gamma_+)=1$. Then the lower logarithmic exponent of $C(h)/b(h)$ is at least $\\gamma_+\\gt 1/2$. The branch chooses legal translation parts at every valuation. Stopping at bounded cost and applying the simplex estimate to the remaining budget gives the asserted exponent."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-014"

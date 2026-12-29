@@ -1,0 +1,61 @@
+{
+  "id": "PC-IDP-01-002",
+  "title": "Eventual constancy of the unordered count",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "subjects": [
+    "Additive combinatorics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "The number $F(n,h)$ of unordered sets stabilizes to $C(h)$. For $0\\le h\\le8$ the values are $1,1,3,2,7,5,11,7,21$. Recover the ordered low block and the first positive displacement from a sorted realization. Only the length of the intervening power run depends on dimension. For $h=2$ the final displacement is two, the last two displacements are both one, or the low pair is $\\{2,3\\}$.",
+  "sources": [
+    {
+      "name": "Cambie, Gao, Kim and Liu",
+      "identifier": "arXiv:2308.03748",
+      "url": "https://arxiv.org/pdf/2308.03748"
+    },
+    {
+      "name": "Marzuola and Miller",
+      "identifier": "arXiv:0805.3493",
+      "url": "https://arxiv.org/abs/0805.3493"
+    },
+    {
+      "name": "Bessenrodt, Olsson and Sellers, unique path partitions",
+      "identifier": "Author manuscript",
+      "url": "https://www.iazd.uni-hannover.de/fileadmin/iazd/Bessenrodt/Publikationen/BeOlSe.pdf#page=1"
+    },
+    {
+      "name": "OEIS, strict knapsack partitions",
+      "identifier": "A275972",
+      "url": "https://oeis.org/A275972"
+    },
+    {
+      "name": "Sloane and Sellers, non-squashing partitions",
+      "identifier": "arXiv:math/0312418",
+      "url": "https://arxiv.org/abs/math/0312418"
+    },
+    {
+      "name": "Chen, Kaplan, Lawson, O'Neill and Singhal",
+      "identifier": "arXiv:2211.17090",
+      "url": "https://arxiv.org/abs/2211.17090"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O001"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F001"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

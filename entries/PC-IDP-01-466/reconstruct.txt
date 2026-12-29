@@ -1,0 +1,3 @@
+(2, 2, 2, 2, 1, 1, 1, 1) term classes 3277 758 61 equal 4100625 negative 16
+(3, 1, 2, 2, 1, 1, 1, 1) term classes 3377 675 44 equal 3290625 negative 4
+(3, 1, 3, 1, 1, 1, 1, 1) term classes 3473 591 32 equal 2640625 negative 5

@@ -1,0 +1,5 @@
+True -1 {'choices': 4096, 'residues': 24}
+True 1 {'choices': 4096, 'residues': 6, 'viable': 6, 'rank2': 6, 'tested': 6}
+False -1 {'choices': 4096, 'residues': 48, 'viable': 48, 'rank3': 6, 'tested': 435, 'rank2': 36, 'rank1': 6}
+False 1 {'choices': 4096, 'residues': 18, 'viable': 18, 'rank2': 18, 'tested': 34}
+PASS: 72 cases, 475 rational specializations, no compatible matching.

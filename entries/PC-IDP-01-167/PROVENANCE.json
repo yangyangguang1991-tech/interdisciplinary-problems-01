@@ -1,0 +1,50 @@
+{
+  "record": "PC-IDP-01-167 / A high-noise crossing for symmetric Tsallis information",
+  "edition": "1.0.0",
+  "author": "Yang-Guang Yang",
+  "orcid": "https://orcid.org/0000-0001-9236-7544",
+  "location": "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-167",
+  "preparation": "English research edition prepared with AI assistance for synthesis, mathematical analysis, code and verification. No peer review or certification of priority is asserted.",
+  "sources": [
+    {
+      "name": "Javanmard, Mirrokni and Woodruff",
+      "identifier": "arXiv:2612.11578",
+      "url": "https://arxiv.org/abs/2612.11578"
+    },
+    {
+      "name": "Linh V. H. Le, half-order question",
+      "identifier": "Hexagon 2612.02013v1",
+      "url": "https://hexagonmath.org/2612.02013v1"
+    },
+    {
+      "name": "Linh V. H. Le, further claimed order range",
+      "identifier": "Zenodo 25403177",
+      "url": "https://zenodo.org/records/25403177"
+    },
+    {
+      "name": "Related Shannon case",
+      "identifier": "arXiv:2609.24184",
+      "url": "https://arxiv.org/abs/2609.24184"
+    },
+    {
+      "name": "Independent Shannon study",
+      "identifier": "arXiv:2609.24931",
+      "url": "https://arxiv.org/abs/2609.24931"
+    },
+    {
+      "name": "Le, the arbitrary-mean half-order bound",
+      "url": "https://arxiv.org/abs/2612.19222",
+      "identifier": "arXiv:2612.19222"
+    },
+    {
+      "name": "Ky, asymmetric half-order noise stability",
+      "url": "https://arxiv.org/abs/2612.22557",
+      "identifier": "arXiv:2612.22557"
+    },
+    {
+      "name": "Ky, higher orders at balanced means",
+      "url": "https://arxiv.org/abs/2612.24787",
+      "identifier": "arXiv:2612.24787"
+    }
+  ]
+}

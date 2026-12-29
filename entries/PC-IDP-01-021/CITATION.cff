@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-021 / A sublogarithmic number of failed insertions"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The proposed contribution with exactly $k(h)=o(\\log h)$ failures is $b(h)h^{\\lambda+o(1)}$, with the same exponent as the additive layer. Read odd parts in reverse. An insertion fails when the new odd value is absent from the full previous sumset. Cutting at failures and encoding all segment lengths together costs $\\log\\binom{O(\\log h)+k}{k}=o(\\log h)$. Encoding each cut separately need not have that property."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-021"

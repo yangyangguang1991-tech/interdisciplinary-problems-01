@@ -1,0 +1,63 @@
+{
+  "id": "PC-IDP-01-299",
+  "title": "A threshold at fixed activities",
+  "type": "Computational study",
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "On the specified eight-vertex graph the two probes are proposed to have positive covariance below $q_0$, with $11207554721195722\\lt 10^{21}q_0\\lt 11207554721195723$. The sign is independent of the two positive probe activities. The isolating interval requires exact evaluation and uniqueness of the crossing.",
+  "sources": [
+    {
+      "name": "Heng Guo, graph and original counterexample",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Public project discussion",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Tang and Zhang",
+      "identifier": "arXiv:2609.11578v2",
+      "url": "https://arxiv.org/html/2609.11578v2"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O013"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F013"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

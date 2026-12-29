@@ -1,0 +1,6 @@
+7 scaled bounds in millionths -8115 -8114
+11 scaled bounds in millionths -310523 -310522
+13 scaled bounds in millionths -477798 -477797
+17 scaled bounds in millionths -821885 -821884
+19 scaled bounds in millionths -995973 -995972
+Harmonic and log inequalities for primes >=23 passed

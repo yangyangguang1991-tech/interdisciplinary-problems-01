@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-136 / Cartesian products of exponent sets"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the rectangular coefficient list specified here and any fixed number of progressions, the approximation error is bounded below by a positive constant times $n^h$ for large $n$. Compression forces a step density. A common factor of the transforms gives a nonnegative valuation window. Positive kernels followed by two finite convolutions force too little mass near the first step of the density."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-136"

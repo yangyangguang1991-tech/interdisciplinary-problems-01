@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-165 / A combinatorial majorant for a positive integral"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The graph-rank recursion gives the bound $7979151437161191787500\\lt 2^{73}$ for the auxiliary majorant. The recurrence groups ordered sectors by initial edge set. Each denominator is obtained from the rank of that set. The calculation in the period appendix repeats the integer and rational checks."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-165"

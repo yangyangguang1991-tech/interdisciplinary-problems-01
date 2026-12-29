@@ -1,0 +1,10 @@
+h 1 cores 12 extended 12
+h 2 cores 22 extended 46
+h 3 cores 20 extended 100
+h 4 cores 9 extended 163
+h 5 cores 4 extended 230
+h 6 cores 4 extended 301
+h 7 cores 4 extended 376
+h 8 cores 4 extended 455
+h 9 cores 4 extended 538
+PASS

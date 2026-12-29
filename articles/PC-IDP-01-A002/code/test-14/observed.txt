@@ -1,0 +1,253 @@
+profiles 3 1 largest length 0
+profiles 5 3 largest length 2
+profiles 7 7 largest length 3
+profiles 11 25 largest length 4
+p=11 words [[],[1,1,3],[1,3],[1,5],[1,5,3],[3],[3,1,3],[3,3],[3,3,3],[3,3,5],[3,5],[3,7],[3,7,3],[3,7,5],[3,7,7],[5],[5,3],[5,3,3],[5,3,3,3],[7],[7,3],[7,5],[7,7],[7,9],[9]]
+profiles 13 43 largest length 4
+profiles 17 104 largest length 5
+profiles 19 154 largest length 5
+profiles 23 314 largest length 6
+profiles 29 764 largest length 6
+profiles 31 994 largest length 7
+direct residue enumeration [ 3, 1, 1 ]
+direct residue enumeration [ 5, 4, 3 ]
+direct residue enumeration [ 7, 81, 7 ]
+direct residue enumeration [ 11, 17065, 25 ]
+direct residue enumeration [ 13, 69630, 43 ]
+direct residue enumeration [ 17, 2722816, 104 ]
+finite weights {
+  p: 11,
+  n: 3,
+  N: 19,
+  nodes: 99,
+  classes: 7,
+  fromWords: 7,
+  other: 0,
+  first: null,
+  sets: 504
+}
+finite weights {
+  p: 11,
+  n: 4,
+  N: 27,
+  nodes: 417,
+  classes: 20,
+  fromWords: 18,
+  other: 2,
+  first: '1,4,7,9',
+  sets: 2688
+}
+finite weights {
+  p: 11,
+  n: 5,
+  N: 43,
+  nodes: 3864,
+  classes: 21,
+  fromWords: 21,
+  other: 0,
+  first: null,
+  sets: 14112
+}
+finite weights {
+  p: 11,
+  n: 6,
+  N: 75,
+  nodes: 112719,
+  classes: 30,
+  fromWords: 25,
+  other: 5,
+  first: '1,2,8,17,29,33',
+  sets: 38400
+}
+finite weights {
+  p: 11,
+  n: 7,
+  N: 139,
+  nodes: 9810825,
+  classes: 25,
+  fromWords: 25,
+  other: 0,
+  first: null,
+  sets: 220800
+}
+finite weights {
+  p: 13,
+  n: 3,
+  N: 21,
+  nodes: 138,
+  classes: 17,
+  fromWords: 17,
+  other: 0,
+  first: null,
+  sets: 744
+}
+finite weights {
+  p: 13,
+  n: 4,
+  N: 29,
+  nodes: 614,
+  classes: 22,
+  fromWords: 22,
+  other: 0,
+  first: null,
+  sets: 4704
+}
+finite weights {
+  p: 13,
+  n: 5,
+  N: 45,
+  nodes: 4978,
+  classes: 65,
+  fromWords: 42,
+  other: 23,
+  first: '1,2,8,13,17',
+  sets: 23072
+}
+finite weights {
+  p: 13,
+  n: 6,
+  N: 77,
+  nodes: 135699,
+  classes: 44,
+  fromWords: 41,
+  other: 3,
+  first: '1,2,12,20,24,28',
+  sets: 82944
+}
+finite weights {
+  p: 13,
+  n: 7,
+  N: 141,
+  nodes: 10833873,
+  classes: 45,
+  fromWords: 43,
+  other: 2,
+  first: '1,2,4,24,42,50,58',
+  sets: 264960
+}
+finite weights {
+  p: 17,
+  n: 3,
+  N: 25,
+  nodes: 246,
+  classes: 18,
+  fromWords: 18,
+  other: 0,
+  first: null,
+  sets: 1440
+}
+finite weights {
+  p: 17,
+  n: 4,
+  N: 33,
+  nodes: 1139,
+  classes: 66,
+  fromWords: 61,
+  other: 5,
+  first: '1,4,9,11',
+  sets: 10240
+}
+finite weights {
+  p: 17,
+  n: 5,
+  N: 49,
+  nodes: 8312,
+  classes: 87,
+  fromWords: 78,
+  other: 9,
+  first: '1,2,8,14,18',
+  sets: 58464
+}
+finite weights {
+  p: 17,
+  n: 6,
+  N: 81,
+  nodes: 188769,
+  classes: 163,
+  fromWords: 101,
+  other: 62,
+  first: '1,2,8,14,18,36',
+  sets: 272448
+}
+finite weights {
+  p: 17,
+  n: 7,
+  N: 145,
+  nodes: 13972099,
+  classes: 111,
+  fromWords: 103,
+  other: 8,
+  first: '1,2,4,24,44,52,60',
+  sets: 795648
+}
+seven-hole census {
+  n: 6,
+  N: 71,
+  orbits: 187,
+  survivors: 9,
+  extras: [ '1,8,29', '1,11,23' ],
+  min: 35,
+  sets: 15680,
+  primes: [ 569, 853, 1279 ]
+}
+seven-hole census {
+  n: 7,
+  N: 135,
+  orbits: 1295,
+  survivors: 7,
+  extras: [],
+  min: 9,
+  sets: 32256,
+  primes: [ 271, 541, 811 ]
+}
+seven-hole census {
+  n: 8,
+  N: 263,
+  orbits: 2795,
+  survivors: 9,
+  extras: [ '1,43,87', '1,52,78' ],
+  min: 131,
+  sets: 234752,
+  primes: [ 1579, 5261, 11047 ]
+}
+seven-hole census {
+  n: 9,
+  N: 519,
+  orbits: 16111,
+  survivors: 9,
+  extras: [ '1,51,207', '1,103,105' ],
+  min: 86,
+  sets: 616448,
+  primes: [ 1039, 4153, 6229 ]
+}
+seven-hole census {
+  n: 10,
+  N: 1031,
+  orbits: 43947,
+  survivors: 9,
+  extras: [ '1,104,413', '1,171,343' ],
+  min: 515,
+  sets: 3691520,
+  primes: [ 2063, 12373, 30931 ]
+}
+seven-hole census {
+  n: 11,
+  N: 2055,
+  orbits: 316817,
+  survivors: 8,
+  extras: [ '1,515,1026' ],
+  min: 34,
+  sets: 7798784,
+  primes: [ 4111, 8221, 20551 ]
+}
+seven-hole census {
+  n: 12,
+  N: 4103,
+  orbits: 771541,
+  survivors: 9,
+  extras: [ '1,457,1367', '1,683,1367' ],
+  min: 1860,
+  sets: 53329920,
+  primes: [ 98473, 123091, 131297 ]
+}
+All  integer checks passed.

@@ -1,0 +1,19 @@
+Moment bounds verified for dimensions at least 3290.
+Four holes, orbit length 5 starting points 10
+Four holes, orbit length 6 starting points 24
+Four holes, orbit length 7 starting points 42
+Four holes, dimension 3 violations 0
+Four holes, dimension 4 violations 0
+Four holes, dimension 5 violations 0
+Four holes, dimension 6 violations 0
+Unequal and equal block cases including unit dilations 72282
+Coverage 16 3 12 -9 12533005
+Coverage 16 3 12 0 12533134
+Coverage 16 3 12 7 12533638
+Coverage 32 3 12 -9 100036130
+Coverage 32 3 12 0 100034467
+Coverage 32 3 12 7 100036371
+Coverage 64 3 12 -9 801937222
+Coverage 64 3 12 0 801946726
+Coverage 64 3 12 7 801954118
+Integral cyclic systems 15

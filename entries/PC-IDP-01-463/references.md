@@ -1,0 +1,38 @@
+# Sources and related work
+
+1. [Nikita Gladkov, Conjecture 10.2](https://arxiv.org/pdf/2408.08457v2#page=19)
+2. [Gladkov, event definitions](https://arxiv.org/pdf/2408.08457v2#page=17)
+3. [Gladkov, manuscript](https://arxiv.org/abs/2408.08457)
+4. [Gladkov, Conjecture 1.4](https://arxiv.org/pdf/2408.08457v2#page=2)
+5. [Integer flows and capacities](https://arxiv.org/abs/2406.07838)
+6. [van den Berg and Kesten, Inequalities with applications to percolation and reliability](https://doi.org/10.2307/3213860)
+7. [Barlow, Marshall and Proschan, monotone hazard rates](https://kylewoodward.com/blog-data/pdfs/references/barlow%2Bmarshall%2Bproschan-the-annals-of-mathematical-statistics-1963A.pdf#page=1)
+8. [Saumard and Wellner, review of log-concavity](https://arxiv.org/abs/1404.5886)
+
+## Related study
+
+Yang-Guang Yang, [Edge-disjoint paths and binomial comparison](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018), PC-IDP-01-A018, v1.0.0. Source and priority comparisons concern the identified versions.
+
+## Further background for the threshold and convolution arguments
+
+- A. Dukhovny and J.-L. Marichal, [Reliability analysis of semicoherent systems through their lattice polynomial descriptions, Theorem 2](https://arxiv.org/pdf/0809.1332#page=5). This is the structure-function description of a system.
+- T. M. Liggett, [Ultra Logconcave Sequences and Negative Dependence](https://doi.org/10.1006/jcta.1997.2790), also stated in Y. Yu, [Relative log-concavity and a pair of triangle inequalities, Theorem 2](https://arxiv.org/pdf/1010.2043#page=4). That theorem concerns ultra-log-concave input and output mass functions.
+- Yang-Guang Yang, [Tail comparisons for sums and monotone systems](https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A018/code/trial-closure). This internal reference documents the argument and does not constitute independent verification.
+
+## Sources for the stated bounds
+
+* [Gladkov](https://arxiv.org/pdf/2408.08457v2). The conjecture on inferred Poisson means concerns all networks. A terminal-cut rank argument covers a restricted family.
+
+## Statements in the cited versions
+
+- **Conjecture 1.4**. Percolation Inequalities and Decision Trees. PDF [p. 2](https://arxiv.org/pdf/2408.08457v2#page=2). Gladkov asks for log-concavity of the probabilities of repeated disjoint occurrence. The paper distinguishes this assertion from the known submultiplicativity bound.
+
+- **Theorems 1.1 and 3.2**. Capacity bounds on integral flows and the Kostant partition function. PDF [p. 2](https://arxiv.org/pdf/2406.07838v3#page=2), [p. 12](https://arxiv.org/pdf/2406.07838v3#page=12). Leake and Morales study counts of integral flows using capacities of generating functions. The capacity in these bounds differs from the per-edge limit in a random maximum-flow model.
+
+- **Conjecture 10.2**. Percolation Inequalities and Decision Trees. PDF [p. 19](https://arxiv.org/pdf/2408.08457v2#page=19). Gladkov conjectures monotonicity of the parameters obtained by matching individual disjoint-path probabilities to successive Poisson tails. Degenerate probabilities require endpoint conventions.
+
+- **Witness definition and Section 9.1**. Percolation Inequalities and Decision Trees. PDF [p. 5](https://arxiv.org/pdf/2408.08457v2#page=5), [p. 17](https://arxiv.org/pdf/2408.08457v2#page=17). Gladkov defines disjoint occurrence by disjoint coordinate witnesses and applies it to connections. For bond variables the witnesses yield edge-disjoint paths. Shared vertices are allowed.
+
+- **Comparison of the two conjectures and the planar theorem**. Percolation Inequalities and Decision Trees. PDF [p. 2](https://arxiv.org/pdf/2408.08457v2#page=2), [p. 18](https://arxiv.org/pdf/2408.08457v2#page=18), [p. 19](https://arxiv.org/pdf/2408.08457v2#page=19). These statements belong to the same paper as the other Gladkov citations. The planar comparison gives a restricted result, while the two general tail assertions are conjectures there.
+
+- **Theorem 4.1**. Log-concavity and strong log-concavity: a review. PDF [p. 21](https://arxiv.org/pdf/1404.5886v1#page=21). Saumard and Wellner credit Keilson and Gerber for convolution closure of log-concave laws on the integers. The survey separately attributes the ultra-log-concavity result to Walkup and Liggett.

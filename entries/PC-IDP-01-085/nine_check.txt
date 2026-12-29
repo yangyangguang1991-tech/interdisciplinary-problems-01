@@ -1,0 +1,3 @@
+Phase assignments 163296
+Support classes 18
+Projective equality states 486

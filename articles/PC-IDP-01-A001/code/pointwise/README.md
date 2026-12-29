@@ -1,0 +1,9 @@
+# Pointwise stabilization
+
+Run `python -B pointwise.py` with Python 3.11 or newer and assertions enabled. Compare the result with [pointwise.txt](pointwise.txt). The [program](pointwise.py) counts every excess from zero through 32 in dimensions one through ten, lists the two absolute unit orbits modulo 33, and checks 98 witnesses by a subset-sum mask in the first two larger dyadic blocks. Its test of each witness rejects every cut using necessary valuation and displacement conditions.
+
+The enumeration uses the coordinate bound at dimensions eight and above. The passage from dimension ten to the eventual count uses the maximum theorem. The argument for arbitrary larger excesses is given separately in the manuscript.
+
+Run `python -B injection.py` in the same directory and compare with [injection.txt](injection.txt). The [second program](injection.py) generates all cores and admissible tails through excess 128. It uses the double subset-sum mask for the core and tests both shortened realizations in the ranges claimed for the blocks ending at 64 and 128. A second mask checks subset sums of each realization. A set of fixed-width encodings detects identical lists, including lists produced by different cuts. The program checks that each block has exactly one oversized realization. The only input from the first program is its dimension-ten row, used at the end to compare 33 low coefficients. These computations test the injection and the example counts. The proof of surjectivity in the specified ranges uses the coverage and one-hole arguments.
+
+For a separate calculation run `python -B coefficients.py` and compare with [coefficients.txt](coefficients.txt). This [program](coefficients.py) constructs the low subset sums with sets, tests the translation definition directly and multiplies truncated series. It compares all 129 coefficients with the results in `pointwise.txt` and `injection.txt` only after completing the calculation.

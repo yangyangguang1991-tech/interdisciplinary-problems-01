@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-166 / A strip bound for the period difference"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For the stated pair in the specified normalization, $P_+-P_-\\gt 2^{-295}$. The strip from $-26$ to $65/32$ gives weights $161/897$ and $736/897$ at $-3$. Raising to the power 897 and using the strict lower bound at this point yields the exponent 295. The rational computations check the finite steps of the argument."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-166"

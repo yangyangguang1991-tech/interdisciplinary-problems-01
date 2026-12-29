@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-427 / One undirected length and two directed copies"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Replacing an undirected edge by independent directed copies preserves the simultaneous earliest arrivals for a fixed release vector. The set of useful trials on an edge runs in one direction only. That direction is determined before the edge value is read. Once both ends have been reached neither direction can improve an arrival. This argument does not identify a joint matrix of separately sampled source distances."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-427"

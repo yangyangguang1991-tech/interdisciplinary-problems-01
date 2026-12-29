@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-428 / Zero probabilities in a lattice argument"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "The lattice comparison extends to overlapping lists and deterministic arcs without taking a logarithm of zero. Give each candidate source and target a private leaf with an auxiliary arc of probability strictly below one. The event that all auxiliary arcs are closed makes every avoidance probability positive. Sum mixed log differences on the finite box and then send the auxiliary probabilities to one."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-428"

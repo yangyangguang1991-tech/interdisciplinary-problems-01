@@ -1,0 +1,22 @@
+torsion points 20 slopes [[1,2],[1,3],[3,4]]
+box character checks 19032
+weight classes 1 7 1
+weight classes 2 9 2
+weight classes 3 13 2
+weight classes 4 21 3
+weight classes 5 37 3
+weight classes 6 69 3
+weight classes 7 133 3
+norm sieve 4 21 8 1,2 | 1,3 | 1,6 | 1,8
+norm sieve 5 37 9 1,2 | 1,3 | 1,10
+norm sieve 6 69 24 1,2 | 1,3 | 1,18
+norm sieve 7 133 40 1,2 | 1,3 | 1,34
+norm sieve 8 261 90 1,2 | 1,3 | 1,66
+norm sieve 9 517 144 1,2 | 1,3 | 1,130
+norm sieve 10 1029 392 1,2 | 1,3 | 1,258
+norm sieve 11 2053 513 1,2 | 1,3 | 1,514
+norm sieve 12 4101 1368 1,2 | 1,3 | 1,1026
+norm sieve 13 8197 2344 1,2 | 1,3 | 1,2050
+norm sieve 14 16389 5472 1,2 | 1,3 | 1,4098
+norm sieve 15 32773 8828 1,2 | 1,3 | 1,8194
+All  integer checks passed.

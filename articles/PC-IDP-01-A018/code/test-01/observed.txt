@@ -1,0 +1,3 @@
+4 True [('assignments', 531441), ('binomial', 1152), ('graphs', 4096), ('leaves', 4377), ('nodes', 3666), ('reachable', 3072), ('trees', 711)]
+5 False [('assignments', 59049), ('binomial', 434), ('graphs', 1024), ('leaves', 4292), ('nodes', 4024), ('reachable', 874), ('trees', 268)]
+paths plus arcs [('assignments', 40928), ('binomial', 311), ('graphs', 108), ('leaves', 13535), ('nodes', 12941), ('reachable', 108), ('trees', 594)]

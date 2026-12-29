@@ -1,0 +1,1010 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,geometry,xcolor,fancyhdr,needspace}
+\geometry{top=23mm,bottom=22mm,left=23mm,right=23mm,headheight=14pt}
+\definecolor{ink}{HTML}{142C46}
+\definecolor{sea}{HTML}{086B6B}
+\definecolor{muted}{HTML}{445970}
+\usepackage[colorlinks=true,linkcolor=sea,urlcolor=sea,bookmarks=false,hypertexnames=false]{hyperref}
+\hypersetup{pdfauthor={Yang-Guang Yang},pdftitle={Closure and inclusion in weighted matroids}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}INTERDISCIPLINARY PROBLEMS}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}IDP-01}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Yang-Guang Yang \quad / \quad Research manuscripts \quad / \quad First edition}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\allowdisplaybreaks\emergencystretch=3em
+\clubpenalty=9000\widowpenalty=9000\raggedbottom
+\newcommand{\ID}[1]{{\sffamily\bfseries\small\color{sea}#1}}
+\newcommand{\Banner}[2]{\ID{#1}\par\vspace{4pt}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\medskip}
+\newcommand{\Case}[3]{\Needspace{8\baselineskip}\par\bigskip\ID{#1}\quad{\small\sffamily\color{muted}#2}\par{\raggedright\large\sffamily\bfseries\color{ink}#3\par}}
+\begin{document}
+\color{ink}
+\Banner{PC-IDP-01-A016 / Matroid theory}{Closure and inclusion in weighted matroids}
+
+\textbf{Yang-Guang Yang} \quad \href{https://orcid.org/0000-0001-9236-7544}{ORCID} \quad / \quad \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01}{Volume I}
+
+\textbf{Scope.} How do rank, dual rank and extreme activities control closure and inclusion covariance? We give a direct determinant expansion and examine the hypotheses of rank-dependent estimates.
+
+\textit{This manuscript distinguishes direct derivations from proposed extensions. An estimate described as proposed or reported requires the additional inputs indicated in its record.}
+
+\section{An exact determinant}
+Take a finite matroid with ordinary set $E$ of size $m$ and two probes $e,f$. Give $A\subseteq E$ weight $z(A)=q^{\#A-r(A)}\prod_{i\in A}w_i$ with $0<q<1$ and $w_i>0$. Let $Z$ be its total mass, $h=1-q$, $X,Y$ the indicators of spanning $e,f$ and $I$ the indicator of a parallel nonloop pair in the contraction by $A$. Put $P=Z^2\mathbb E I$, $N=Z^2\operatorname{Cov}(X,Y)$ and $D=P-hN$. On inserting the probes, apart from their own weights, the four factors for neither, first, second and both are
+\[
+ 1,\quad 1-hX,\quad 1-hY,\quad (1-hX)(1-hY)-hI .
+\]
+Indeed the only extra nullity beyond the individual increments comes from a parallel nonloop pair. Taking the two-by-two determinant yields inclusion covariance $-hw_e w_fD/Z_+^2$ for the new normalizer $Z_+$. If the probes lie in different direct components the determinant vanishes by independence.
+
+For a monomial in a two-sample numerator, delete absent coordinates and contract doubled coordinates. The latter operation factors out a common positive weight because both samples contain those elements. In the remaining ground set the samples are complementary. The coefficient of $N$ is
+\[
+ \sum_{A\subseteq E} q^{m-r(A)-r(E\setminus A)}
+ X(A)\bigl(Y(A)-Y(E\setminus A)\bigr).
+\]
+Replace the indicator product by $I(A)$ for $P$. For a red-blue partition, repeated intersection of the ordinary closures of red and blue elements within the current flat gives a descending chain of flats. Every flat internally spanned in both colors survives by monotonicity. The terminal fixed point is itself internally spanned, proving uniqueness of the maximal such flat.
+
+\section{The rank estimate by counting complementary samples}
+Use $R$ for the rank of the minor including its probes. Write $\bar A=E\setminus A$, $J=\sum_A I(A)$, $g(A)=X(A)(Y(A)-Y(\bar A))$, $W(A)=q^{m-r(A)-r(\bar A)}$. We prove the estimate for the coefficient with every ordinary exponent one. For a general exponent pattern contract its doubled set $B$ and delete its absent elements. The identity
+\[
+ \nu(B\cup A)=\nu(B)+\nu_{M/B}(A),\qquad \nu(A)=|A|-r(A),
+\]
+shows that both coefficients acquire precisely $q^{2\nu(B)}$. Neither rank nor dual rank increases.
+
+The probes have a common circuit exactly when $J>0$. Remove the probes from such a circuit and contract the remainder to see one direction. For the converse lift the parallel pair from the contraction, using a basis of the contracted set. If $J=0$, the components of the probes differ. Exchanging the two colors on the component of $f$ preserves $W$ and negates $g$, so this coefficient of $N$ vanishes too.
+
+\paragraph{A cancellation preserving the weight.}
+For each red set $A$ take the largest flat $H$ of the ordinary restriction internally spanned by both colors, as constructed above. It includes all ordinary loops. Fix $H$ and its coloring. In $M/H$ the permissible colorings of the remaining ordinary elements are exactly those admitting no nonempty ordinary flat internally spanned by both colors. Indeed such a flat lifts to a larger one, and a larger one descends because each color already spans $H$ internally. For both colors the original rank is $r(H)$ plus the contracted rank, and probe tests can be read in the contraction. If the probes now have no common circuit, the component exchange still works. A doubly spanned nonempty flat would have a doubly spanned nonempty component, and swapping a whole component preserves this criterion. Thus cancellation occurs separately at each value of $r(A)+r(\bar A)$. Call the colorings for which the probes survive in a common circuit retained, and denote their number by $L$.
+
+\paragraph{Blocking classes.}
+In a matroid with a common circuit, a nonloop ordinary element is blocking if contracting it destroys every common circuit. We show that there are at most the rank many parallel classes of such elements. Fix a circuit $W_0\cup\{e,f\}$. A blocking element $x$ lies in no common circuit, since contracting an element of a circuit leaves the remainder a circuit. It is in the closure of the fixed circuit, since otherwise that circuit persists. It is outside $\operatorname{cl}W_0$. Indeed, if inside, replace a member of its fundamental circuit in $W_0$ by $x$. The new set is a basis of the same flat and adjoining $e$ or $f$ separately increases its rank by one. After contracting $x$ and the other members of that basis, $e,f$ are parallel nonloops, a contradiction. Restrict to the fixed circuit and all blockers. Each $W_0+x$ is now a basis.
+
+With respect to the basis $W_0+e$, let the fundamental support of $x$ be $\{e\}\cup U_x$ where the dependent element itself is omitted. After contracting $W_0-i$ for $i\in W_0$, the elements $e,f,i$ are distinct directions in rank two. Here $x$ is not parallel to $i$. It must be parallel to $e$ or $f$, since otherwise the circuit $\{e,f,x\}$ would lift to a common circuit through $x$. The basis exchange test says that it is parallel to $f$ exactly for $i\in U_x$. In the basis $W_0+x$, another blocker $y$ therefore has fundamental support $\{x\}\cup(U_x\triangle U_y)$, by testing replacement at each coordinate. After contraction of $x$ the supports of $e,f$ on $W_0$ are $U_x$ and its complement. If $U_x,U_y$ are incomparable the support of $y$ meets both, putting the probes in the same component, a contradiction. Thus the sets are nested and equal sets correspond exactly to parallel elements. There are at most $|W_0|+1$ classes, including the rank-one case.
+
+\paragraph{Encoding the surviving colorings.}
+Set $k=r(H)$. In the ordinary restriction after contraction the remaining coloring is monochromatic on each difference in a complete flag of flats. To construct such a flag choose a color failing to span the whole nonempty set. Extend its closure to a hyperplane. The complement is monochromatic and within the hyperplane the same prohibition on a doubly spanned flat holds. Repeat, ending at the empty flat since there are no loops. There are at most $R-k$ layers. A representative of each layer recovers it by adjoining that representative to the preceding flat and closing.
+
+Read representatives from the bottom upwards. Start with $S$ empty. If the representative can be contracted in $M/(H\cup S)$ without losing all common circuits, add it to $S$. Otherwise record the index of its blocking parallel class in a fixed order. It is a nonloop since the preceding layers do not span it. There is a hyperplane $T$ of the full matroid containing $H\cup S$ and avoiding both probes. In the final contraction reduce a common circuit to a parallel pair by contracting its ordinary members, extend one probe to a basis and take the closure of the basis with that probe removed. Lift this flat through all contractions.
+
+For fixed $T,H$ and fixed internal colors, set $d=|T\setminus H|$. Record each accepted element by its identity among those $d$ elements, and record one color per layer. During reconstruction the preceding $S$ determines the blocking classes. Any representative of the recorded class gives the same next flat, since the elements are already parallel modulo $H\cup S$ and earlier layers contain $S$. The two kinds of symbols use disjoint alphabets of total size at most $d+R-k$. The flag length is determined by the ordinary rank. Hence there are at most $2^{R-k}(d+R-k)^{R-k}$ records.
+
+For fixed $T,k,d$, at most $\binom{d+k}{k}$ choices of $H$ are possible. Scan $T$ in fixed order, skipping elements already in the closure of the accepted set. Accept a member of $H$ and reject anything else until $k$ acceptances, then pad with rejections to length $d+k$. The accepted basis recovers $H$ by ordinary closure, including when $k=0$. There are at most $2^{|T|-d}$ internal colorings. Dividing the count for this $T$ by $2^{|T|}$ gives the bound
+\[
+ \sum_{k=0}^{R-1}\sum_{d\ge0}2^{-d}\binom{d+k}{k}2^{R-k}(d+R-k)^{R-k}
+ \le12\cdot7^R R! .
+\]
+Indeed for $s=R-k$ use $(d+s)^s\le2^ss!\exp((d+s)/2)$ and sum the negative binomial series. The fixed-$k$ term is at most $(4\sqrt{\mathrm e})^s s!(1-\sqrt{\mathrm e}/2)^{-k-1}\le7^s s!6^{k+1}$. Now $\sum_{s=1}^R s!\le2R!$ by induction. For each $T$ fix a basis. Every red subset of $T$ containing it gives $I=1$, accounting for $2^{|T|-R+1}$ sets disjoint across hyperplanes by closure. Therefore $L\le6\cdot14^R R!J$.
+
+\paragraph{A smaller count for graphic matroids.}
+Contract $H$ and collapse parallel ordinary edges temporarily to single edges. Each such class must be monochromatic, or it would itself be doubly spanned. Consider the connected graph component of the probes on $n\le R+1$ vertices. A common cycle with the probes removed gives two vertex-disjoint paths from the ends of $e$ to the ends of $f$, allowing either pairing and paths of length zero. Choose such a pair minimizing total length with fixed tie breaking. If they occupy $s$ vertices they have $s-2$ edges and are induced in the ordinary graph by minimality. Each external vertex has at most three neighbors on each path, or it supplies a shortcut. Number both paths from zero in the same direction from $e$ to $f$. If cross edges have indices $(i,j),(k,l)$ with $i<k,j>l$, then $k-i+j-l\le2$. Otherwise exchange tails using the two edges, shortening the pair. Thus for each value of the index sum there are at most two cross edges. At most $6(n-s)+(s-2)+2(s-1)\le6R$ ordinary edges touch the paths.
+
+Color the path edges red and all other touching edges blue. The new red set witnesses $I=1$. A nonempty doubly spanned ordinary flat would supply a vertex block of size at least two connected internally in both colors. Red isolates each path from all other vertices, and within each path there are no blue edges. A block missing both paths would already have violated the original prohibition. Thus expanding parallel classes and restoring $H$ leaves the maximal flat unchanged. It can be recovered from the output, so the same pair of paths can be found again. Recording at most $6R$ erased colors suffices and $L\le64^R J$.
+
+\paragraph{The term at independence.}
+At unit weight $0\le\sum_A g(A)$ by Harris's inequality for the increasing events $X,Y$ and the decreasing event $Y(\bar A)$. Write $\mathcal U,\mathcal V$ for the events of failing to span $e,f$ respectively, and $\overline{\mathcal V}=\{A:\bar A\in\mathcal V\}$. Expanding the complements yields
+\[
+ \sum_A g(A)=|\mathcal U\cap\mathcal V|-|\mathcal U\cap\overline{\mathcal V}|
+ \le |\mathcal U\cap\mathcal V|-|\mathcal U\mathbin{\square}\mathcal V|.
+\]
+Here we use Reimer's counting inequality for disjoint occurrence, as stated by van den Berg and Jonasson. If the tests are nonloops in distinct components of $M/A$, the absent ordinary elements in each probe's component provide disjoint witnesses. Indeed restoring all of $A$ and all elements outside that component still fails to span the probe, so every smaller choice works. Thus only sets $A$ contained in some hyperplane avoiding the probes need be counted, by the same circuit reduction as above. Assign each such set to the first eligible hyperplane in a fixed order. Within $2^T$ the assigned class is upward closed. Adjoining a fixed basis of $T$ preserves the assignment and gives $I=1$, with at most $2^{R-1}$ preimages. We have proved $\sum_A g(A)\le2^{R-1}J$.
+
+\paragraph{Perturbing the constant term.}
+Let $w_0=\min_A W(A)$. By subadditivity $r(E)\le r(A)+r(\bar A)\le2r(E)$, so $W(A)/w_0\le q^{-R}$. Separate the constant $w_0$ and use exact cancellation on the remainder before bounding it by $w_0(q^{-R}-1)L$. Since $\sum_A W(A)I(A)\ge w_0J$, this proves the absolute coefficient ratio bound $2^{R-1}+(q^{-R}-1)K$ with $K=6\cdot14^R R!$ or $64^R$ in the graphic case, and simultaneous vanishing when $J=0$.
+
+For $R\ge1$ and $h\le1/(2\sqrt{RK})$, Bernoulli's inequality gives $q^R\ge1-Rh\ge1/2$. Thus $h(q^{-R}-1)K\le2Rh^2K\le1/2$ and $h2^{R-1}\le1/4$ because $K\ge4^R$. This proves $D\ge P/4$ coefficientwise. For the full set $G$ including probes, the dual rank formula yields
+\[
+ Z_{+,M}(w)=q^{-R}\prod_{i\in G}(q w_i)\,
+                  Z_{+,M^*}((qw_i)^{-1}:i\in G).
+\]
+Complementation swaps both rows and columns in the probe determinant and maps ordinary exponents $j$ to $2-j$ up to positive factors. Hence the sign conclusion also follows using the applicable bound for the dual. The graphic count requires that the matroid to which it is applied be graphic.
+
+\section{Two explicit tests}
+For the binary example represent columns by the four low bits of $1,2,4,8,3,5,9,14$, and test the first and last. With $q=t^2$ and all weights $1/t$, a set of size $s$ and rank $r$ contributes $t^{s-2r}$. Sum over all 256 sets by the two probe bits. Multiplying the joint-minus-product determinant by an appropriate power of $t$ gives the sign of
+\[
+ (1-t)(1+t)^2(16-16t-68t^2-48t^3-11t^4-t^5).
+\]
+The last factor has negative derivative on the positive axis, is positive at zero and negative at one. The rational bracket in the result is checked by integer substitution. The ordinary columns include the independent set $2,4,8,3$.
+
+For the graph test use ordinary edges $04,02,56,46,36,14,26,16$ and formal edges $e=05,f=13,i=34$. Write $I_{ab}(A)$ for the parallel nonloop indicator of probes $a,b$ after contracting $A$. For each ordinary subset add $I_{ei}(A)I_{fi}(E\setminus A)$ to the left count and $I_{ef}(A)+I_{ef}(A\cup\{i\})$ to the right. For a graphic matroid this compares the unordered endpoint-component pairs, excluding loops. The totals are 9 and 6. This is a counterexample to that coefficient test only.
+
+\section{Mixed activities and two-separations}
+For $m\ge1$ ordinary elements put
+\[
+ c_0=q^5/4,\quad \lambda=\frac{c_0^{m+1}q^{4m}}{6\cdot8^m},\quad
+ \delta_0=1,\quad \delta_{j+1}=\lambda\delta_j^{5m}.
+\]
+Call $i$ free when $\min(w_i,w_i^{-1})>\delta_{m+1}$. Suppose the free set has rank at most three, or rank at most $d\ge4$ with $1-q\le1/(2\sqrt{6d\,14^d d!})$. We prove the inclusion sign under these hypotheses. The same estimates will explain the conditions needed for closure tests.
+
+\paragraph{Essential operations.}
+Choose a subset of the free elements to be interior parameters. Label other ordinary elements weak or strong, with designated operation deletion or contraction respectively. When there is a common circuit, say these operations are essential if each separately eliminates every common circuit. In that case every crossing sample, meaning a set with $I=1$, contains all weak elements and no strong element. An omitted weak element could be deleted, and a chosen strong one could be contracted first, preserving a crossing.
+
+Use $u,v$ for the two span probabilities, $p$ for the crossing probability, $C$ for the covariance of spans and $R=1-hC/p$ when $p>0$. Work in the connected component containing both probes. Other direct factors cancel and have no essential elements. In a two-separation $L,B$ with $r(L)+r(B)=r(L\cup B)+1$ and both sizes at least two, add one virtual element to each side. On the left, contract a maximal subset of $B$ independent over $L$. It has size $r(B)-1$. Keep just one further element completing it to a basis of $B$. This realizes the left piece as a minor with the retained element as virtual probe. The ranks on $L$ are unchanged and the span indicator of the virtual element at $A\subseteq L$ is $\ell(A,B)=r(A)+r(B)-r(A\cup B)$. For $B'\subseteq B$ we have
+\[
+                    \ell(A,B')=\ell(A,B)\ell(L,B').
+\]
+Every term is zero or one. Monotonicity handles zero factors. When both factors are one, enlarging $B'$ to $B$ in the presence of $L$ increases rank by $r(B)-r(B')$. Submodularity puts the increase in the presence of $A$ between this same value and the increase with no left set. This proves the formula, using the ordinary two-sum construction of Choe and Wagner.
+
+If probes are on opposite sides denote the left exterior and interface indicators by $X,V$ and the right interface and exterior by $S,Y$. Their respective probabilities are $u_L,v_L,u_B,v_B$. The rank formula gives product density $(1-hVS)/K$ where $K=1-hv_Lu_B$. Applying it after adjoining each probe gives new indicators $X+I_L S$, $Y+I_B V$ and crossing $I_L I_B$. Thus
+\[
+ p=p_Lp_B/K,\qquad R=R_L R_B/K,\qquad
+ u=u_L+u_B p_L R_L/K .
+\]
+For example the joint moment times $K$ is
+$u_Lv_B-h\mathbb E(XV)\mathbb E(SY)+p_L\mathbb E(SY)+p_B\mathbb E(XV)$.
+Subtracting the new marginal product gives the ratio formula. Each local crossing is possible and any crossing surviving a designated operation on one side could be combined with a crossing on the other. Thus essentiality passes to both pieces.
+
+With probes together on the left, replace the right by one ordinary virtual element of weight $\alpha/(1-\alpha)$ where $\alpha$ is its interface span probability under the right law. The virtual element is neither loop nor coloop, so $0<\alpha<1$. The two effective masses have ratio $\alpha/(1-\alpha)$ before the extra factor $q$ when the left already spans it. This gives the same test probabilities. Left operations commute with the minor construction. If the right has an essential weak element mark the replacement weak, since deleting the right realizes deletion of this virtual element. For an essential strong element use contraction of the whole right. These types cannot coexist since then no crossing sample would remain in the replacement. If all right elements are interior, mark the virtual element interior. The new interior rank does not increase, because its representative belongs to the original interior set and the realization uses only deletions and contractions.
+
+\paragraph{Lower bound before approaching a corner.}
+With every designated operation essential we claim $R\ge c_0^m$ for arbitrary positive interior parameters under the stated rank and cluster-weight assumptions. Use induction on the augmented ground set. For two or three elements the connected cases are parallel elements with $R=1-hu$ or a three-element circuit with $R=1$. With no ordinary element the parallel test has $u=0$. In an opposite-side split the ordinary counts add to $m$ and $K\le1$. On the same side the new count decreases strictly. Removing any direct component away from the tests can only strengthen the resulting estimate.
+
+In a connected piece of size at least four without a two-separation, parallel and series pairs are impossible. Deleting one element leaves a connected matroid. Otherwise split the deletion into two direct parts with one of size at least two. Putting the removed element into the other part makes a separation of order at most two, a contradiction. By duality the same holds after contraction. Therefore there are no essential external elements here. The partition between the ordinary set and the two probes cannot be a two-separation, so the ordinary rank is the full rank. For rank bounded by $d$ under the small-$h$ condition, the preceding coefficient theorem gives $R\ge1/4$.
+
+For rank at most three add independent coloops if needed. Their factors cancel. Write $x_i=qw_i$ and
+\[
+ W(q,x)=\sum_A q^{3-r(A)}x_A,\qquad S(x)=W(0,x),
+\]
+now including the two probe variables. For a simple rank-three matroid Zhao and Zhou's Proposition 3.2 and their spanning-set theorem give
+\[
+ \Delta W=h^2\Delta S+qh\mathcal R(q,x),\qquad
+ \Delta W=W_eW_f-WW_{ef},
+\]
+with $\Delta S\ge0$ on positive weights and $\mathcal R$ coefficientwise nonnegative in $q,x$. Evaluate at zero probe weights. The four polynomials $W,W_e,W_f,W_{ef}$ have $q$ degrees at most $3,2,2,1$ since the probes are not parallel. Therefore $\deg_q\mathcal R\le2$. Use $P_W,D_W$ for the crossing and difference numerators with ordinary $W$ masses. Changing variables in the probe determinant gives $q^2\Delta W=hD_W$. Divide out $h$ and let $q$ tend to one at fixed $x$. This gives $\mathcal R(1,x)=P_W(1,x)$, so
+\[
+ D_W\ge q^3\mathcal R(q,x)\ge q^5P_W(1,x)\ge q^5P_W(q,x).
+\]
+The last step uses nonnegative exponents in the ordinary masses. The common normalization cancels in the ratio. This completes the induction.
+
+\paragraph{Bounding the tail of the polynomial.}
+Among the $m+1$ disjoint intervals $(\delta_{j+1},\delta_j]$ at least one contains no value $\min(w_i,w_i^{-1})$. Put $a=\delta_j$ and $\epsilon=\delta_{j+1}$. Use elements above $a$ as interior, a subset of the free set. Remaining weights are either weak with $x_i=w_i\le\epsilon$ or strong with $x_i=1/w_i\le\epsilon$. Divide $D,P$ by the square of the product of all strong weights, obtaining $\widehat D,\widehat P$ as polynomials in the exterior $x_i$. For an exterior subset $J$, setting all other exterior variables to zero deletes the discarded weak elements and contracts the discarded strong set $T$, multiplying the two-sample expressions by $q^{2(|T|-r(T))}$.
+
+Assume there is a common circuit. Call $J$ admissible when the restricted minor retains a common circuit. On inadmissible restrictions both polynomials vanish identically by direct-sum cancellation. Thus every nonzero monomial support contains a minimal admissible set. On such a set the retained operations are essential, so both restricted polynomials contain $x_J=\prod_{i\in J}x_i$ as a factor. To obtain exactly this monomial in $\widehat P$, pair any crossing with a configuration choosing just the retained strong elements. Including discarded factors the total nullity is at most $2m$ and the interior weight product at least $a^{2m}$. Hence $[x_J]\widehat P\ge q^{2m}a^{2m}$. After division by $x_J$ and passage to zero in the remaining variables, the essential bound gives
+\[
+ [x_J]\widehat D\ge c_0^m q^{2m}a^{2m}
+ \ge L_0,\qquad L_0=c_0^{m+1}q^{4m}a^{3m}/2^m.
+\]
+Expanding ordered pairs of samples bounds the sum of absolute coefficients by $3\cdot4^m a^{-2m}$. Every other monomial can be assigned to a minimal admissible subset of its support and is at most $\epsilon x_J$ on evaluation. Since $3\cdot4^m a^{-2m}\epsilon=L_0/2$, we obtain $\widehat D\ge(L_0/2)\sum_J x_J>0$. If no common circuit exists then the inclusion covariance is zero. This proves the mixed-activity sign with strictness for positive probes in the common-circuit case.
+
+\paragraph{Supermodular comparison.}
+Here is the conditioning step used in the approach of Steve and Remy Altes. Apply the sign theorem also in every minor obtained by fixing ordinary elements and with one ordinary element moved into the probe list. These instances satisfy the same rank hypotheses. Indeed the threshold decreases with the ordinary count, because both the prefactor decreases and the exponent and number of iterations increase. With fewer ordinary elements the free set is a subset of the surviving original free set. Contractions only decrease its rank. With no ordinary elements the comparison is direct.
+
+For any future span probe $g$, write $x$ for its span probability. Inserting it gives opening odds $w_g(1-hx)$. Nonpositive inclusion covariance with the element being conditioned implies its opening probability cannot increase under conditioning that element present instead of absent. By the odds formula the span probability before inserting $g$ cannot decrease. For several span probes apply this argument separately with other probes absent. Thus the two conditional marginal vectors $p_0,p_1$ are ordered. By induction on the number of ordinary variables the conditional expectations of every supermodular test dominate its independent-coordinate extensions at $p_0,p_1$. The independent extension is the multilinear expectation at product Bernoulli marginals. Each mixed second derivative is the expectation of a nonnegative mixed difference, and all pure second derivatives vanish. It is convex on the segment from $p_0$ to $p_1$, so averaging the two conditional inequalities proves the result at the unconditional marginals. This proof gives a closure comparison. The binary rank-four example tests the sign of actual inclusion.
+
+\begingroup\sloppy
+\section{Minimal terms at mixed corners}
+Partition the ordinary set into strong elements $S$ and weak elements. Put $x_i=1/w_i$ on $S$, $x_i=w_i$ elsewhere and $\widehat B=B/w_S^2$ for $B=N,P,D$. Here $w_A=\prod_{i\in A}w_i$. For $J\subseteq E$ form the minor by contracting $A_0=S\setminus J$ and deleting the weak elements outside $J$. Call $J$ admissible for $P,D$ if the minor has a circuit containing both probes. For $N$ also require both probes to be spanned by $J$. Minimality below always means inclusion minimality for the specified polynomial.
+
+\paragraph{Support reduction.}
+Setting the variables outside $J$ to zero forces both samples to contain $A_0$ and neither to use a deleted element. Nullity adds as $\nu(A_0\cup A)=\nu(A_0)+\nu_{M/A_0}(A)$, where $\nu(A)=|A|-r(A)$. Thus one extracts $q^{2\nu(A_0)}$ and evaluates the corresponding polynomial of the minor in the remaining coordinates. If the probes have no common circuit they lie in different components and all three polynomials vanish. If a probe is unspanned its closure indicator is identically zero. Hence every nonzero monomial has support containing a minimal admissible set. We compute the coefficient of $x_J$ for each such set, omitting the extracted factor. Since inversion exchanges exponents zero and two, the required coefficient in the minor is the ordinary square-free coefficient.
+
+\paragraph{Only weak elements retained.}
+For $P,D$ a common circuit must use all of $J$ by minimality. Every proper subset is independent. Neither probe is spanned, and the only crossing sample is $J$, with complementary sample empty. Thus the coefficients are one. This includes the empty set for parallel nonloops. For $N$, extend the ordinary part of a common circuit to a basis of $J$. That basis preserves spanning and the circuit, so $J$ is already independent. The two fundamental circuits have ordinary supports whose union is $J$ by minimality and whose intersection is nonempty by connectedness of the probes in the fundamental graph. In the joint event both supports are selected, giving coefficient one in $Z^2\mathbb E(XY)$. In the product event at least one element is selected twice. Thus the coefficient of $N$ is one.
+
+\paragraph{A strong element retained.}
+Work in the reduced minor. Put $W=J\setminus S$, $B_0=J\cap S$, $b=|B_0|>0$. Contracting $s\in B_0$ preserves spanning whenever present, so must destroy all common circuits. In particular $s$ is not a loop and is on no common circuit, since contracting a member of a circuit leaves a circuit on the other members. Fix any common circuit $K\cup\{e,f\}$. Then $K\subseteq W$. Each $s$ lies in the closure of this circuit, since otherwise contraction preserves the circuit. In fact $s$ is outside the closure of $K$. If it were in that closure, choose $i\in K$ in its fundamental circuit. Exchanging $i$ for $s$ works in both $K+e$ and $K+f$. In the restriction to $K\cup\{e,f,s\}$ after contracting $s$, both $(K-i)+e$ and $(K-i)+f$ are bases. The fundamental circuit of $f$ in the first contains $e$, a contradiction. Thus $K+s$ spans the circuit. Retaining $K$ and every strong element preserves both spanning and the common circuit. Minimality gives $K=W$. This holds for every common circuit. Consequently $W+e$, $W+f$ and every $W+s$ are bases, with a unique common circuit.
+
+\paragraph{Why the supports form a chain.}
+In the basis $W+e$ let the fundamental support of $s$ be $\{e\}\cup U_s$. Write $U_e=\varnothing$, $U_f=W$. Contract $W-i$ for $i\in W$. The elements $i,e,f$ form a rank-two triangle. Each $s$ is a nonloop outside the parallel class of $i$ since $W+s$ is a basis. If it is parallel to neither $e$ nor $f$, the triangle $e,f,s$ lifts to a circuit through both probes and $s$, impossible. By basis exchange the class is that of $f$ exactly for $i\in U_s$. Thus in the basis $W+s$ the fundamental support of any other spoke $t$, including a probe, is
+\[
+                 \{s\}\cup(U_s\mathbin{\triangle}U_t).
+\]
+Indeed exchanging $i$ for $t$ is legal exactly when the two classes differ in the rank-two contraction. If $U_s,U_t$ are incomparable, contract $s$. In the basis $W$ the supports of $e,f,t$ are $U_s,W\setminus U_s,U_s\mathbin{\triangle}U_t$. The third meets both of the others. The fundamental graph connects $e$ to $f$, contradicting essentiality of $s$. This proves nesting without a representability hypothesis.
+
+\paragraph{Ranks and the graph.}
+Order $W$ by successive set differences so that the supports $U_s$ are prefixes. Draw the edges of $W$ as a path and draw every spoke from a separate hub to its prefix endpoint. The test spokes $e,f$ have endpoints at the start and finish. To check arbitrary ranks, contract $W'\subseteq W$. This removes exactly $W'$ from every fundamental support in the contracted basis. The parallel classes of spokes are indexed by distinct prefixes $U_s\setminus W'$. One representative of each selected class is independent. In increasing prefix order the first support uses $e$ in the fixed basis (the basis element itself has support $\{e\}$), and each subsequent support uses a new coordinate. An element requiring a new basis coordinate is outside the span of the preceding elements, all of which are spanned by the old coordinates. Thus the rank is $|W'|$ plus the number of represented classes. This verifies equality with the graphic rank on every subset. In particular $k=r(B_0)$ counts distinct occupied positions.
+
+\paragraph{The three coefficients.}
+A crossing requires the full path and no ordinary spoke. Otherwise the path endpoints either remain separated away from the hub or are connected to the hub. The complementary sample consists of all $b$ ordinary spokes and has nullity $b-k$. Thus the coefficient of $P$ is $q^{b-k}$. For $p=\mathbb E I>0$ put $R=D/P=1-h\operatorname{Cov}(X,Y)/p$. For the two-port composition use the formula of the two-separation calculation, also in \href{https://zenodo.org/records/25149280/files/report\_two\_port.md}{the two-port report by Liu}. If the adjoining interface probabilities are $v,s$, then $R'=R_LR_R/(1-hvs)$. The right marginal becomes the right outer marginal plus $v p_R R_R/(1-hvs)$, with $p_R$ the right crossing probability. A single path step has zero marginals, $R_R=1$, and crossing probability tending to zero as its weak variable tends to zero. It resets the limiting right marginal to zero. The parallel spokes at one position form one block with equal tests of success probability $a$, crossing probability $1-a$ and ratio $1-ha$. As the reciprocal variables tend to zero, $a$ tends to one. Between consecutive occupied positions there is a path step, so all denominators tend to one. Thus $R\to q^k$, including the case of just one position on an empty path.
+
+Every mixed minimal set for one of the three tests is minimal for all three. Indeed spanning follows from any strong element, and deleting any weak element destroys the unique common circuit. Contracting a strong element destroys all common circuits, and further minors preserve separation of the probes. All monomials in the reduced inverted polynomials therefore contain $x_J$. After division by $x_J$, the denominator in $D/P$ has a positive constant term. Taking the limit gives the coefficients of $D$ and $N$ respectively as
+\[
+                   q^b,\qquad q^{b-k}\sum_{i=0}^{k-1}q^i .
+\]
+
+\paragraph{Dominating the remainder.}
+Restore $q^{2\nu(A_0)}$ in every minimal coefficient. Each resulting leading coefficient is at least $q^{2m}$, as $2\nu(A_0)+b\le2m$. Write $L_B$ for the sum of the minimal terms of $\widehat B$. For $0<x_i\le\epsilon\le1$, every nonminimal variable product is bounded by $\epsilon q^{-2m}L_B$ by removing a contained minimal product. The two-sample expansion bounds the sum of absolute coefficients by $3\cdot4^m$. Therefore
+\[
+       |\widehat B-L_B|\le 3\cdot4^m\epsilon q^{-2m} L_B .
+\]
+If there are no minimal sets the support reduction gives the zero polynomial. This proof uses the intersection and circuit structure of the specific minor, even when the original matroid has no graphic representation.
+\par\endgroup
+
+\Needspace{14\baselineskip}\section*{Individual results and open questions}
+
+\Case{PC-IDP-01-366}{Proposed proof / Partially Resolved}{The edge and closure determinants}
+
+In the nullity-weighted law the inclusion covariance after adding probes is $-h w_e w_f(P-hN)/Z_+^2$.
+
+\textit{Argument and limits.} The two-probe insertion table below separates the parallel nonloop event from the closure covariance.
+
+\begingroup\sloppy
+\paragraph{Factoring the probe determinant.}
+Let $Z_{ab}$ be the four unnormalized cells including the probe activities. For two indicators their covariance times $Z_+^2$ equals $Z_{11}Z_{00}-Z_{10}Z_{01}$ by expanding the two margins. Dividing by $w_e w_f Z^2$ leaves $\operatorname{Cov}(1-hX,1-hY)-h\mathbb E I=h^2N/Z^2-hP/Z^2$. This also handles loops, since a loop has constant span indicator and cannot be in a nonloop parallel pair.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For two probe bits let $Z_{ij}$ denote their four masses. The determinant $Z_{00}Z_{11}-Z_{10}Z_{01}$ equals $w_e w_f Z^2(h^2\operatorname{Cov}(X,Y)-h\mathbb E I)$ by expansion. Dividing by $Z_+^2$ gives the claimed sign. The extra nullity on a parallel nonloop pair supplies the term involving $I$.
+\par\endgroup
+
+\Case{PC-IDP-01-367}{Proposed proof / Partially Resolved}{Signs at mixed corners}
+
+For $m$ ordinary elements the proposed corner condition is $\min(w_i,1/w_i)\le q^{2m}/(6\cdot4^m)$ everywhere.
+
+\textit{Argument and limits.} Under this condition the closure covariance is proposed nonnegative and the inclusion covariance nonpositive. Weak and strong elements may occur together.
+
+\begingroup\sloppy
+\paragraph{Choosing the corner separately at every coordinate.}
+The proposed bound is below one, so a positive weight determines a unique weak or strong choice whenever it meets the hypothesis. The minimal-term estimate applies with the maximum of the chosen small variables as $\epsilon$. For $B=N,D$ it gives $L_B/2\le\widehat B\le3L_B/2$. Multiplying by $w_S^2$ preserves both signs. For $m=0$ the only samples are empty, so the closure covariance vanishes and the parallel test alone determines the determinant.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Substitution of $\epsilon=q^{2m}/(6\cdot4^m)$ gives $3\cdot4^m\epsilon/q^{2m}=1/2$. The remainder estimate therefore leaves at least half of each positive leading contribution. The sign of $D$ transfers with a negative multiplier to inclusion covariance, while $N$ has the same sign as closure covariance.
+\par\endgroup
+
+\Case{PC-IDP-01-368}{Proposed proof / Partially Resolved}{Strictness at a corner}
+
+At such a corner strict inclusion negativity is proposed to require and follow from a common circuit. Strict closure positivity also requires both probes spanned by the ordinary set.
+
+\textit{Argument and limits.} Without a common circuit the components factorize. An unspanned probe has identically zero closure indicator.
+
+\begingroup\sloppy
+\paragraph{Why the strict criteria differ.}
+With all variables available the witness minor is the original matroid. Whenever the required properties hold, a minimal admissible subset exists by finiteness. Its term is strictly positive at every positive corner input, and the remainder consumes at most half the minimal sum. For inclusion the prefactor $-hw_e w_f/Z_+^2$ is strictly negative. For closure the prefactor $Z^{-2}$ is positive. For example a circuit consisting solely of the two probes has a nonzero inclusion determinant but both closure indicators are zero in the empty sample.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} A crossing witness has positive weight at positive activities. Without a common circuit the two probes lie in different direct summands and the law factors. If a probe is outside the span of the ordinary set its closure indicator vanishes identically by monotonicity. This is a separate obstruction to strict closure positivity.
+\par\endgroup
+
+\Case{PC-IDP-01-369}{Proposed proof / Partially Resolved}{Minimal deletion and contraction witnesses}
+
+The proposed support reduction deletes unretained weak elements and contracts unretained strong elements.
+
+\textit{Argument and limits.} After variable inversion every remaining support of a nonzero monomial must contain a minimal witness for the corresponding polynomial. Establish this separately for $N,P,D$.
+
+\begingroup\sloppy
+\paragraph{Support after reciprocal substitution.}
+A pair of samples $A,B$ contributes exponent $\mathbf1_{i\in A}+\mathbf1_{i\in B}$ on each weak element. On a strong element the exponent is two minus that number. Hence setting all variables outside a support to zero cannot retain a pair using a deleted element or omitting a contracted element. All terms on that support survive the restriction with unchanged coefficient. A nonzero coefficient therefore certifies nonvanishing of the reduced polynomial. The factorization and constant-test obstructions imply precisely the required necessary witness properties.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} After inversion, setting a weak variable to zero keeps the terms using neither copy. Setting a strong reciprocal to zero keeps those using both copies. These give deletion and contraction up to positive factors. Iterating on the complement of a support gives the minor for the minimal-witness test.
+\par\endgroup
+
+\Case{PC-IDP-01-370}{Proposed proof / Partially Resolved}{A purely weak crossing witness}
+
+For a minimal weak crossing witness the retained elements and probes form a circuit. The reduced square-free coefficients of $P,D$ are proposed to equal one.
+
+\textit{Argument and limits.} A parallel nonloop pair after contraction comes from a circuit contained in the contracted set and the two probes. Minimality excludes extraneous elements.
+
+\begingroup\sloppy
+\paragraph{The weak crossing coefficient.}
+Let the retained minor consist of a circuit $J+e+f$. For every $A\subseteq J$ neither probe is spanned. The pair becomes dependent modulo $A$ exactly if $A=J$, since $A+e+f$ would otherwise be independent. For exponent one on every ordinary element the second sample must be empty. Both nullities vanish. Thus $[w_J]P=1$, whereas $N$ vanishes identically, proving the same coefficient for $D$. When $J$ is empty this calculation reads the constant term.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} A parallel nonloop pair is a circuit in the contraction. Lift it to a circuit contained in the contracted set and the probes. If an ordinary element were omitted, the same circuit would survive its deletion, contradicting minimality. All proper subsets of the resulting circuit are independent.
+\par\endgroup
+
+\Case{PC-IDP-01-371}{Proposed proof / Partially Resolved}{A purely weak closure witness}
+
+The proposed minimal witness for reachable closure consists of an independent set covered by two overlapping fundamental circuit supports.
+
+\textit{Argument and limits.} The two supports must meet. If they were disjoint, the dependence of the tests would split. The reduced target coefficient is one.
+
+\begingroup\sloppy
+\paragraph{The joint coefficient in the reachable case.}
+For the two fundamental supports $U,V$ in the independent retained basis the event probabilities are products of $w_i/(1+w_i)$. With $J=U\cup V$ this gives exactly
+\[
+ N=w_J\left(\prod_{i\in J}(1+w_i)
+   -w_{U\cap V}\prod_{i\in J\setminus(U\cap V)}(1+w_i)\right).
+\]
+The bracket has constant term one whenever the intersection is nonempty. When the intersection is empty the two products cancel identically. This computes the reduced coefficient without an assumption of independence between the two tests.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Within an ordinary basis the closure test for a probe is containment of the ordinary part of its fundamental circuit. On an independent ordinary set the weights factor. Disjoint supports give independent tests. With overlap the joint monomial uses each element of the union once and their product repeats the overlap.
+\par\endgroup
+
+\Case{PC-IDP-01-372}{Proposed proof / Partially Resolved}{Uniqueness of a mixed circuit}
+
+In a proposed minimal mixed witness adjoining each surviving strong element to all weak elements gives a basis.
+
+\textit{Argument and limits.} The two probes together with the weak elements must supply the unique common circuit under this reduction. Minimality is used for both deletion and contraction.
+
+\begingroup\sloppy
+\paragraph{The two ranks in a mixed witness.}
+In the reduced matroid the ordinary part $W$ of the common circuit is independent and $W+e$ has rank $|W|+1$. Every retained strong element lies in the closure of this circuit and outside the closure of $W$, by the simultaneous exchange argument. Thus $W+s$ has $|W|+1$ independent elements and spans every probe and every strong element. The full reduced rank here is $|W|+1$. The rank of the strong elements alone, used to count occupied positions, may be smaller.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} If the retained weak set has rank $k-1$ in a rank-$k$ minor and each surviving strong element lies outside its closure, adjoining any one raises rank to $k$. For an independent weak set this is a basis of size $k$. Both the rank deficit and the nonclosure property are needed from minimality.
+\par\endgroup
+
+\Case{PC-IDP-01-373}{Proposed proof / Partially Resolved}{Nested fundamental supports}
+
+The proposed mixed-witness reduction orders the spoke supports by inclusion.
+
+\textit{Argument and limits.} Contract all but one of the relevant weak elements and inspect the rank-two minor. Incomparable supports would leave a common circuit after a forbidden contraction.
+
+\begingroup\sloppy
+\paragraph{Testing comparability in a contraction.}
+If $i\in U_s\setminus U_t$ and $j\in U_t\setminus U_s$, in the basis $W$ of the contraction by $s$ the fundamental support of $t$ contains both $i,j$. That of $e$ contains $i$ and that of $f$ contains $j$. In the fundamental graph this is the path $e,i,t,j,f$. Its existence puts the probes in one component, contradicting the required loss of every common circuit. Neither endpoint is a loop because the corresponding support contains the indicated element.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If two supports were incomparable one could choose one coordinate from each set difference. The contraction step needs to preserve these witnesses and the two probes as nonloops when invoking the rank-two obstruction. Once incomparability is excluded, equal supports can be grouped and the distinct supports ordered by size.
+\par\endgroup
+
+\Case{PC-IDP-01-374}{Proposed proof / Partially Resolved}{A fan representation of a minimal witness}
+
+Nested supports are represented by prefixes of a path and spokes from one hub.
+
+\textit{Argument and limits.} To certify a matroid representation one must check ranks on all subsets. The argument is local to a reduced witness and does not assume graphic representability of the parent.
+
+\begingroup\sloppy
+\paragraph{Equality of ranks beyond fundamental circuits.}
+After contracting path edges $W'$ the endpoints at positions $a\le b$ coalesce exactly when every edge in the segment $(a,b]$ was contracted. This is equivalent to equality of the two prefixes after removal of $W'$. In the graph the resulting distinct hub edges form a star and hence are independent. In the matroid the increasing-support argument gives the same independence. Adding back $r(W')=|W'|$ shows agreement on $W'$ together with any subcollection of spokes, including either or both test elements. These are all subsets.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For nested sets $S_1\subset\cdots\subset S_l$, order successive differences first and the unused elements last. Every set is then an initial segment of a path. A spoke to the last vertex of each segment has that fundamental path. Ranks of sets containing several spokes must still be checked in the reduced witness.
+\par\endgroup
+
+\Case{PC-IDP-01-375}{Proposed proof / Partially Resolved}{The mixed crossing coefficient}
+
+With $b$ retained strong elements of rank $k$ in the reduced minor the proposed square-free coefficient of the normalized crossing polynomial is $q^{b-k}$.
+
+\textit{Argument and limits.} The crossing sample uses the path and avoids every spoke. Keep the normalization from contracting the complementary elements.
+
+\begingroup\sloppy
+\paragraph{The complementary coloring of the path.}
+In the retained minor the two probes run from the hub to the two path endpoints. They form a parallel nonloop pair after contraction exactly when the endpoints are identified without reaching the hub. The path is the only route avoiding the hub, so its full selection is necessary. Then even one selected spoke would reach the hub. Thus the coloring is unique in the ordered expansion with crossing required in the first copy. The other copy has $b$ elements and rank $k$. There is no additional factor of two.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} The complementary path sample is independent and the $b$ spokes of rank $k$ have nullity $b-k$. This gives $q^{b-k}$ for the specified coloring after contraction factors are removed. Uniqueness of the crossing coloring gives the full coefficient without a symmetry factor.
+\par\endgroup
+
+\Case{PC-IDP-01-376}{Proposed proof / Partially Resolved}{A ratio on a fan}
+
+For strong spokes at $k$ distinct positions the proposed limiting ratio $1-(1-q)C/p$ is $q^k$.
+
+\textit{Argument and limits.} Here $C$ is closure covariance and $p$ is parallel-nonloop probability. Distinct positions, rather than the total spoke multiplicity, determine this exponent.
+
+\begingroup\sloppy
+\paragraph{Dependence on occupied positions.}
+For a bundle of $t$ parallel spokes the mass of all nonempty subsets is $q^{-1}(\prod_{i=1}^t(1+qw_i)-1)$. Its connection probability tends to one for fixed $q>0$ as the reciprocals go to zero. The local ratio $1-ha$ therefore tends to $q$ regardless of $t$. A path step between two such bundles makes their interface denominator tend to one. Multiplying through the chain gives $D/P\to q^k$ and dividing $1-q^k$ by $1-q$ gives the coefficient ratio for $N/P$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Distinct positions are the nonempty changes in the prefix filtration. A factor $q$ per position gives $q^k$ independently of repeated spokes at one position. Equivalently, for $p>0$, $C/p=(1-q^k)/(1-q)=\sum_{i=0}^{k-1}q^i$.
+\par\endgroup
+
+\Case{PC-IDP-01-377}{Proposed proof / Partially Resolved}{A remainder bound with unequal rates}
+
+The proposed relative remainder bound is $3\cdot4^m\epsilon/q^{2m}$ after inversion of strong variables.
+
+\textit{Argument and limits.} Assign each nonminimal term to one contained minimal monomial. Extract one additional factor at most $\epsilon$ without comparing different small coordinates.
+
+\begingroup\sloppy
+\paragraph{Bounding a signed tail with unequal variables.}
+For any nonminimal monomial $x^\alpha$ choose a minimal $J$ inside its support. Since $\alpha-\mathbf1_J$ is nonnegative and nonzero, the ratio $x^\alpha/x_J$ is at most $\epsilon$. The coefficient of $x_J$ is at least $q^{2m}$ after restoring the contraction factor. Applying the bound to each signed summand before summing absolute values permits repeated assignments to the same $J$. The estimate uses the total coefficient mass only once. It remains relative even when the smallest and largest coordinates have arbitrarily different orders.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The two copies have at most $4^m$ assignments. For a term properly divisible by a minimal monomial cancel that monomial and retain one extra small factor, bounding all others by one. Three signed sums and a leading weight at least $q^{2m}$ give $3\cdot4^m\epsilon/q^{2m}$.
+\par\endgroup
+
+\Case{PC-IDP-01-378}{Proposed proof / Partially Resolved}{Vertices of three Newton polytopes}
+
+The proposed vertex rule puts exponent two on discarded strong elements, one on retained witnesses and zero elsewhere.
+
+\textit{Argument and limits.} The supports come from minimal witnesses in every sign orthant. The reverse direction requires an exposing functional for each proposed vertex.
+
+\begingroup\sloppy
+\paragraph{The converse for exposed exponents.}
+Every vertex of a finite Newton polytope uniquely minimizes a linear functional, which can be perturbed off the coordinate hyperplanes while preserving the strict finite comparisons. Invert exactly the variables with negative cost. The transformed objective has positive coefficients up to an additive constant. A minimizer must then be coordinatewise minimal and hence one of the square-free witness terms. Conversely costs one on $J$ and $m+1$ elsewhere select $x_J$ uniquely. Undoing inversion gives the stated exponents in the original variables.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Reversing each inverted exponent $i$ to $2-i$ sends a zero to two and a one to one. To expose a minimal support, charge every outside coordinate more than the total cost of its proposed square-free term. A term on that same support with a higher power is more expensive for positive costs.
+\par\endgroup
+
+\Case{PC-IDP-01-379}{Proposed proof / Partially Resolved}{Tree and cut supports for graphs}
+
+In the all-weak case the proposed initial closure supports are minimal trees whose two probe paths share an edge. In the all-strong connected case they are minimal cuts separating both pairs.
+
+\textit{Argument and limits.} The graph interpretation uses paths for closure and the two complementary exponent conventions. A minimal edge set need not have least cardinality.
+
+\begingroup\sloppy
+\paragraph{Minimal supports in the two graphic limits.}
+For weak edges, independence makes the support a forest. Each fundamental support is a path and their intersection contains an edge, so their union is connected. No edge lies outside it. Conversely a tree exhausted by these paths loses at least one span upon any deletion. For strong edges the retained minor has no weak path edges. It consists of parallel nonloops between two contracted components. Thus removing the retained set separates both pairs and adding back any edge joins both. Conversely a minimal simultaneous cut in a connected graph must have this form, since adding any one removed edge must reconnect at least one pair. A cut for just one pair need not be such a witness.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} On a tree the two closure tests require all edges of the two unique paths. A shared edge gives a common random factor, whereas disjoint paths use independent edges. Removing unused edges leaves the union of the paths. In the inverted convention omitted cut edges instead carry the small variables.
+\par\endgroup
+
+\Case{PC-IDP-01-380}{Proposed proof / Partially Resolved}{A supermodular comparison at a corner}
+
+Under the mixed-activity and free-rank hypotheses in this study, the joint law of the span indicators dominates the product law of the same marginals on supermodular tests.
+
+\textit{Argument and limits.} The sign theorem persists in the minors used for single-element conditioning. The two marginal vectors are ordered. The multilinear expectation is convex on their connecting segment by its mixed second derivatives.
+
+\begingroup\sloppy
+\paragraph{The marginal direction in the comparison.}
+Write $p_i$ for the conditional probability of spanning one probe when the revealed element has state $i$. Opening odds after insertion are $w_g(1-hp_i)$. Nonpositive inclusion covariance gives ordered opening probabilities and hence ordered odds, implying $p_1\ge p_0$ since $h>0$. This holds separately for every test. With $\alpha$ the reveal probability, induction gives a lower bound $(1-\alpha)F(p_0)+\alpha F(p_1)$ for the supermodular expectation. Directional convexity makes this at least $F((1-\alpha)p_0+\alpha p_1)$, the desired product expectation.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} For the multilinear extension of a supermodular test the mixed second derivatives average nonnegative discrete second differences. Along a segment with coordinate changes of one sign their multipliers are nonnegative products. Diagonal second derivatives vanish. Thus convexity compares the average of the conditional product laws with the product law at the averaged marginals.
+\par\endgroup
+
+\Case{PC-IDP-01-381}{Proposed proof / Partially Resolved}{Independent strong elements at zero cluster weight}
+
+When the strong set is independent the proposed closure coefficient estimate is uniform down to $q=0$.
+
+\textit{Argument and limits.} A zero-nullity sample has no power loss. This is a closure comparison for independent sets and forests and does not supply every edge sign at arbitrary weights.
+
+\begingroup\sloppy
+\paragraph{The independent-set endpoint.}
+If $S$ is independent then $A_0\subset S$ has zero nullity and $B_0=S\cap J$ is independent after contracting $A_0$, by rank subtraction. Thus $b=k$ in every mixed minimal term of $N$. Its reduced coefficient is $1+q+\cdots+q^{k-1}\ge1$. Weak minimal terms also have coefficient one. The tail proof now uses $3\cdot4^m\epsilon$ uniformly. At $q=0$ take the polynomial limit, retaining weight one for zero nullity. The empty configuration ensures a nonzero partition function. In contrast the reduced coefficient $q^b$ for $D$ can vanish.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Independence of the strong set gives zero nullity, hence no power loss for its leading sample after extracting activities. At $q=0$ all positive-nullity samples vanish. A uniform conclusion also needs a remainder estimate with no uncancelled inverse power of $q$.
+\par\endgroup
+
+\Case{PC-IDP-01-382}{Computational study / Partially Resolved}{Six finite corner checks}
+
+The recorded rational test covers 6096 corners, 65684 minimal coefficients and 32784 witnesses retaining strong elements.
+
+\textit{Argument and limits.} Expansion uses two samples at each of two rational cluster weights. Agreement checks those instances only.
+
+\begingroup\sloppy
+\paragraph{A finite coefficient comparison.}
+For a fixed orientation of the variables, store each ordered pair of subsets in the cell with coordinate sum of the two membership bits on weak elements and its complement in two on strong elements. Add the product of the two nullity weights times $I(A)$ for $P$ and $X(A)(Y(A)-Y(B))$ for $N$. Form $D$ after these additions. Test minimality separately in each resulting table by removing zero cells and comparing exponent vectors coordinatewise. Distinct polynomials may have different minimal cells at the same corner, so a count of corners alone cannot reproduce the coefficient count.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Of $65684$ minimal coefficients, $32784$ retain strong elements, leaving $32900$ others. Several supports can occur in one corner, so this total differs from the number of corners. Two rational parameters do not certify a polynomial sign on a continuum.
+\par\endgroup
+
+\Case{PC-IDP-01-383}{Proposed proof / Partially Resolved}{A rank-dependent interval below one}
+
+For rank $r\ge1$ put $K=6\cdot14^r r!$. The proposed bound $0<1-q\le1/(2\sqrt{rK})$ gives $D\succeq P/4$ coefficientwise.
+
+\textit{Argument and limits.} The constant depends on the rank rather than the ground-set size. The coloring estimate is the main unverified input to the implication below.
+
+\begingroup\sloppy
+\paragraph{Passing from the signed count to the determinant.}
+Fix a coefficient after the two-copy reduction. If the crossing count is zero the cancellation estimate gives zero for the signed count as well. Otherwise the absolute ratio bound gives $h|[w^\alpha]N|\le(1/4+1/2)[w^\alpha]P$ by the two separate estimates on the constant and perturbation parts. Subtracting the signed contribution can therefore remove at most three quarters of that crossing coefficient. Restoring common contraction factors scales both sides equally.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Put $h=1-q$. The proposed bound gives $rh\le1/2$, so $q^{-r}-1\le2rh$. Hence $hK(q^{-r}-1)\le2rKh^2\le1/2$. Since $K\ge4^r$ we also have $h2^{r-1}\le1/4$. Conditional on the signed coloring estimate this leaves $1-1/2-1/4=1/4$ of the crossing coefficient. Treat simultaneous zeros before dividing.
+\par\endgroup
+
+\Case{PC-IDP-01-384}{Proposed proof / Partially Resolved}{A dual-rank interval}
+
+The analogous sufficient interval may use the dual rank by complementing both probe indicators.
+
+\textit{Argument and limits.} The joint determinant retains its sign. The ordinary exponents in the quadratic expression change from $j$ to $2-j$ along with positive rescalings.
+
+\begingroup\sloppy
+\paragraph{The duality change of variables.}
+For $A\subseteq G$ put $B=G\setminus A$. The dual rank identity gives $\nu_{M^*}(B)=r_M(G)-r_M(A)$. Thus $q^{\nu_M(A)}w_A=q^{-r_M(G)}(qw)_G q^{\nu_{M^*}(B)}(qw)_B^{-1}$. After normalization the two probe bits are both complemented. Their covariance is unchanged since $\operatorname{Cov}(1-X,1-Y)=\operatorname{Cov}(X,Y)$. In the polynomial determinant the reversed exponents retain positive multipliers. This argument uses dual rank on the full tested ground set.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The covariance of the complemented indicators is $\mathbb E[(1-X)(1-Y)]-(1-\mathbb EX)(1-\mathbb EY)=\operatorname{Cov}(X,Y)$. Inverting the ordinary variables and clearing their squares reverses each exponent $0,1,2$. Positive variable scalings preserve coefficient signs.
+\par\endgroup
+
+\Case{PC-IDP-01-385}{Proposed proof / Partially Resolved}{A bound by graph order}
+
+For an $n$-vertex graph the proposed sufficient range is $0<1-q\le1/(2\cdot8^{n-1}\sqrt{n-1})$ for $n\ge2$.
+
+\textit{Argument and limits.} The graph coloring bound uses $64^r$ and $r\le n-1$. Parallel classes require a separate restoration after simplification.
+
+\begingroup\sloppy
+\paragraph{Removing the dependence on edge count.}
+An augmented graph on $n$ vertices has graphic rank at most $n-1$, even if adding probes joins different components. Edge deletion, contraction and simplification never increase this rank. Since $r64^r$ increases for integers $r\ge1$, the interval from $n-1$ works simultaneously in every reduced minor. Its endpoint is $1/(2\sqrt{(n-1)64^{n-1}})$. A zero-rank minor has constant tests and contributes no signed coefficient.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Substitute $K=64^r$ in $1/(2\sqrt{rK})$ to obtain $1/(2\cdot8^r\sqrt r)$, decreasing for $r\ge1$. Since the graphic rank is at most $n-1$, this gives the displayed uniform interval. Rank zero gives constant tests.
+\par\endgroup
+
+\Case{PC-IDP-01-386}{Proposed proof / Partially Resolved}{Coefficients via complementary colors}
+
+After deleting exponent-zero elements and contracting doubled elements, every remaining ordinary element is in exactly one of the two samples.
+
+\textit{Argument and limits.} The sum of nullities fixes the weight of a coloring. A positive parallel count is equivalent to a common circuit in the reduced problem.
+
+\begingroup\sloppy
+\paragraph{Restoring a coefficient after contraction.}
+Let $T$ be the set of doubled elements and $U$ the set of single powers. The only contributing ordered pairs are $(T\cup A,T\cup(U\setminus A))$. Nullity additivity extracts $q^{2\nu(T)}$, and closure in either sample agrees with closure in the contraction by $T$ of its residual part. Deletion of unused elements leaves all these rank differences unchanged. Hence the remaining sum is indexed by $2^{|U|}$ choices with no further multiplicity.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The only assignments to an exponent-one element are red alone and blue alone. Contracting the doubled set $D_0$ removes the common nullity by $\nu(A\cup D_0)=\nu(D_0)+\nu_{/D_0}(A)$ for $A$ disjoint from $D_0$. What remains is determined by the two color nullities.
+\par\endgroup
+
+\Case{PC-IDP-01-387}{Proposed proof / Partially Resolved}{The largest doubly spanned flat}
+
+There is a unique largest ordinary flat spanned by both its red and its blue elements.
+
+\textit{Argument and limits.} Start with the whole ordinary set. Intersect the two internal closures at each step. Monotonicity prevents removal of a qualifying flat and finiteness gives a fixed point.
+
+\begingroup\sloppy
+\paragraph{The largest internally spanned flat.}
+On a flat $H$ iterate $H\mapsto\operatorname{cl}(H\cap A)\cap\operatorname{cl}(H\cap\bar A)$ in the ordinary restriction. Both closures are contained in $H$. At a fixed point both must equal $H$. Starting at the whole set, each strict step loses at least one element, and induction by monotonicity keeps every other fixed point inside every iterate. Thus termination produces a greatest flat. This also explains why loops remain present independently of their colors.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The map taking $S$ to the intersection of the closures of its red and blue parts is monotone. Starting with the ground set gives a decreasing sequence of flats. Every qualifying flat stays contained by induction. At the fixed point both colors span it, so this is the unique largest qualifying flat.
+\par\endgroup
+
+\Case{PC-IDP-01-388}{Proposed proof / Partially Resolved}{Coloring after contraction of the largest flat}
+
+With the maximal flat and its coloring fixed, the quotient has no nonempty doubly spanned flat.
+
+\textit{Argument and limits.} Lift a putative quotient flat to obtain a larger one. Both colors already span the contracted set, so each rank splits by the contraction identity.
+
+\begingroup\sloppy
+\paragraph{Descent of the prohibition on common spanning.}
+For any set $T$ of residual elements, $r_{M/H}(T)=r_M(H\cup T)-r_M(H)$. Either color inside $H$ already spans $H$, so replacing $H$ on the right by its part of that color preserves rank. A flat of the contraction spanned internally by both colors therefore lifts to one spanned internally in the original restriction. A nonempty lift beyond $H$ contradicts maximality. Conversely any larger doubly spanned flat descends by the same identity.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} A doubly spanned nonempty flat in the quotient lifts to a larger flat in the original matroid. Its rank is the contracted rank plus the quotient rank. Each color attains that sum since it already spans the contracted flat. This contradicts maximality.
+\par\endgroup
+
+\Case{PC-IDP-01-389}{Proposed proof / Partially Resolved}{Cancellation after the probes separate}
+
+When the reduced probes are in different direct summands, exchanging the colors on the second summand cancels the signed contribution at each rank sum.
+
+\textit{Argument and limits.} The first indicator is unchanged and the second difference reverses sign. The sum of ranks is invariant under the exchange.
+
+\begingroup\sloppy
+\paragraph{The sign-reversing involution after contraction.}
+In the component of the second probe exchange red and blue on every ordinary element, leaving the contracted flat and all other components fixed. The sum of the two ranks is unchanged by direct-sum additivity. The first test stays fixed while $Y(A)-Y(\bar A)$ changes sign. A doubly spanned flat in the residual matroid is tested component by component, so the involution preserves the allowed domain. A fixed coloring contributes zero. This gives cancellation separately at every possible rank sum.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Exchange colors on the summand containing the second probe. The local ranks merely interchange, the first difference is fixed and the second changes sign. This weight-preserving involution cancels every nonzero pair at fixed rank sum. Fixed points necessarily have zero contribution.
+\par\endgroup
+
+\Case{PC-IDP-01-390}{Proposed proof / Partially Resolved}{Bounding classes of blocking elements}
+
+The proposed number of nonparallel elements whose contraction destroys every common circuit is at most the current rank.
+
+\textit{Argument and limits.} The proposed proof uses a common circuit basis and a nested chain of distinct nonempty supports. Such a strict chain has length at most the basis size.
+
+\begingroup\sloppy
+\paragraph{Counting the blocking classes.}
+For the fixed circuit $W_0+e+f$, a blocker determines a subset of $W_0$ by exchange against each member. The rank-two argument orders these subsets by inclusion, and equality of subsets means the two blockers form a parallel pair. A strict inclusion increases cardinality by at least one, so only $0,\ldots,|W_0|$ can occur as distinct sizes. The independent set $W_0+e$ has size $|W_0|+1$, at most the current rank. Thus the count is a bound on classes even in a matroid with arbitrary parallel multiplicities.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Under the nesting argument choose a representative of each nonparallel blocking class. Their distinct nonempty supports form a strict chain whose sizes increase from at least one to at most the basis size. This bounds the number of classes by rank after removing parallel duplicates.
+\par\endgroup
+
+\Case{PC-IDP-01-391}{Proposed proof / Partially Resolved}{A monochromatic flag}
+
+A reduced coloring on a nonempty ordinary restriction has a color that fails to span.
+
+\textit{Argument and limits.} Otherwise the whole restriction is doubly spanned. Descending through a hyperplane containing the deficient color gives a monochromatic outer layer.
+
+\begingroup\sloppy
+\paragraph{Obtaining a monochromatic layer.}
+If both colors spanned the entire nonempty ordinary flat it would violate the residual prohibition. The closure of a deficient color is proper. Extend a basis of this closure to one element short of a basis of the flat and close it. The resulting hyperplane contains every element of the deficient color, so its complement is monochromatic. Any doubly spanned flat within the hyperplane would be a flat of the original restriction as well. Repetition reduces the rank by exactly one each time.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If both colors spanned the whole nonempty restriction its ground set would be doubly spanned. The closure of a deficient color lies in a hyperplane by basis extension in the reduced loopless case. Everything outside that hyperplane has the opposite color.
+\par\endgroup
+
+\Case{PC-IDP-01-392}{Proposed proof / Partially Resolved}{Encoding a flag during contraction}
+
+The proposed encoding contracts safe representatives and records the parallel class of each blocking representative.
+
+\textit{Argument and limits.} Decoding must recover the hyperplane avoiding the probes and the original coloring. A flag count without this recovery can undercount preimages.
+
+\begingroup\sloppy
+\paragraph{Why a recorded class decodes a layer.}
+After decoding earlier layers the accepted set $S$ is known. A blocking symbol determines a class in the contraction by $H\cup S$. Any two representatives there span one another together with $H\cup S$. The previous decoded flat contains $H\cup S$ and contains neither representative, since the encoded one raised rank and the two are parallel modulo this subset. Closing after either choice gives the identical next flat. Only accepted symbols change $S$, so this equality inducts through the code.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Fix the order of representatives. In reversing a contraction one needs to know if the chosen representative was forced or came from a recorded blocking class. In the latter case the class and layer color must be recoverable. Counting possible orders alone does not certify injective decoding.
+\par\endgroup
+
+\Case{PC-IDP-01-393}{Proposed proof / Partially Resolved}{Counting flats with a specified deficit}
+
+The proposed bound for rank $k$ and $d$ missing elements in the fixed hyperplane is $\binom{d+k}{k}$.
+
+\textit{Argument and limits.} Scan in a fixed order and store decisions only when rank could rise. Every accepted rise consumes one of the $k$ places. A skipped candidate consumes a missing element.
+
+\begingroup\sloppy
+\paragraph{Counting the bits needed for a flat.}
+Use one bit only when the next scanned element is outside the closure of the accepted set. A rejected element is then necessarily outside $H$, so at most $d$ rejections occur. Every acceptance increases rank, and the $k$th acceptance spans $H$. The decoder skips exactly the same already-spanned elements, stops after $k$ acceptances and ignores any padding. Hence distinct flats have distinct words of length $d+k$ and weight $k$. At $k=0$ ordinary loops determine the flat without a bit.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Record a bit for every rank-raising candidate tested. Exactly $k$ acceptances recover a basis, with at most $d$ rejections before termination. Pad with rejections to length $d+k$. The $\binom{d+k}{k}$ choices of accepted positions suffice because ordinary closure recovers the flat, including at rank zero.
+\par\endgroup
+
+\Case{PC-IDP-01-394}{Proposed proof / Partially Resolved}{A factorial counting constant}
+
+The proposed number of retained colorings is at most $6\cdot14^r r!$ times the crossing count.
+
+\textit{Argument and limits.} The estimate sums over hyperplanes using a negative-binomial series and requires a lower count of crossing colorings for a fixed basis.
+
+\begingroup\sloppy
+\paragraph{Converting the flag estimate into a crossing count.}
+For each hyperplane $T$ fix a basis of size $r-1$. A red subset of $T$ containing this basis has closure $T$ in the full matroid. Neither probe is a loop after contraction and both are in the remaining rank-one direction. It is therefore a crossing coloring, with every element outside $T$ blue. Its closure identifies $T$ uniquely. This disjoint supply of $2^{|T|-r+1}$ colorings per hyperplane can be compared with the encoding sum before summing over hyperplanes.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} The hyperplane bound supplies $12\cdot7^r r!$ times the internal coloring mass. A prescribed rank-$(r-1)$ basis leaves a fraction $2^{1-r}$ of colorings containing it in red. Disjointness of these witnesses across the recovered flats then yields $12\cdot7^r r!2^{r-1}=6\cdot14^r r!$ per crossing.
+\par\endgroup
+
+\Case{PC-IDP-01-395}{Proposed proof / Partially Resolved}{Shortest crossing paths}
+
+Allow either pairing and minimize total length among disjoint crossing path pairs. Each path is induced and an outside vertex has at most three neighbors on it.
+
+\textit{Argument and limits.} A chord or two neighbors more than two steps apart allow a shortcut that leaves the other path untouched.
+
+\begingroup\sloppy
+\paragraph{Shortening one of the two paths.}
+A chord between nonconsecutive vertices of one path shortens it while keeping both endpoints fixed and using no vertex of the second path. Four distinct neighbors of an outside vertex would have first and last indices differing by at least three. Replacing the intervening segment by two edges through that vertex again shortens the total. The argument requires that the extra vertex belong to neither path. A singleton path causes neither obstruction.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} A chord would replace at least two path edges by one. Two neighbors of an exterior vertex at distance at least three on a path would replace that section by two edges without touching the other path. Either change contradicts shortest total length. Thus the neighbors on that path lie in three consecutive positions.
+\par\endgroup
+
+\Case{PC-IDP-01-396}{Proposed proof / Partially Resolved}{Classes incident with a shortest pair}
+
+The proposed count of ordinary edge classes touching the paths is at most $6r$.
+
+\textit{Argument and limits.} Two crossing edges in reverse order allow a tail exchange. Minimality bounds the total separation of their positions by two before counting the classes.
+
+\begingroup\sloppy
+\paragraph{Bounding the edges between the paths.}
+Index the vertices of each path from the first probe. Distinct cross edges with the same sum of endpoint indices have opposite order. Exchanging tails at them skips two subpaths of equal length and uses two new edges. Thus each index gap is at most one. Three cross edges with one sum would give a gap of at least two between the extremes. For $s$ path vertices there are $s-1$ possible sums. Adding the path edges and the exterior incidences gives $6(n-s)+s-2+2(s-1)=6n-3s-4\le6(n-1)$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Count edges between the chosen paths only once. In reverse order, exchanging both tails uses two crossing edges instead of the two skipped subpaths. Minimality bounds the sum of the two gaps by two. This is the restriction preventing a quadratic contribution from all possible pairs across the paths.
+\par\endgroup
+
+\Case{PC-IDP-01-397}{Proposed proof / Partially Resolved}{An exponential graph coloring bound}
+
+The proposed graph preimage count is at most $64^r$ for each selected crossing coloring.
+
+\textit{Argument and limits.} Color the two paths red and other incident edges blue. If the touched classes number at most $6r$ and the outside data are recovered, there are at most $2^{6r}$ choices.
+
+\begingroup\sloppy
+\paragraph{Recovering a graphic preimage.}
+Recover the largest doubly spanned flat in the output and contract it. The tie rule on the uncolored quotient determines the two paths again. All surviving parallel classes were monochromatic in the input, because a mixed class is already doubly spanned. The only erased information is one bit per class touching a path. Restoring those bits and the unchanged internal coloring leaves at most $2^{6r}=64^r$ preimages for any chosen crossing coloring.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} With colors outside the affected classes uniquely recovered, at most $6r$ monochromatic classes remain, each with two choices. Thus at most $2^{6r}=64^r$ preimages are possible. Arbitrary recoloring within a collapsed class would invalidate this multiplication.
+\par\endgroup
+
+\Case{PC-IDP-01-398}{Proposed proof / Partially Resolved}{A Reimer estimate at independence}
+
+The proposed signed coloring sum at $q=1$ lies between zero and $2^{r-1}J$ where $J$ counts crossings.
+
+\textit{Argument and limits.} Use disjoint witnesses for separated nonspanning events and group the remaining colorings by the first hyperplane avoiding both probes. Reimer's inequality applies to the product measure.
+
+\begingroup\sloppy
+\paragraph{Counting at independence.}
+The upper-bound survivors are assigned to the first hyperplane containing the red set and avoiding both probes. If $A\subseteq B\subseteq T$ and an earlier hyperplane contains $B$, it also contains $A$. Thus adjoining a fixed basis of $T$ cannot change the assignment. The image spans $T$ and makes both probes parallel nonloops. Only the original bits on the $r-1$ basis elements are lost. Summing the resulting $2^{r-1}$ preimage bound over all crossing images gives the upper estimate after disjoint occurrence.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} At $q=1$ all complementary colorings have the same weight. Assigning at most $2^{r-1}$ net units per crossing bounds the total above by $2^{r-1}J$. Nonnegativity is a separate step using the product-space disjoint-occurrence inequality. The equal weighting is essential to this application.
+\par\endgroup
+
+\Case{PC-IDP-01-399}{Proposed proof / Partially Resolved}{Separating the minimum weight}
+
+The proposed coefficient ratio in absolute value is bounded by $2^{r-1}+(q^{-r}-1)K$.
+
+\textit{Argument and limits.} Subtract the smallest sample weight, apply the independent estimate to its constant part and bound the difference by the retained coloring count.
+
+\begingroup\sloppy
+\paragraph{Perturbing each rank sum.}
+For a complementary pair the rank sum varies in an interval of length at most $r(E)$. The weight divided by its minimum thus lies in $[1,q^{-r}]$. Subtract the minimum weight term first. The remaining function still depends only on rank sum, so the same involution cancels each discarded pair. At most $KJ$ surviving summands of absolute value at most $q^{-r}-1$ remain in minimum-weight units. The weighted crossing mass is at least $J$ in these units, giving the stated ratio when $J>0$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Divide by the smallest weight. Each normalized weight has form $1+\delta$ for $0\le\delta\le q^{-r}-1$. The constant part costs at most $2^{r-1}J$ and the retained part at most $(q^{-r}-1)KJ$. The normalized denominator is at least $J$. When $J=0$ use cancellation before dividing.
+\par\endgroup
+
+\Case{PC-IDP-01-400}{Proposed proof / Partially Resolved}{Supermodular comparison in the rank interval}
+
+For the rank or dual-rank condition imposed on the enlarged matroid the proposed comparison holds for any finite list of closure indicators.
+
+\textit{Argument and limits.} The rank condition must be preserved at every deletion and contraction in the conditional induction. Marginals remain those of the given indicators.
+
+\begingroup\sloppy
+\paragraph{Passing the rank bound through the reveal process.}
+Delete all unused probes and keep the next revealed ordinary element as one of the two probed elements. Passing to this restriction and then conditioning other elements produces minors of the enlarged matroid. Their ranks and dual ranks cannot increase, since deletion and contraction interchange under duality. Hence either original rank condition supplies the two-probe sign for every marginal in the induction. The product comparison needs this stability for each conditional law, including zero-rank minors.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Moving an observed coordinate to the probe list changes the bookkeeping but does not enlarge the full ground set. Deletion and contraction cannot increase rank, and duality exchanges them. The bound on the enlarged matroid thus persists throughout the conditional induction.
+\par\endgroup
+
+\Case{PC-IDP-01-401}{Proposed proof / Partially Resolved}{Strict closure correlation below one}
+
+In the proposed interval strict positivity is equivalent to a common circuit together with ordinary span of both tests.
+
+\textit{Argument and limits.} For the positive direction the suggested construction extends the ordinary part of a common circuit to a basis and seeks a simultaneous pivotal element.
+
+\begingroup\sloppy
+\paragraph{From a common circuit to strict covariance.}
+Suppose both probes are spanned. Extend the ordinary part of a common circuit to a basis of the ordinary restriction. Since the probes remain in the same component in the restriction to the basis and probes, the two fundamental supports intersect at some basis element $i$. Deleting the other probe, the first probe and $i$ share a circuit, and likewise for the second. In each augmented one-probe experiment the coefficient bound therefore gives strict negative inclusion covariance at positive weights. By the conditional odds identity both conditional span probabilities strictly increase when $i$ is included. In the total covariance decomposition the mean conditional covariance is nonnegative by the minor comparison, and the covariance of the two conditional means is strictly positive since both states of $i$ have positive probability. A constant span indicator or a direct-sum separation instead gives zero.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} An ordinary element is pivotal for a span test precisely if adjoining it changes the probe from unspanned to spanned. To obtain strictness by simultaneous pivotality the two tests must use the same element. Separate spanning witnesses need not have this property, explaining the extra common-circuit hypothesis.
+\par\endgroup
+
+\Case{PC-IDP-01-402}{Proposed proof / Partially Resolved}{Local rank conditions at two-sums}
+
+The proposed comparison persists along arbitrary finite two-sums when every block including its virtual element satisfies the all-weight edge sign.
+
+\textit{Argument and limits.} For probes on one side eliminate the remote network. For separated probes multiply the two determinants with the interface normalization.
+
+\begingroup\sloppy
+\paragraph{Induction on a tree of two-sums.}
+For a pair of tested elements in the same component of the decomposition tree, integrate out a terminal piece without tests by its virtual weight. Positivity for all virtual activities is exactly what permits this substitution. If a tree edge separates the tests, cut there and use the signs for the two smaller trees, each with an interface test. A global common circuit must restrict to a circuit through the corresponding test and interface on each side. Thus if either crossing probability vanishes the direct-component argument applies. Otherwise both local ratios are nonnegative and the product divided by the positive interface factor is nonnegative.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Eliminate a leaf without an exterior probe by its effective virtual activity. For probes on opposite sides use both local comparisons including the virtual element. Positivity of the interface normalization preserves the product sign. Each operation removes a block, so the argument terminates on a finite decomposition.
+\par\endgroup
+
+\Case{PC-IDP-01-403}{Counterexample or obstruction / Partially Resolved}{A failed response bound with three tests}
+
+In a seven-vertex example the proposed coefficient bound has left side 9 and right side 6.
+
+\textit{Argument and limits.} The eight ordinary edges and three probes are specified below. A direct enumeration of all 256 subsets refutes the termwise strengthening.
+
+\begingroup\sloppy
+\paragraph{A list of the contributing masks.}
+Number $04,02,56,46,36,14,26,16$ by bits zero through seven, with bit zero least significant. In a mask identify the endpoints of each selected edge. A pair of probes contributes one exactly when the two unordered endpoint-class pairs coincide and each has cardinality two. The simultaneous left test using the complementary mask for the second factor succeeds at
+\[
+ 21,\ 23,\ 53,\ 55,\ 85,\ 117,\ 149,\ 151,\ 213 .
+\]
+The first right test succeeds at $53,55,117$, and after also identifying $3,4$ the second succeeds at $133,135,197$. These lists can be checked by iterating from zero through $255$, complementing by subtraction from $255$. They refute the proposed pointwise comparison.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The eight ordinary edges give $2^8=256$ ordered choices of the first sample with its complement fixed. The two sums differ by $9-6=3$, refuting the termwise strengthening. Summation with other coefficients at a particular activity vector can compensate this difference.
+\par\endgroup
+
+\Case{PC-IDP-01-404}{Computational study / Partially Resolved}{A finite test of the flag encoding}
+
+The reported computation covers 61749 coefficients, 390272 sample pairs and 195059 encodings on seven instances.
+
+\textit{Argument and limits.} The reconstruction, blocking classes and rank-wise cancellation are tested on that input family. The general preimage estimate needs an argument beyond enumeration.
+
+\begingroup\sloppy
+\paragraph{Two levels of the finite enumeration.}
+For each ordinary coordinate choose exponent zero, one or two. If $s$ exponents equal one there are $2^s$ ordered complementary choices. Over all exponent vectors this gives $3^m$ coefficients and $(1+2+1)^m=4^m$ sample pairs for a ground set of size $m$. Each pair belongs to just one vector. A retained encoding concerns only colorings left after the cancellation step, so its count need not be either of these powers. The reconstruction and cancellation tests measure different assertions on the finite input list.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Reconstruction must compare the decoded coloring with its own input. Rank-sum cancellation can be checked by grouping the sample pairs separately by rank sum and testing the signed sum on each group. This accounts for two different tests on the seven instances. Neither count proves a general preimage bound.
+\par\endgroup
+
+\Case{PC-IDP-01-405}{Proposed proof / Partially Resolved}{A common threshold for mixed and free weights}
+
+Set $c_0=q^5/4$, $\lambda=c_0^{m+1}q^{4m}/(6\cdot8^m)$ and iterate $\delta\mapsto\lambda\delta^{5m}$ from one for $m+1$ steps.
+
+\textit{Argument and limits.} Ordinary coordinates with $\min(w,1/w)$ above the final threshold form the free set. The recursion admits evaluation in logarithms.
+
+\begingroup\sloppy
+\paragraph{Solving the threshold recurrence.}
+For $m\ge1$ let $a=5m$. Then $-\log\delta_j=(-\log\lambda)(a^j-1)/(a-1)$ by summing the geometric series, and $0<\lambda<1$ makes the thresholds strictly decreasing. Any $m$ coordinate distances occupy at most $m$ of the $m+1$ disjoint intervals, even at a threshold because only the right endpoint is included. For an empty interval $(\epsilon,b]$ the interior weights lie between $b$ and $1/b$. Direct substitution gives $3\cdot4^m b^{-2m}\epsilon=c_0^{m+1}q^{4m}b^{3m}/2^{m+1}$, half the lower bound used in the leading term. At $m=0$ direct evaluation suffices.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The recursion solves to $\delta_j=\lambda^{((5m)^j-1)/(5m-1)}$ by summing a geometric progression. Comparing logarithms avoids underflow from repeated powering. A weight exactly on the threshold is extreme because the free condition is strict.
+\par\endgroup
+
+\Case{PC-IDP-01-406}{Proposed proof / Partially Resolved}{A free set of rank three}
+
+For arbitrary $0<q<1$ the proposed mixed-boundary result gives nonpositive inclusion covariance if the free set has rank at most three.
+
+\textit{Argument and limits.} Essential operations reduce to smaller minors across two-separations. The free-set rank bound passes to the local interiors. The rank-three base uses the sum of squares of Zhao and Zhou after simplification.
+
+\begingroup\sloppy
+\paragraph{Why the free-rank condition reaches the terminal piece.}
+At a minimal admissible exterior support every designated operation destroys the common circuit property. Take two-separations until a piece has size at most three or admits no two-separation. In the larger case every deletion and contraction preserves connectedness by the separation argument. Therefore no exterior element remains. The ordinary elements span both probes because a rank deficit would create a separation of order at most two. The rank of this piece is consequently the rank of an interior restriction in a minor, at most three. The rank-three estimate and the product formula return a positive leading ratio before the tail bound is applied.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} For a free subset $F$ disjoint from the contracted set $C$ one has $r_{/C}(F)=r(F\cup C)-r(C)\le r(F)$. Deletion preserves the upper bound as well. This handles inherited free elements, while a new virtual free element needs the separate minor realization.
+\par\endgroup
+
+\Case{PC-IDP-01-407}{Proposed proof / Partially Resolved}{Higher local rank near independence}
+
+For free rank at most $d\ge4$ the proposed condition adds $1-q\le1/(2\sqrt{6d\,14^d d!})$.
+
+\textit{Argument and limits.} The rank bound counts both probes on the terminal minor. The essential-operation argument brings the rank of this minor within the free-rank budget. A uniform positive leading contribution then dominates all terms involving further boundary variables.
+
+\begingroup\sloppy
+\paragraph{A rank budget for the two probes together.}
+In an inseparable terminal piece of size at least four, the probe pair has rank two and the ordinary side has size at least two. Connectivity across this partition is at least two, so $r(E)+2-r(E+e+f)\ge2$. Equality of the two ranks follows. Thus the rank in the determinant estimate is at most $d$, without a loss of two in the small-parameter interval. The resulting ratio bound $1/4$ dominates $c_0^m$ for $m\ge1$. The elementary smaller pieces and positive interface factors handle the remaining cases.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Substitution of $K=6\cdot14^d d!$ gives the endpoint $1/(2\sqrt{6d\,14^d d!})$. The denominator increases with $d$, so this interval works for smaller terminal ranks. The reduction must count both formal probes in the terminal rank before invoking that estimate.
+\par\endgroup
+
+\Case{PC-IDP-01-408}{Proposed proof / Partially Resolved}{Forced choices for an essential crossing}
+
+If every weak deletion and every strong contraction destroys all common circuits, every crossing sample contains all weak and no strong elements.
+
+\textit{Argument and limits.} An omitted weak element would allow deletion without affecting the crossing. A selected strong element could be contracted first. Either contradicts necessity.
+
+\begingroup\sloppy
+\paragraph{Essential operations constrain both colors.}
+If $I(A)=1$, the contraction by $A$ has a circuit consisting of the two probes. Deleting any missing weak element commutes with this contraction and leaves that circuit. For a strong element in $A$, contract it first and then contract the rest of $A$. The same parallel pair results. In either case lifting the two-element circuit supplies a common circuit in the forbidden minor. Thus the support of the crossing sample on exterior elements is forced, though its interior part may vary.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} If a crossing omits a weak element, delete that element before contracting the selected set. The same crossing survives. If it uses a strong element, contract that element first. Both operations contradict essentiality, forcing inclusion of all weak and exclusion of all strong elements.
+\par\endgroup
+
+\Case{PC-IDP-01-409}{Proposed proof / Partially Resolved}{A rank identity across a two-separation}
+
+The proposed virtual-element description subtracts the product of the two interface-span indicators from the sum of the local ranks.
+
+\textit{Argument and limits.} The interface has connectivity one. The local dependence must be realized by an actual minor when a free-rank hypothesis is used.
+
+\begingroup\sloppy
+\paragraph{Constructing the virtual element inside a minor.}
+Choose a basis $C$ for the right restriction modulo the whole left side $L$. Its size is $r(B)-1$ and $r(L\cup C)=r(L)+|C|$. The same rank increment holds over every $A\subseteq L$ by submodularity. Complete $C$ on the right by one element $v$. After contracting $C$ the incremental rank of $v$ over $A$ is $r(A\cup B)-|C|-r(A)=1-\ell(A,B)$. This realizes the required indicator. For a subset $B'$ of the right, the rank correction is one precisely when both local interface indicators are one, giving the product correction.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The ranks on the two sides add unless both sets span the virtual element. In that case the shared contribution of dimension one was counted twice and one is subtracted. In nullity weights the resulting extra factor $q$ occurs precisely on the simultaneous-span event.
+\par\endgroup
+
+\Case{PC-IDP-01-410}{Proposed proof / Partially Resolved}{A ratio for probes on opposite sides}
+
+Across a two-separation put $K=1-(1-q)v_Lu_R$ for interface probabilities. The proposed crossing probability and the ratio $D/P$ each compose by product divided by $K$.
+
+\textit{Argument and limits.} The ratio requires positive crossing probability. Essential operations must be inherited by the corresponding local test.
+
+\begingroup\sloppy
+\paragraph{Expanding the composition numerator.}
+Write $c_L=\mathbb E(XV)-u_Lv_L$ and $c_B=\mathbb E(SY)-u_Bv_B$. With $K=1-hv_Lu_B$ the tilted left mean has numerator $Ku_L+u_B(p_L-hc_L)$, and the right numerator is $Kv_B+v_L(p_B-hc_B)$. Subtract their product from $K$ times the joint numerator in the two-separation formula. Collecting terms gives
+\[
+ K^2 C= p_L c_B+p_B c_L-hc_L c_B-v_Lu_Bp_Lp_B .
+\]
+Thus $K^2(p-hC)=(p_L-hc_L)(p_B-hc_B)$, since $Kp=p_Lp_B$. Dividing by the positive crossing probability gives the asserted ratio.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Averaging the extra factor yields $K=1-(1-q)v_Lu_R\ge q$. With $p'=p_Lp_R/K$ and probability residual $D'_0=D_{0,L}D_{0,R}/K^2$, division by $p'$ gives the product of the local ratios divided by $K$. Both local crossing probabilities must be positive.
+\par\endgroup
+
+\Case{PC-IDP-01-411}{Proposed proof / Partially Resolved}{Eliminating a remote side}
+
+The effective virtual weight is $\alpha/(1-\alpha)$ for remote span probability $\alpha<1$.
+
+\textit{Argument and limits.} A necessary weak or strong operation forces the corresponding virtual behavior. If all remote elements are free the minor realization must preserve the rank bound.
+
+\begingroup\sloppy
+\paragraph{Integrating the remote interface.}
+Under the remote law let its interface be spanned with probability $\alpha$. For a fixed left sample whose interface indicator is $V$, the integrated rank factor is $(1-\alpha)+\alpha q^V$. A single virtual element has total factor $1+wq^V$. Matching the constant and the variable term up to a common multiplier gives $w=\alpha/(1-\alpha)$. Conditioning on its absence and presence matches the two possible remote states also after adjoining either probe. Hence all four cells of the test table have the same multiplier.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} The two remote masses in probability units are $1-\alpha$ and $\alpha$. Extracting $1-\alpha$ gives virtual weight $\alpha/(1-\alpha)$, with the simultaneous-span factor applied by the host. At zero delete the virtual element and at one use the contraction limit.
+\par\endgroup
+
+\Case{PC-IDP-01-412}{Proposed proof / Partially Resolved}{A multiplicative lower bound at essential supports}
+
+The proposed induction gives $D/P\ge(q^5/4)^m$ when a common circuit exists and every external operation is essential.
+
+\textit{Argument and limits.} The base case requires a quantitative rank-three inequality. In a larger inseparable block no external operation may remain essential.
+
+\begingroup\sloppy
+\paragraph{Keeping track of the induction exponent.}
+On opposite sides the interface elements become probes, so the numbers of ordinary elements sum to the original $m$. Consequently $R_L R_B/K\ge c_0^{m_L+m_B}$ since $q\le K\le1$. A same-side split replaces at least two remote ordinary elements by one, giving $c_0^{m'}\ge c_0^m$. Direct components away from the probes cancel. The two-element connected base consists of a parallel pair with ratio one. In a three-element connected piece the circuit case has ratio one and the parallel case ratio at least $q$, both sufficient.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Put $s=q^5/4\in(0,1)$. The product of $s^{m_L}$ and $s^{m_R}$ divided by $K\le1$ is at least $s^m$ when $m_L+m_R\le m$. The virtual elements must therefore be counted using the same convention throughout the reduction.
+\par\endgroup
+
+\Case{PC-IDP-01-413}{Proposed proof / Partially Resolved}{Quantitative use of a rank-three theorem}
+
+For a simple matroid of rank three, distinct probes, positive ordinary weights and $0<q<1$, the decomposition of Zhao and Zhou implies $D\ge q^5P$. If $P>0$, this gives $D/P\ge q^5$.
+
+\textit{Argument and limits.} The argument compares the residual polynomial of degree at most two in $q$ with its value at one and tracks the scaling of the variables.
+
+\begingroup\sloppy
+\paragraph{Tracking the two powers from probe differentiation.}
+In rank three $W(q,qw)=q^3 Z_+(w)$. Differentiating once or twice with respect to the probe weights introduces factors $q$ or $q^2$ on the $W$ side, so $\Delta W=q^4 h D$ in ordinary nullity normalization. The two-copy normalization for ordinary $W$ masses gives $D_W=q^6D$. Hence $q^2\Delta W=hD_W$. The quoted decomposition yields $D_W=q^2h\Delta S+q^3\mathcal R$. Since $\mathcal R$ has nonnegative coefficients and degree at most two in $q$, $\mathcal R(q,x)\ge q^2\mathcal R(1,x)$ at fixed positive $x$. This accounts for all five powers in the ratio estimate.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} For $a_i\ge0$ and $0<q<1$, $\sum_{i=0}^2 a_iq^i\ge q^2\sum_{i=0}^2a_i$. This comparison applies once the cited decomposition supplies nonnegative coefficients. The normalization must account for the other three powers in the proposed $q^5$ estimate.
+\par\endgroup
+
+\Case{PC-IDP-01-414}{Counterexample or obstruction / Partially Resolved}{A rank-four obstruction from the binary matroid}
+
+Use binary columns $1,2,4,8,3,5,9,14$ and test columns $1,14$. With $q=t^2$ and all weights $1/t$ the probes have positive inclusion covariance for sufficiently small $t>0$.
+
+\textit{Argument and limits.} The six ordinary columns have rank four. The example is the classical binary matroid $S_8$, so it cannot be used to disprove a graph connectivity statement.
+
+\begingroup\sloppy
+\paragraph{The four polynomials of the binary counterexample.}
+Multiply each probe cell by $t^4$. In the order $00,10,01,11$, with the first probe the column $1$, the scaled cells are
+\[
+ \begin{aligned}
+ A_{00}=A_{11}&=12+26t+19t^2+6t^3+t^4,\\
+ A_{10}&=8+24t+24t^2+8t^3,\\
+ A_{01}&=16+30t+16t^2+2t^3 .
+ \end{aligned}
+\]
+For each of the $256$ masks start the span at $\{0\}$. When a selected column $v$ lies outside it, double the set by adjoining its bitwise sums modulo two with $v$ and increase the rank by one. Add one at exponent $4+s-2r$ in the relevant cell. At $t=1$ every row polynomial gives $64$ as required. At zero the limiting determinant is $12^2-8\cdot16=16$, so continuity gives strict positive covariance for sufficiently small positive $t$. This limit is taken only after the cell rescaling.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Track the binary span after each insertion by adjoining the translates by the new column. With the first probe listed first, multiplying each of the four state sums by $t^4$ gives $Z'_{00}=Z'_{11}=12+26t+19t^2+6t^3+t^4$, $Z'_{10}=8+24t+24t^2+8t^3$ and $Z'_{01}=16+30t+16t^2+2t^3$. Each evaluates to 64 at one. Their determinant has constant term $144-128=16>0$. Its multiplier on the original determinant is $t^8>0$.
+\par\endgroup
+
+\Case{PC-IDP-01-415}{Computational study / Partially Resolved}{A unique transition for the symmetric binary example}
+
+The transition occurs at the square of a number strictly between $0.34809158$ and $0.34809159$.
+
+\textit{Argument and limits.} The quintic factor below is strictly decreasing for $t>0$ and has opposite signs at the two rational endpoints. The determinant orientation is joint minus product.
+
+\begingroup\sloppy
+\paragraph{Certifying the location in the cluster parameter.}
+The decimal endpoints are integer numerators over $10^8$. Horner evaluation of the quintic can be done with integers by starting at $-1$ and, for coefficient $a_j$ of $t^j$ in decreasing order, multiplying the preceding integer by the numerator and adding $a_j10^{8(5-j)}$. The final integer has the sign of the quintic. Both endpoints lie in $(0,1)$, where the prefactor is positive. The derivative is strictly negative, so the signs determine one transition. Squaring both rational endpoints preserves strict order and brackets the transition in $q$, not in the activity $1/t$.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Application.} Write $Q(t)=16-16t-68t^2-48t^3-11t^4-t^5$. After multiplication by $t^8$ the determinant is $(1-t)(1+t)^2Q(t)$. The derivative of $Q$ is strictly negative for $t>0$. At the lower and upper decimal endpoints the integers $10^{40}Q(t)$ are $7494135454531225063934585651875232$ and $-777647424388369620311844728749799$ respectively. Squaring preserves the strict bracket for $q$.
+\par\endgroup
+
+\Case{PC-IDP-01-416}{Proposed proof / Partially Resolved}{Supermodular comparison with a free-rank budget}
+
+The proposed multivariate closure comparison uses rank preservation after moving a coordinate into the probe list and applying further minors.
+
+\textit{Argument and limits.} With the conditioning hypotheses verified this would transfer the two-probe sign by induction. It is not a general all-weight statement.
+
+\begingroup\sloppy
+\paragraph{The free set after moving a test.}
+Let the original threshold be $\delta(m)$ and the new one $\delta(m')$ with $m'<m$. For $m'\ge1$ the smaller exponent, larger prefactor and fewer iterations of increasing maps on $[0,1]$ give $\delta(m')\ge\delta(m)$. Therefore a surviving element above the new threshold was already free. Deleting unused tests and conditioning can only lower the rank of this surviving free subset. The same pair estimate applies after moving the revealed element to the probe list, and the case of no remaining ordinary elements is immediate. This supplies the minor stability required by the conditional convexity argument.
+\par\endgroup
+
+\begingroup\sloppy
+\textbf{Dependence on the inputs.} Along the conditioning segment every product of two coordinate differences is nonnegative by the ordering of the marginal vectors. The supermodular multilinear extension is therefore convex along it. Averaging the conditional product laws dominates the product law of the averaged marginals. This needs the pair sign after every probe relocation and minor operation.
+\par\endgroup
+
+\section*{Sources and attribution}
+\begin{enumerate}
+\item \href{https://arxiv.org/html/2611.15512v1\#S3}{Zhao and Zhou, rank three} \quad {\small\color{muted}\nolinkurl{arXiv:2611.15512v1#S3}}
+\item \href{https://arxiv.org/pdf/math/0307096\#page=4}{Choe and Wagner, binary example} \quad {\small\color{muted}\nolinkurl{arXiv:math/0307096#page=4}}
+\item \href{https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md}{Steve and Remy Altes} \quad {\small\color{muted}\nolinkurl{github.com} / \nolinkurl{paper.md}}
+\item \href{https://arxiv.org/abs/1105.3862}{van den Berg and Jonasson} \quad {\small\color{muted}\nolinkurl{arXiv:1105.3862}}
+\item \href{https://zenodo.org/records/25149280/files/report_two_port.md}{Lijia Liu, two ports} \quad {\small\color{muted}\textnormal{Zenodo 25149280}}
+\item \href{https://arxiv.org/abs/2507.09520}{Nguyen and Pylyavskyy} \quad {\small\color{muted}\nolinkurl{arXiv:2507.09520}}
+\item \href{https://arxiv.org/html/2610.00549v1\#S6}{Ciceksiz and Ravichandran} \quad {\small\color{muted}\nolinkurl{arXiv:2610.00549v1#S6}}
+\end{enumerate}
+
+\medskip\textbf{Citation.} Yang-Guang Yang, \emph{Closure and inclusion in weighted matroids}, \href{https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/articles/PC-IDP-01-A016}{PC-IDP-01-A016}, version 1.0.0. Text and research data are licensed under CC BY 4.0. Project software is licensed under MIT.
+\end{document}

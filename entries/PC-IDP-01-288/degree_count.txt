@@ -1,0 +1,5 @@
+Budget 14 unmarked 6 labeled 99226312 expanded with six pairs 591762368
+Total 99226312 591762368
+Budget 15 unmarked 6 labeled 1018881414 expanded with six pairs 9744137498
+Budget 15 unmarked 7 labeled 562672600 expanded with six pairs 2285606680
+Total 1581554014 12029744178

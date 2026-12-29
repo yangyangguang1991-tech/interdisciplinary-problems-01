@@ -1,0 +1,52 @@
+{
+  "id": "PC-IDP-01-353",
+  "title": "Finite component frequencies",
+  "type": "Proposed proof",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Probability theory"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Proof Proposed"
+  ],
+  "summary": "The proposed limiting fraction in components of size $k$ is $(q/\\rho)e^{-ak}(ak)^{k-1}/k!$ with $\\rho=q/[1-(1-q)\\theta]$ and $a=c/\\rho$. The finite masses sum to $1-\\theta$ by the Poisson extinction equation. Bipartite refinements require tracking the root side.",
+  "sources": [
+    {
+      "name": "Bollobas, Grimmett and Janson",
+      "identifier": "DOI:10.1007/BF01213683",
+      "url": "https://doi.org/10.1007/BF01213683"
+    },
+    {
+      "name": "Complete-graph benchmark",
+      "identifier": "www.statslab.cam.ac.uk / USmeanf.pdf",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf"
+    },
+    {
+      "name": "Large deviations for the mean-field law",
+      "identifier": "arXiv:2201.05485",
+      "url": "https://arxiv.org/abs/2201.05485"
+    },
+    {
+      "name": "Fixed-degree local convergence",
+      "identifier": "arXiv:2612.19358",
+      "url": "https://arxiv.org/abs/2612.19358"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O015"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F015"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

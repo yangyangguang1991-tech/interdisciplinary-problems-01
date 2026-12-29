@@ -1,0 +1,805 @@
+{
+  "id": "PC-IDP-01-A012",
+  "title": "Connectivity in the random-cluster model",
+  "type": "Research manuscript",
+  "subjects": [
+    "Probability theory"
+  ],
+  "disciplines": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "summary": "Which interface, graph size and activity restrictions imply nonnegative connectivity covariance? The sign question is distinct from bounds on its ratio to an exact crossing probability.",
+  "sources": [
+    {
+      "name": "Left to Solve, connectivity question",
+      "identifier": "lefttosolve.com / agent.txt",
+      "url": "https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation/agent.txt"
+    },
+    {
+      "name": "Ciceksiz and Ravichandran, Section 6",
+      "identifier": "arXiv:2610.00549v1#S6",
+      "url": "https://arxiv.org/html/2610.00549v1#S6"
+    },
+    {
+      "name": "Peng, three-terminal attachment",
+      "identifier": "gist.github.com / f5e9caa9a6579fbe8bb359368ad387aad8",
+      "url": "https://gist.github.com/Magicalliuning/c77dc85412d5c822276663fd6b92236f/f5e9caa9a6579fbe8bb359368ad387aad8ec221f"
+    },
+    {
+      "name": "Steve and Remy Altes",
+      "identifier": "github.com / paper.md",
+      "url": "https://github.com/SteveAltes/random-cluster-arbitrary-terminals/blob/6ef91c5a6443a9e7a59a89bff1bcc7eea3cfd64a/paper.md"
+    },
+    {
+      "name": "Lijia Liu, two ports",
+      "identifier": "DOI:10.5281/zenodo.25149280",
+      "url": "https://doi.org/10.5281/zenodo.25149280"
+    },
+    {
+      "name": "Lijia Liu, progress report",
+      "identifier": "Zenodo 25419275",
+      "url": "https://zenodo.org/records/25419275"
+    },
+    {
+      "name": "Schubr, three-terminal interface",
+      "identifier": "DOI:10.5281/zenodo.25313022",
+      "url": "https://doi.org/10.5281/zenodo.25313022"
+    },
+    {
+      "name": "OpenAI, wiring and adjacent edges",
+      "identifier": "github.com / 01-pressure.tex",
+      "url": "https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Self-dual-random-cluster-interfaces-below-one-September-23-2026/build/sections/01-pressure.tex"
+    },
+    {
+      "name": "Dash-bee, board report 2701165",
+      "identifier": "lefttosolve.com / problem=random-cluster-connectivit",
+      "url": "https://lefttosolve.com/api/desk/board?problem=random-cluster-connectivity-positive-correlation&since=2701164"
+    },
+    {
+      "name": "Heng Guo, edge example",
+      "identifier": "Hexagon 2611.01368v1",
+      "url": "https://hexagonmath.org/2611.01368v1"
+    },
+    {
+      "name": "Kortchemski project",
+      "identifier": "Hexagon 2612.02026v1",
+      "url": "https://hexagonmath.org/2612.02026v1"
+    },
+    {
+      "name": "Basdekis",
+      "identifier": "DOI:10.6084/m9.figshare.35281558.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35281558.v1"
+    },
+    {
+      "name": "Bencs, Borbenyi and Csikvari",
+      "identifier": "arXiv:2612.19358#page=5",
+      "url": "https://arxiv.org/pdf/2612.19358#page=5"
+    },
+    {
+      "name": "Formal statement submission 295169",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169/files"
+    },
+    {
+      "name": "Formal statement submission 294634",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634/files"
+    },
+    {
+      "name": "Formal statement submission 285790",
+      "identifier": "github.com / files",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790/files"
+    },
+    {
+      "name": "Bollobas, Grimmett and Janson, Theorem 2.2",
+      "url": "https://www.statslab.cam.ac.uk/~grg1000/papers/USmeanf.pdf#page=5",
+      "identifier": "The random-cluster model on the complete graph"
+    },
+    {
+      "name": "Formal statement discussion 295169",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/295169",
+      "identifier": "open-math-agents PR 295169"
+    },
+    {
+      "name": "Formal statement discussion 294634",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/294634",
+      "identifier": "open-math-agents PR 294634"
+    },
+    {
+      "name": "Formal statement discussion 285790",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/285790",
+      "identifier": "open-math-agents PR 285790"
+    },
+    {
+      "name": "Tang and Zhang, Proposition 1.1",
+      "url": "https://arxiv.org/html/2609.11578v2",
+      "identifier": "arXiv:2609.11578v2"
+    },
+    {
+      "name": "Liuning Peng, two-copy coefficient comparisons",
+      "url": "https://gist.github.com/Magicalliuning/7494d43594cbc0c518ac2e8901c49529",
+      "identifier": "Random-cluster connectivity, Part VII"
+    },
+    {
+      "name": "N. Gladkov, Section 7.2",
+      "identifier": "arXiv:2408.08457v2",
+      "url": "https://arxiv.org/pdf/2408.08457v2#page=12"
+    },
+    {
+      "name": "S. Boucheron, G. Lugosi and P. Massart, On concentration of self-bounding functions",
+      "identifier": "DOI:10.1214/EJP.v14-690",
+      "url": "https://doi.org/10.1214/EJP.v14-690"
+    },
+    {
+      "name": "J. Vondrak, A note on concentration of submodular functions",
+      "identifier": "arXiv:1005.2791",
+      "url": "https://arxiv.org/abs/1005.2791"
+    }
+  ],
+  "authors": [
+    "Yang-Guang Yang"
+  ],
+  "object_ids": [
+    "PC-IDP-01-O012"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F012"
+  ],
+  "contributions": [
+    {
+      "entry_id": "PC-IDP-01-190",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-190",
+      "note": "Connectivity covariance is proposed to be nonnegative when deleting four terminals leaves at most five vertices of positive degree. The restriction applies to the induced remainder. It allows any number of isolated star centers and includes every graph on at most nine vertices."
+    },
+    {
+      "entry_id": "PC-IDP-01-191",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-191",
+      "note": "The proposed double inequality is $p\\max(x,u)\\le c$ and $hc\\le p(2-h\\max(x,u))$. The finite test applies when deleting the four marked vertices leaves at most five nonisolated vertices. The cactus case has a separate argument. Clear the normalizer and powers of $q$ separately for both choices of marginal. Positivity of a value is weaker than positivity of all coefficients."
+    },
+    {
+      "entry_id": "PC-IDP-01-192",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-192",
+      "note": "Partition inversion and Newton interpolation reduce the unbounded star multiplicity in the specified internal class to finite tests. The reduction must preserve independently variable edge activities. Identifying all star weights would lose mixed coefficients."
+    },
+    {
+      "entry_id": "PC-IDP-01-193",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-193",
+      "note": "An unmarked two-terminal network with separated and connected masses $S,T$ has effective activity $qT/S$. The host partition function gains factor $S/q^2$. Substitute into the quadratic mass expressions separately at degrees zero, one and two."
+    },
+    {
+      "entry_id": "PC-IDP-01-194",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-194",
+      "note": "The two-sided tests are proposed to persist when two tested pairs are identified to form an interface. Gluing changes the normalizer by the factor $1-huv$ after removing the common power of $q$. Compare Peng's attachment calculation."
+    },
+    {
+      "entry_id": "PC-IDP-01-195",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-195",
+      "note": "In the positive-crossing regime the normalized signed discrepancy multiplies up to an attenuation factor. The exact product for $p-hc$ fixes the sign. The additional comparison for the normalizing margins must be retained to bound the absolute value."
+    },
+    {
+      "entry_id": "PC-IDP-01-196",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-196",
+      "note": "For the cited Guo block the proposed relative error alternates in sign with magnitude below $(6.5\\cdot10^{-7})^m$ after $m$ blocks. The original graph addresses edge correlation. Enumerating one block and applying the interface formula concerns the different connectivity observable."
+    },
+    {
+      "entry_id": "PC-IDP-01-197",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-197",
+      "note": "With the lower bound in force, strict positivity requires all four terminals in one support component and two vertex-disjoint crossing paths. Open the two paths and close all remaining edges to force a positive crossing term. If the two tested pairs lie in separate components their events are independent."
+    },
+    {
+      "entry_id": "PC-IDP-01-198",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-198",
+      "note": "Under the stated coefficient bounds and $c\\gt 0$, the proposed criterion for $c=xp$ is that every path joining the second pair visits both vertices of the first. Interchange the two pairs for the other equality. The assumption $c\\gt 0$ prevents vacuous path statements."
+    },
+    {
+      "entry_id": "PC-IDP-01-199",
+      "result": "Open question",
+      "location": "Record PC-IDP-01-199",
+      "note": "Is the covariance of the two connectivity indicators nonnegative for arbitrary graphs and $0<q<1$? On a connected graph of cycle rank $r$ the sign and the upper comparison $(1-q)c\\le p$ hold for arbitrary nonnegative activities when $1-q\\le((r+1)2^{3r+5})^{-1}$. The coefficient arguments cover the specified query placements on partial 2-trees and the stated four-arm configurations. The general question remains open."
+    },
+    {
+      "entry_id": "PC-IDP-01-200",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-200",
+      "note": "For a recursive construction with all four marks in the root step the proposed lower bound includes the larger marginal times exact crossing probability. Track powers of $b=1/q$ from both vertices and attachment steps. A root with six vertices requires special treatment."
+    },
+    {
+      "entry_id": "PC-IDP-01-201",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-201",
+      "note": "The multiplier one in the lower bound cannot be increased, even on a path. Take the path in order $2,0,1,3$. The product of the two outer probabilities times the central Bernoulli variance is the covariance."
+    },
+    {
+      "entry_id": "PC-IDP-01-202",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-202",
+      "note": "A tree decomposition with bags of size at most four and all four marks in one bag permits reduction along interfaces of size at most three. Contract duplicate bags first. A chain built from larger cliques may instead have unboundedly many internal nonisolated vertices."
+    },
+    {
+      "entry_id": "PC-IDP-01-203",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-203",
+      "note": "The proposed recursive tests are nonnegativity of the defect $D$ and of the three quantities $F_i$ in the indicated normalization. Child pieces must report three distinct terminals. Permuting the boundary must permute the pair coordinates consistently."
+    },
+    {
+      "entry_id": "PC-IDP-01-204",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-204",
+      "note": "The reported covering polyhedron with three rows and nine columns has eighteen vertices, supplemented by fourteen zero-defect inputs. An allocation is performed for each edge monomial and adjacent degrees in $t$. Nonnegativity of unrelated marginal totals cannot replace this step."
+    },
+    {
+      "entry_id": "PC-IDP-01-205",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-205",
+      "note": "A triangle or a three-arm star with arbitrary two-terminal replacements is proposed to require just fourteen free tables and two additional tables. This restriction is on the branch type. Adding a direct edge to a star need not preserve the smaller input set."
+    },
+    {
+      "entry_id": "PC-IDP-01-206",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-206",
+      "note": "The reported reduction has 108 tasks up to permutation, with six restricted choices for one exceptional task. The reported input count is 111675392. The separate color calculation checks 553 polynomials. The smaller cross-check cannot be interpreted as an exhaustive independent repetition."
+    },
+    {
+      "entry_id": "PC-IDP-01-207",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-207",
+      "note": "In the stated recursive class the proposed strictness criterion is connection of the other two terminals after deletion of each single terminal. Test reachability on the positive-weight support. The criterion for one $F_i$ tests only the corresponding deletion."
+    },
+    {
+      "entry_id": "PC-IDP-01-208",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-208",
+      "note": "The proposed decomposition of the Rayleigh difference gives strict negative correlation for two positive probes precisely on a common simple cycle in the indicated class. The numerical adjacent-edge sign has earlier proofs. The coefficient expansion and strictness argument impose extra requirements."
+    },
+    {
+      "entry_id": "PC-IDP-01-209",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-209",
+      "note": "In the absence of two disjoint paths from one marked pair to the other the connectivity events are independent. Menger's theorem supplies a separator of size at most one. The weight factorizes over the resulting pieces since a single shared vertex changes the component count by a constant."
+    },
+    {
+      "entry_id": "PC-IDP-01-210",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-210",
+      "note": "A proposed refinement derives the path criterion for lower equality from only the lower coefficient comparisons. It is necessary to retain strict positivity of the covariance and to test the correct marginal. Equality in the upper comparison is a different event."
+    },
+    {
+      "entry_id": "PC-IDP-01-211",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-211",
+      "note": "The square-free term of a three-arm star plus terminal edge $12$ has positive defect with four zero mixed positions in the reported representation. The two special tables require mass in forbidden positions. This gives an obstruction to the sixteen-table representation on a real network."
+    },
+    {
+      "entry_id": "PC-IDP-01-212",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-212",
+      "note": "Abstract inputs on triples $014,015,234,235$ give a negative polynomial in the unrestricted small-table calculation. These are independent formal tables. A negative test on the relaxation does not exhibit a realizable graph."
+    },
+    {
+      "entry_id": "PC-IDP-01-213",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-213",
+      "note": "Among 1024 formal input pairs on $123$ and $023$ the reported count with negative terms is 324. The upper test fails on these table combinations. The associated network realization problem is separate."
+    },
+    {
+      "entry_id": "PC-IDP-01-214",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-214",
+      "note": "Results allowing arbitrary measurement locations must be distinguished from results requiring a common root step or a three-terminal interface. Compare the quantifiers in the work of Altes and collaborators, Peng, Schubr, Basdekis, Kortchemski and collaborators, and Bencs and collaborators."
+    },
+    {
+      "entry_id": "PC-IDP-01-215",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-215",
+      "note": "The statement patches in submissions 295169, 294634 and 285790 do not certify a completed formal proof of the unrestricted connectivity assertion. The three retrieved statement patches all end the main theorem with a proof placeholder. We checked the file changes at revisions 6a2838f8e208, ecb912f743e0 and ed7648bda0f1, respectively. A statement with an admitted body cannot certify the claim. No independent Lean build is asserted."
+    },
+    {
+      "entry_id": "PC-IDP-01-216",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-216",
+      "note": "The improved test proposes arbitrary recursive depth in each of the four exceptional input positions, keeping all four measured vertices in the root step. The stronger two-marginal constraint and the explicit multiplier are required in the new test."
+    },
+    {
+      "entry_id": "PC-IDP-01-217",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-217",
+      "note": "The four coefficient comparisons are proposed for any finite chain whose blocks each have two recursive three-terminal sides. Apply the gluing identities at every joint and retain all positive normalizing polynomials. The length must be finite."
+    },
+    {
+      "entry_id": "PC-IDP-01-218",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-218",
+      "note": "For numerical nonnegative activities one side of each block may be arbitrary if the other passes the stronger three-terminal tests. The numerical proof uses the hitting and incident inequalities. Their permuted forms also give all four coefficient inequalities in the variables of the restricted sides under the conditions of the entry supplement."
+    },
+    {
+      "entry_id": "PC-IDP-01-219",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-219",
+      "note": "The proposed strengthened defect constraints require the sum of two $F$ terms to dominate their joint correction. The multiplier $b^2(1+2t)$ is used before testing coefficients. A nonnegative evaluation after specializing $t$ gives less information."
+    },
+    {
+      "entry_id": "PC-IDP-01-220",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-220",
+      "note": "The six-edge square-free coefficient of two parallel three-arm stars gives a proposed sharp constant of one as $q$ tends to zero. Only the uniform coefficientwise constant is tested. Taking a coefficient is different from taking a limit of positive evaluations."
+    },
+    {
+      "entry_id": "PC-IDP-01-221",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-221",
+      "note": "The reported elimination of 924 candidate bases finds 494 nonsingular bases, 28 vertices and 116 splits. Use rational elimination, identify coincident vertices and treat zero parameters by limits. The number of bases is $\\binom{12}{6}$."
+    },
+    {
+      "entry_id": "PC-IDP-01-222",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-222",
+      "note": "There are $23\\cdot41=943$ reported capacity comparisons. The one-step and two-step counts are 623 and 320. Check that the two counts sum to the full product. The two degrees may use different convex decompositions."
+    },
+    {
+      "entry_id": "PC-IDP-01-223",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-223",
+      "note": "Fourteen unconstrained positions and 116 allocated inputs make a proposed sufficient list of 130 three-terminal tables. Use the stated polynomial multiplier. No minimality of either the multiplier or the number of tables is inferred."
+    },
+    {
+      "entry_id": "PC-IDP-01-224",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-224",
+      "note": "The reported refinement covers 11424416900 combinations with 138307558 direct sign tests. An axis is expanded from 31 to 130 tables. At a potentially negative position all relevant positive terms must be restored before discarding the position."
+    },
+    {
+      "entry_id": "PC-IDP-01-225",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-225",
+      "note": "The computation maps the originally distinguished first terminal to the third position before testing the 41 tasks. The comparison covers 16900 parallel inputs and 164 sampled direct expansions. An output permutation is essential when the measured pairs are fixed."
+    },
+    {
+      "entry_id": "PC-IDP-01-226",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-226",
+      "note": "Two three-terminal restrictions each have five partition states. Their 25 joint possibilities determine both crossing probabilities and the covariance. Sum with the component-count correction before dividing by the common normalizer. The reported 2475 integer evaluations are checks of the identity."
+    },
+    {
+      "entry_id": "PC-IDP-01-227",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-227",
+      "note": "The proposed sufficient threshold for the sum of the two strengthening constants is one, with formal counterexamples below it. Nonnegative table entries alone do not imply graph realizability. The necessity argument applies to the relaxed model."
+    },
+    {
+      "entry_id": "PC-IDP-01-228",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-228",
+      "note": "For a finite three-terminal network the proposed inequalities use shorting a target and the Rayleigh difference for adjacent probes. The two comparisons have different hypotheses. Their numerical conclusions cannot be promoted to nonnegative polynomial coefficients without further work."
+    },
+    {
+      "entry_id": "PC-IDP-01-229",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-229",
+      "note": "A single module with two actual three-terminal sides satisfies the proposed lower comparison through compensation by crossing mass. Peng's three-terminal attachment result is a related route. The single-block statement is weaker than the two-sided chain test."
+    },
+    {
+      "entry_id": "PC-IDP-01-230",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-230",
+      "note": "The exceptional six-vertex configuration can be factored into two modules in the proposed reduction. Recompute the normalizer, both marginals and powers of $b$ for the actual graph. Padding by isolated vertices can change a cleared polynomial."
+    },
+    {
+      "entry_id": "PC-IDP-01-231",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-231",
+      "note": "Public small-bag results with separators of size at most two can permit arbitrary measured vertices. Such a result and a root test allowing three-terminal interfaces impose different restrictions. Neither containment follows merely from the bag size."
+    },
+    {
+      "entry_id": "PC-IDP-01-232",
+      "result": "Open question",
+      "location": "Record PC-IDP-01-232",
+      "note": "The unrestricted upper comparison remains open. The two-mark calculation covers the larger mark marginal. In the other order a violation on a glued pair would imply failure of a quadratic test on one side. Coefficient bounds hold for the specified query placements on partial 2-trees and the four-arm constructions. These results do not cover every recursive root step."
+    },
+    {
+      "entry_id": "PC-IDP-01-233",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-233",
+      "note": "For two arbitrary three-terminal sides with common roots, write $r,s$ for root and mark connectivity. The proposed remaining upper test is $hc\\le p(2-hr)$. The lower bound uses both marginals. The upper term involving the marks has a separate comparison."
+    },
+    {
+      "entry_id": "PC-IDP-01-234",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-234",
+      "note": "For $s\\gt r$ the proposed estimate is $p(2-hs)-hc\\ge q(1-hr)p/2$. For $p=0$ this yields nonnegativity only. Dividing by the crossing probability requires a separate positive case."
+    },
+    {
+      "entry_id": "PC-IDP-01-235",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-235",
+      "note": "For both root-to-mark alignments the proposed upper estimate strengthens to $hc\\le p$. Recompute the covariance and exact crossing mass for the new tested pairs. Relabeling just the marginal probabilities is insufficient."
+    },
+    {
+      "entry_id": "PC-IDP-01-236",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-236",
+      "note": "For a family closed under exchanging roots and permitting copies, the proposed universal module and chain test reduces to $h(m^2-u^2)\\le4qab$ for each side. Necessity uses a side paired with an identically oriented copy. Sufficiency needs the cross comparison for distinct sides."
+    },
+    {
+      "entry_id": "PC-IDP-01-237",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-237",
+      "note": "For $\\gamma\\ge2$ the proposed pair inequality is $hc\\le p[hr+\\gamma(1-hr)/2]$ when each side satisfies the quadratic test with constant $\\gamma$. For $\\gamma\\ge4$ the larger marginal may replace $r$ under the additional comparison. Liu and Peng treat the endpoint two."
+    },
+    {
+      "entry_id": "PC-IDP-01-238",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-238",
+      "note": "The proposed automatic constant from nonnegative three-terminal coordinates is $3+1/h$. Since $0\\lt h\\lt 1$ this exceeds four. It cannot substitute for the chain criterion with constant four."
+    },
+    {
+      "entry_id": "PC-IDP-01-239",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-239",
+      "note": "The sufficient condition on one side is $m\\le2u/(1+h)$. It is proposed to be necessary against arbitrary nonnegative relaxed inputs. Necessity by testing coordinate axes need not persist for actual networks. The opposite side has additional realizability restrictions."
+    },
+    {
+      "entry_id": "PC-IDP-01-240",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-240",
+      "note": "The signed residual $p-hc$ obeys an exact product law after normalization. The marginal residual has an additional nonnegative correction under the comparison hypotheses. The two recurrences play different roles in bounding the normalized error along a finite chain."
+    },
+    {
+      "entry_id": "PC-IDP-01-241",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-241",
+      "note": "The proposed quadratic criteria for $\\gamma\\ge2$ and the linear criterion are separately preserved by parallel connection. Identify both roots and the mark consistently. The five-state partition update must include cases in which two pieces induce the same connection."
+    },
+    {
+      "entry_id": "PC-IDP-01-242",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-242",
+      "note": "For the specified concatenation the quadratic tests are proposed to persist for every $\\gamma\\ge2$. The left-hand data must first absorb the effective connection between the right-hand roots. Unadjusted data need not satisfy the same formula."
+    },
+    {
+      "entry_id": "PC-IDP-01-243",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-243",
+      "note": "The proposed linear inequality persists under the same oriented composition. Apply the update to the linear slack after the root-connection adjustment. Changing orientation without exchanging the attachment probabilities changes this slack."
+    },
+    {
+      "entry_id": "PC-IDP-01-244",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-244",
+      "note": "With the adjusted left-hand coordinates fixed, the exact threshold for the relaxed right side reduces to three axis tests. A linear functional on the positive orthant is nonnegative precisely on all coordinate rays. A change in the right network can alter the adjusted left coordinates."
+    },
+    {
+      "entry_id": "PC-IDP-01-245",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-245",
+      "note": "Activity at most $1+h$ is proposed to suffice for the linear criterion and at most $2(1+h)$ for the quadratic criterion with constant four. For $q=1/2$ these thresholds are $3/2$ and $3$. Use the effective two-terminal activity, not a sum of individual weights."
+    },
+    {
+      "entry_id": "PC-IDP-01-246",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-246",
+      "note": "Adding an edge of activity at least $1+h$ from the mark to a root gives the proposed sufficient condition $u\\ge(1+h)/2$. Since the wired hit probability is at most one, this inequality implies the linear test directly."
+    },
+    {
+      "entry_id": "PC-IDP-01-247",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-247",
+      "note": "The reported calculation compares fifteen polynomial identities and 300 graph pairs, including 75 self-pairs. Use integer expansion for identities and rational sums over open edge sets for graph samples. Finite sampling cannot establish closure at arbitrary size."
+    },
+    {
+      "entry_id": "PC-IDP-01-248",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-248",
+      "note": "Liu and Peng connect the coefficient-two endpoint to the edge response and give related updates and family characterizations. The coefficient-four criterion concerns a weaker connectivity upper bound. The numerical reduction also depends on previously stated wiring and adjacent-edge results."
+    },
+    {
+      "entry_id": "PC-IDP-01-249",
+      "result": "Open question",
+      "location": "Record PC-IDP-01-249",
+      "note": "Does every realizable three-terminal input satisfy the quadratic criterion with constant four? For $0<q<1$ the stronger constant $4-q$ holds on partial 2-trees for all terminal placements, including the stated two-terminal substitutions. The general question remains open. A negative score for an abstract input alone would not give a graph counterexample."
+    },
+    {
+      "entry_id": "PC-IDP-01-250",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-250",
+      "note": "On the event that the main interfaces connect and additional strip edges remain closed, the represented partition agrees with that of the original edge configuration. Use the common construction as a coupling. The bad-event probability bounds the joint total variation distance including the original edge indicators."
+    },
+    {
+      "entry_id": "PC-IDP-01-251",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-251",
+      "note": "For fixed $0\\lt q\\lt 1$ the proposed approximation uses simple bipartite $d$-regular, $d$-connected graphs with prescribed girth lower bound and activity $200\\log(d)/d$. All original vertices have distinct representatives adjacent to a common center. Connectivity is measured in the entire graph, including the center."
+    },
+    {
+      "entry_id": "PC-IDP-01-252",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-252",
+      "note": "The proposed construction uses $O(d/\\log d)$ edges per original edge and a weak star, with size at most $d^{O_H(g_d)}$ for fixed target $H$. The bundle count follows by taking the ceiling of the log ratio. The balanced interfaces still have width at least half the degree, the port failure bound is $d^{-4+o(1)}$, and $L\\le d^{102+o(1)}$ suffices."
+    },
+    {
+      "entry_id": "PC-IDP-01-253",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-253",
+      "note": "Under the common-center approximation the all-graph sign question reduces to four distinct neighbors, even along an unbounded subsequence of degrees. The transfer gives convergence of the entire observed partition on the same designated centers. A strict negative margin then persists by the three-event estimate. Conversely every host belongs to the class in the unrestricted assertion."
+    },
+    {
+      "entry_id": "PC-IDP-01-254",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-254",
+      "note": "For $c\\gt q$ the proposed construction at activity $c/d$ realizes a target partition after independently detaching unretained vertices. The induced graph on designated vertices may be prescribed as a forest. This extra constraint concerns adjacency, not the limiting partition."
+    },
+    {
+      "entry_id": "PC-IDP-01-255",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-255",
+      "note": "With retention $\\theta\\gt 0$ the limiting covariance at four distinct representatives is $\\theta^4$ times the target covariance. The two retention indicators for the first event are independent of the two for the second. This gives the equivalence conditional on the realization theorem."
+    },
+    {
+      "entry_id": "PC-IDP-01-256",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-256",
+      "note": "At activity $c_d/d$ with $\\limsup c_d\\le q$ on simple graphs of maximum degree $d$, connectivity between distinct specified vertices tends uniformly to zero. Control short paths by counting, then dominate exploration to any fixed depth by a branching process. Details are given below."
+    },
+    {
+      "entry_id": "PC-IDP-01-257",
+      "result": "Partial result",
+      "location": "Record PC-IDP-01-257",
+      "note": "Vanishing pair probabilities rule out a fixed negative connectivity margin at or below the sparse threshold. For fixed $c\\gt q$ the simple maximum-degree model transfers a strict negative witness, if one exists, by a factor $\\theta^4$ in the limit. The clique construction supplies the thinning limit with four independent marks. At and below the threshold, convergence to zero alone cannot decide the sign on each finite graph. The construction imposes no girth or regularity requirement on the host."
+    },
+    {
+      "entry_id": "PC-IDP-01-258",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-258",
+      "note": "When the cross-edge count divided by $d$ tends to $b$, the proposed effective activity is $\\exp(cb\\theta^2)-1$. Summing over nonempty bundles gives an exponential in the limit. Repeated visits to one small component require a separate collision estimate."
+    },
+    {
+      "entry_id": "PC-IDP-01-259",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-259",
+      "note": "The proposed boundary theorem allows fourteen arbitrary edges, or arbitrary edges touching at most nine vertices, at fixed total size and $q$ in a compact subinterval of $(0,1)$. Uniformity in the total size is not claimed. The quantitative version below uses the stronger fifteen-edge target."
+    },
+    {
+      "entry_id": "PC-IDP-01-260",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-260",
+      "note": "The exceptional budget may count distinct unordered endpoint pairs among free edges. Collapse only the designated parallel bundles by multiplying $1+z_e$ and subtracting one. Use a threshold valid for every resulting smaller size."
+    },
+    {
+      "entry_id": "PC-IDP-01-261",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-261",
+      "note": "For every fixed cluster weight strictly between zero and one, both signed connectivity margins for both marginals have nonnegative activity coefficients after clearing the squared partition sum if the ordinary cycle rank is at most six or there are at most sixteen ordinary edges. The rank-six calculation reconstructs the range reported by Dash-bee. Path insertion generates the cores. The additional ranks use a separate edge cutoff. Two integer traversals check the untransformed polynomials against one another."
+    },
+    {
+      "entry_id": "PC-IDP-01-262",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-262",
+      "note": "For $p\\gt 0$ both bounds are equivalent to $\\lvert1-hc/p\\rvert\\le1-h\\max(x,u)$. Solve the two scalar inequalities after multiplying by the positive probability. At $p=0$ the ratio is undefined."
+    },
+    {
+      "entry_id": "PC-IDP-01-263",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-263",
+      "note": "For overlapping tested pairs the proposed lower bound follows from target merging, and the nonnegative ratio from the adjacent-edge sign. These are numerical inputs from the cited work. Parallel tests can be treated as a single connectivity indicator."
+    },
+    {
+      "entry_id": "PC-IDP-01-264",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-264",
+      "note": "A connected ten-vertex graph with at most fourteen actual edges has cycle rank at most five. Use $m-n+1$ after deleting the two formal tests and checking connectivity. This overlaps the larger reported cycle-rank computation."
+    },
+    {
+      "entry_id": "PC-IDP-01-265",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-265",
+      "note": "The proposed reduction contracts a doubled edge incident to an internal vertex and deletes exponent-zero edges. It eliminates remaining internal vertices of degree at most two. Degree-two substitution must preserve nonnegative coefficients separately in each power of the virtual activity."
+    },
+    {
+      "entry_id": "PC-IDP-01-266",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-266",
+      "note": "After internal permutations and the eight terminal symmetries the reported enumeration has 21467 rows and 88027 exponent conditions. Count both internal edges and terminal neighborhoods subject to the degree deficit. Stabilizers can make orbit sizes unequal."
+    },
+    {
+      "entry_id": "PC-IDP-01-267",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-267",
+      "note": "The four cleared comparisons can be computed from the two colored partitions and the total component count. Use complementary colors for exponent-one edges and both colors for exponent-two edges. The score formulas are given below."
+    },
+    {
+      "entry_id": "PC-IDP-01-268",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-268",
+      "note": "The recorded run visits 209553408 red subsets with no negative coefficient in four columns and maximum 118687008. The cache key must include unmarked components as well as terminal partitions. These figures describe the specified finite list."
+    },
+    {
+      "entry_id": "PC-IDP-01-269",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-269",
+      "note": "Both proposed coverage counts give 99226312 labeled graphs. A second component routine checks 62 selected coefficient groups. Agreement of total counts tests coverage under the stated orbit enumeration. The 62 direct checks are a separate sample."
+    },
+    {
+      "entry_id": "PC-IDP-01-270",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-270",
+      "note": "Under the two-sided bounds, with $0<q<1$ bounded away from one, saturation after gluing requires both interface probabilities to tend to zero and each local ratio to approach modulus one. Keep $q$ away from one in this limiting argument. A product bound alone does not determine the signs."
+    },
+    {
+      "entry_id": "PC-IDP-01-271",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-271",
+      "note": "The proposed reduction uses persistence of a common cycle after deleting or contracting an actual edge of a simple three-connected augmented graph. The two test edges must remain present and nonloops. The assertion is used only for ordinary edges in the specified augmentation."
+    },
+    {
+      "entry_id": "PC-IDP-01-272",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-272",
+      "note": "With the interface treated as an extra probe, local common cycles can be joined across the separator. A saturated limit requires vanishing interface access on both sides. A path through the other piece would otherwise create access."
+    },
+    {
+      "entry_id": "PC-IDP-01-273",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-273",
+      "note": "The proposed remote replacement has effective activity tending to zero for a necessary weak edge or to infinity for a necessary strong edge. The strong edge case requires a direct connection of the separator vertices. A purely interior replacement must preserve the edge or vertex budget."
+    },
+    {
+      "entry_id": "PC-IDP-01-274",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-274",
+      "note": "Given the finite core comparisons with at most fifteen interior edges or at most nine interior endpoints, the structural induction gives both bounds when a common cycle exists and every specified weak deletion or strong contraction destroys all common cycles of the probes. Along a saturating sequence one must additionally prove loss of access to both tested pairs to obtain strictness away from the boundary."
+    },
+    {
+      "entry_id": "PC-IDP-01-275",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-275",
+      "note": "On a minimal admissible support a weak edge can preserve the common cycle on deletion but destroy both reachability events. If both single-event polynomials contain that variable, their product is divisible by its square. It cannot cancel a linear joint coefficient."
+    },
+    {
+      "entry_id": "PC-IDP-01-276",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-276",
+      "note": "When all external operations are essential to crossing, the reduced crossing numerator has a positive constant term after extracting the common monomial. A separate reachability argument excludes saturation of the normalized ratio. The two facts together control the covariance coefficient."
+    },
+    {
+      "entry_id": "PC-IDP-01-277",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-277",
+      "note": "At fixed size and on compact $q$ intervals the proposed qualitative threshold follows by reclassifying weights with extreme limits. Compactness applies to finitely many graph types after deleting irrelevant isolated vertices. A quantitative estimate still needs bounds on the remainder."
+    },
+    {
+      "entry_id": "PC-IDP-01-278",
+      "result": "Counterexample or obstruction",
+      "location": "Record PC-IDP-01-278",
+      "note": "Five of six tested placements on the modified complete graph give a negative formal coefficient in the chosen transform. This rejects a termwise proof for that transform. Evaluations on the positive orthant may have the desired sign."
+    },
+    {
+      "entry_id": "PC-IDP-01-279",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-279",
+      "note": "For four distinct terminals the proposed quantitative boundary theorem allows at most fifteen unconstrained edges or a free set incident to at most nine vertices. Use the explicit threshold below. Strictness also requires a common cycle through both formal tests and reachability of both pairs. No maximality of fifteen is claimed."
+    },
+    {
+      "entry_id": "PC-IDP-01-280",
+      "result": "Conditional argument",
+      "location": "Record PC-IDP-01-280",
+      "note": "With positive crossing mass and all external operations essential under the finite core hypotheses of at most fifteen interior edges or at most nine interior endpoints, the proposed ratio is bounded in modulus by $1-h\\max(x,u)$. For positive crossing probability this gives $1-\\lvert R\\rvert\\ge h\\max(x,u)$. A quantitative reachability bound therefore yields slack."
+    },
+    {
+      "entry_id": "PC-IDP-01-281",
+      "result": "Construction check",
+      "location": "Record PC-IDP-01-281",
+      "note": "The shared-endpoint input is $R\\ge0$ and $c\\ge p\\max(x,u)$ when the ratio exists. The two ingredients are target merging and nonpositive correlation of adjacent actual edges. This does not infer a sign for all actual edges."
+    },
+    {
+      "entry_id": "PC-IDP-01-282",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-282",
+      "note": "A simple three-connected augmentation with fifteen actual edges and two formal tests has at most eleven vertices. Minimum degree three gives $3n\\le34$. If every external operation is essential, persistence of a common cycle rules out an external edge in this case."
+    },
+    {
+      "entry_id": "PC-IDP-01-283",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-283",
+      "note": "The proposed two-piece argument bounds each local absolute ratio by the interface normalizer $K$. If at least one local comparison has slack, dividing the product by $K$ transfers that slack. Reachability is used to select this side."
+    },
+    {
+      "entry_id": "PC-IDP-01-284",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-284",
+      "note": "If the scaled effective activity exceeds the upper endpoint of the vacant interval then a remote path avoids all weak edges. For the lower probability comparison retain a factor $q$ multiplying the product of the nonweak edge factors. The reduction in size pays for this loss."
+    },
+    {
+      "entry_id": "PC-IDP-01-285",
+      "result": "Attribution note",
+      "location": "Record PC-IDP-01-285",
+      "note": "At ten or more vertices after removing both probes the connected core has cycle rank at most six under the edge budget. Board message 2701165 by Dash-bee states a rank-six range for both signs and both orientations. A separate reconstruction in the computational appendix reproduces the counts and signed tests. The ten- and eleven-vertex enumeration uses a different reduction."
+    },
+    {
+      "entry_id": "PC-IDP-01-286",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-286",
+      "note": "Deletion, contraction of a doubled internal edge, parallel reduction and elimination of degree at most two are proposed to preserve the terminal degree budget. Check the marked degrees after each operation. The degree-two multiplier depends on the exponent of the virtual edge."
+    },
+    {
+      "entry_id": "PC-IDP-01-287",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-287",
+      "note": "The reported census gives 138 and 245 internal graph types and 207350 and 17642 rows, respectively. Allowing all six terminal edges leaves 2310768 exponent patterns. The terminal edges may have exponent zero, one or two. Include them in the count even though they do not affect the internal graph isomorphism."
+    },
+    {
+      "entry_id": "PC-IDP-01-288",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-288",
+      "note": "The reported independent counts are 1581554014 labeled graphs before expansion and 12029744178 labeled exponent patterns after adding terminal edges. Compare recursion on neighborhood frequencies with orbit sizes computed using stabilizers. Equality of totals is necessary for agreement."
+    },
+    {
+      "entry_id": "PC-IDP-01-289",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-289",
+      "note": "The recorded computation visits 4498135040 subsets after reducing the component counts to integer polynomial shifts. Cache both marked partitions and the total number of unmarked components. The latter affects the degree in $1/q$."
+    },
+    {
+      "entry_id": "PC-IDP-01-290",
+      "result": "Computational study",
+      "location": "Record PC-IDP-01-290",
+      "note": "A rollback disjoint-set calculation reportedly matches 221833728 integer positions, all nonnegative with maximum 1241790880. The implementations share the representative list. Their agreement tests arithmetic separately from the labeled coverage comparison."
+    },
+    {
+      "entry_id": "PC-IDP-01-291",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-291",
+      "note": "Among $m+1$ disjoint scale intervals one is empty. It divides weights into an interior range $[a,1/a]$ and extreme coordinates bounded by $\\lambda a^{5m}$ after inversion where necessary. Each of the $m$ normalized coordinates occupies at most one interval. This proof permits distinct rates of degeneration."
+    },
+    {
+      "entry_id": "PC-IDP-01-292",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-292",
+      "note": "Extract the square of each strong weight from the two-sample numerator and use its reciprocal as the small coordinate. The two contractions must retain their zero-degree factors. Group every remaining monomial by an inclusion-minimal admissible support contained in it."
+    },
+    {
+      "entry_id": "PC-IDP-01-293",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-293",
+      "note": "For a minimal support where a weak deletion loses both reachability events, the proposed joint coefficient is at least $q^{2m}a^{2m}$. Choose the full joint sample and the empty partner. The product of single-event masses has no linear term in the required variable."
+    },
+    {
+      "entry_id": "PC-IDP-01-294",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-294",
+      "note": "For a support minimal for a common circuit on which both tests are also reachable, the proposed leading lower bound is $c_0^{m+1}q^{4m}a^{3m}/2^m$ with $c_0=q^5/4$. Use a crossing configuration and the configuration selecting just the strong elements. Both ratio estimates are needed to turn crossing mass into covariance."
+    },
+    {
+      "entry_id": "PC-IDP-01-295",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-295",
+      "note": "Under the coefficient norm bound $3\\cdot4^m a^{-2m}$ the chosen separation makes remainder costs at most half the leading mass. Charge each monomial to one minimal support that it contains and extract one additional small variable. The remaining ratio is at most one."
+    },
+    {
+      "entry_id": "PC-IDP-01-296",
+      "result": "Proposed proof",
+      "location": "Record PC-IDP-01-296",
+      "note": "Merge parallel bundles only in the free set and count at most fifteen unordered endpoint pairs. The lower endpoint of a compact cluster-weight interval gives a uniform scale. The threshold is increasing in $q$ by the positive-power recursion. Account separately for the total size after merging."
+    },
+    {
+      "entry_id": "PC-IDP-01-297",
+      "result": "Open question",
+      "location": "Record PC-IDP-01-297",
+      "note": "The unrestricted sign question remains open. The two-port bound survives chains by a nonnegative remainder. The four coefficient margins hold for a queried completion edge, for queries separated by such an edge, and for the specified split queries on four arms. Longer chains of central triangles are outside the split-query argument."
+    }
+  ],
+  "path": "README.md",
+  "tex": "article.tex",
+  "pdf": "article.pdf",
+  "code": "verify.py",
+  "references_path": "references.bib"
+}

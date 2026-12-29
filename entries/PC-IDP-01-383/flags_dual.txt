@@ -1,0 +1,4 @@
+configurations 6692
+crossings 20734
+ordered pairs 121128
+retained 98789

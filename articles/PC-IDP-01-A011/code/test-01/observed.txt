@@ -1,0 +1,7 @@
+0 1 degree 12 max -15979330080
+0 2 parallel
+0 3 degree 12 max -153760096800
+1 2 degree 16 max -2655334063669248000
+1 3 degree 14 max -31310311587840000
+2 3 degree 16 max -21813995495227392000
+PASS polynomial certificate for 61/60

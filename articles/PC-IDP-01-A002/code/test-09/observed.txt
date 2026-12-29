@@ -1,0 +1,35 @@
+Rational Fourier bounds certified.
+1 5 2 (1,)
+1 6 2 (1,)
+1 7 2 (1,)
+1 8 3 (1,)
+2 5 1 (1, 2)
+2 6 3 (1, 2)
+2 7 3 (1, 2)
+2 8 3 (1, 2)
+3 5 2 (1, 2, 4)
+3 6 2 (1, 2, 4)
+3 7 2 (1, 2, 4)
+3 8 6 (1, 2, 4)
+4 5 0 None
+4 6 1 (3, 5, 6, 7)
+4 7 1 (3, 5, 6, 7)
+4 8 1 (3, 5, 6, 7)
+5 5 0 None
+5 6 0 None
+5 7 0 None
+5 8 1 (3, 6, 11, 12, 13)
+6 5 0 None
+6 6 0 None
+6 7 0 None
+6 8 0 None
+7 5 0 None
+7 6 0 None
+7 7 0 None
+7 8 0 None
+8 5 0 None
+8 6 0 None
+8 7 0 None
+8 8 0 None
+eight projections 6 (4340, 20, 4)
+eight projections 7 (61216, 32, 0)

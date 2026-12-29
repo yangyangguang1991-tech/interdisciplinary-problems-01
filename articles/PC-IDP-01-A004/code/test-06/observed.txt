@@ -1,0 +1,6 @@
+n=5 words=241 identities=111 ok
+n=6 words=713 identities=273 ok
+n=7 words=2066 identities=638 ok
+n=8 words=5905 identities=1447 ok
+n=9 words=16720 identities=3220 ok
+n=10 words=47020 identities=7073 ok

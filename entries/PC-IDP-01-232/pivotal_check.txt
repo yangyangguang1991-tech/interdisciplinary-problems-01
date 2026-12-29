@@ -1,0 +1,3 @@
+Weighted derivatives 13176
+Nonparallel double jumps 32
+Sharpened regime 7328

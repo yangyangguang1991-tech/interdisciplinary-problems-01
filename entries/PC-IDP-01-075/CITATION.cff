@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-075 / Largest sum-dominant sets on cycles"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "For odd $N\\ge15$ the maximum size of a sum-dominant set in the cyclic group is $(N-3)/2$. The labeled count separates a missing unit difference from a missing difference of index three. Normalize the missing direction and enumerate three runs or three fibers. The two registrations give the unit term $N\\varphi(N)(I(m)-{\\bf1}_{3\\mid m})$ and the index-three offsets give the additional term specified below. The test program independently enumerates the layers at orders 15 through 21."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-075"

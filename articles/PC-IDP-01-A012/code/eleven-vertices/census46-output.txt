@@ -1,0 +1,4 @@
+interior 6 classes 138 labelled cores 31435
+labelled graphs 1018881414 labelled exponent patterns 9744137498
+interior 7 classes 245 labelled cores 533837
+labelled graphs 562672600 labelled exponent patterns 2285606680

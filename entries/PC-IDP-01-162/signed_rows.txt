@@ -1,0 +1,4 @@
+Admissible missing-equation sets 58
+Column choices 3
+Nonzero signed differences 5530
+Equal means with two double values 220

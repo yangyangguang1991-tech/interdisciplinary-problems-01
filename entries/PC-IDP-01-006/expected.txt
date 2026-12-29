@@ -1,0 +1,10 @@
+Dimensions and counts 3 [1, 1, 3, 2, 5]
+Dimensions and counts 4 [1, 1, 3, 2, 7]
+Dimensions and counts 5 [1, 1, 3, 2, 7]
+Dimensions and counts 6 [1, 1, 3, 2, 7]
+Prefix 3 4 survivors and violations 1 0
+Prefix 3 5 survivors and violations 0 0
+Prefix 4 5 survivors and violations 7 0
+Prefix 4 6 survivors and violations 0 0
+Least residues in the orbit check 192030
+Strict excess witnesses 12

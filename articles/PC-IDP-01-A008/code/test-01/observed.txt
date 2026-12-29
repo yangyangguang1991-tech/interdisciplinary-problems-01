@@ -1,0 +1,4 @@
+independent 32334 cuts 43110 remaining 18 cuts 18
+Ramanujan tests 338350
+quotient tests 378 forced zero orbits 40
+signed digit constructions 64 PASS

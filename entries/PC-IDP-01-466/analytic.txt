@@ -1,0 +1,1 @@
+Both polynomial identities hold. All listed coefficients are positive.

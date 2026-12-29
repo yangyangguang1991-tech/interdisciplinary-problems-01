@@ -1,0 +1,47 @@
+{
+  "id": "PC-IDP-01-165",
+  "title": "A combinatorial majorant for a positive integral",
+  "type": "Computational study",
+  "disciplines": [
+    "Mathematics",
+    "Physics"
+  ],
+  "subjects": [
+    "Mathematical physics"
+  ],
+  "origin": "Extension",
+  "status": "Partially Resolved",
+  "verification": [
+    "Finite check proposed"
+  ],
+  "summary": "The graph-rank recursion gives the bound $7979151437161191787500\\lt 2^{73}$ for the auxiliary majorant. The recurrence groups ordered sectors by initial edge set. Each denominator is obtained from the rank of that set. The calculation in the period appendix repeats the integer and rational checks.",
+  "sources": [
+    {
+      "name": "Christopher D. Long, eighteen-loop pair",
+      "identifier": "Hexagon 2612.01992v1",
+      "url": "https://hexagonmath.org/2612.01992v1"
+    },
+    {
+      "name": "Long, pinned source and normalization",
+      "identifier": "github.com / hepp-bound.tex",
+      "url": "https://github.com/long-mathematics/feynman-periods/blob/0b7d0825c380a60be6f164d789f227fb92df14a1/hepp-bound/hepp-bound.tex"
+    },
+    {
+      "name": "Related study of periods",
+      "identifier": "Hexagon 2612.01974v1",
+      "url": "https://hexagonmath.org/2612.01974v1"
+    }
+  ],
+  "object_ids": [
+    "PC-IDP-01-O009"
+  ],
+  "family_ids": [
+    "PC-IDP-01-F009"
+  ],
+  "path": "README.md",
+  "article": "article.tex",
+  "tex": "article.tex",
+  "proof": "proof.md",
+  "code": "verify.py",
+  "references_path": "references.md"
+}

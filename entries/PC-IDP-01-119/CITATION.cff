@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this record by its permanent identifier and version."
+type: dataset
+title: "PC-IDP-01-119 / A subcritical extension"
+version: "1.0.0"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Near criticality in the cubic free model the relative box-mass powers $3/2+\\xi$ from below and $2-\\epsilon$ from above hold through every fixed multiple of the half-mass radius. The reverse bubble comparison takes the infinite-volume limit at a fixed subcritical temperature and then transfers to criticality. Constants may depend on the chosen multiple."
+repository-code: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01"
+url: "https://github.com/yangyangguang1991-tech/interdisciplinary-problems-01/tree/main/entries/PC-IDP-01-119"
